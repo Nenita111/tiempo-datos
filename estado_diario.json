@@ -231,29 +231,14 @@
   "cine": {
    "desde": "2026-11-24"
   },
-  "estafas": {
-   "desde": "2026-11-23"
-  },
-  "fuente agua": {
-   "desde": "2026-11-28"
-  },
-  "fuente alimentarias": {
-   "desde": "2026-11-27"
-  },
   "fuente iss": {
-   "desde": "2026-11-28"
-  },
-  "fuente medicamentos": {
-   "desde": "2026-11-27"
-  },
-  "fuente radiacion": {
    "desde": "2026-11-28"
   },
   "fuente rfep": {
    "desde": "2026-11-27"
   },
-  "fuente terremotos": {
-   "desde": "2026-11-28"
+  "fuente sae": {
+   "desde": "2026-11-29"
   }
  },
  "fechasEjido": {
@@ -281,7 +266,6 @@
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03",
   "https://cultura.elejido.es/?ai1ec_event=otono-cultural-2026-el-ejido-ciclo-de-cine-mediterraneo-love-me-tender-martes-15-de-diciembre-2030h": "2026-12-15",
   "https://cultura.elejido.es/?ai1ec_event=otono-cultural-2026-el-ejido-ciclo-de-cine-mediterraneo-tres-adioses-martes-1-de-diciembre-2030h": "2026-12-01",
-  "https://cultura.elejido.es/?ai1ec_event=otono-cultural-taller-y-cuentacuentos-conmemorativos-del-dia-mundial-del-olivo-sabado-28-de-noviembre": "2026-11-28",
   "https://cultura.elejido.es/?ai1ec_event=toni-bright-magia-de-la-mente-creer-es-poder-domingo-20-de-diciembre-auditorio-1830-h": "2026-12-20",
   "https://cultura.elejido.es/?ai1ec_event=visitas-guiadas-al-yacimiento-de-ciavieja-de-guia-una-arqueologa-sabado-12-de-septiembre-2": "2026-12-12"
  },

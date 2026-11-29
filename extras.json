@@ -311,8 +311,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-11-28",
- "actualizado": "2026-11-28T06:20+01:00",
+ "sorteosBuscado": "2026-11-29",
+ "actualizado": "2026-11-29T06:20+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -821,8 +821,8 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-11-28",
-  "nombre": "Potaje de acelgas",
+  "fecha": "2026-11-29",
+  "nombre": "Caldo de pimentón",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
@@ -830,10 +830,6 @@
    "sky": "Nubes altas"
   },
   "recientes": [
-   {
-    "fecha": "2026-11-22",
-    "nombre": "Crema de calabaza"
-   },
    {
     "fecha": "2026-11-23",
     "nombre": "Lombarda con manzana"
@@ -857,11 +853,15 @@
    {
     "fecha": "2026-11-28",
     "nombre": "Potaje de acelgas"
+   },
+   {
+    "fecha": "2026-11-29",
+    "nombre": "Caldo de pimentón"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "etiquetas": {
    "https://www.juntadeandalucia.es/boja/2026/230/19": {
     "tipo": "convocatoria",
@@ -981,21 +981,17 @@
  },
  "etiquetas": {
   "alim": {
+   "https://www.aesan.gob.es/alertas/2026_87_ampliacion": {
+    "alergeno": "ninguno",
+    "producto": "otro"
+   },
    "https://www.aesan.gob.es/alertas/2026_88": {
     "alergeno": "ninguno",
     "producto": "frutas_verduras"
    },
-   "https://www.aesan.gob.es/alertas/2026_86": {
-    "alergeno": "ninguno",
-    "producto": "otro"
-   },
-   "https://www.aesan.gob.es/alertas/2026_87": {
-    "alergeno": "ninguno",
-    "producto": "otro"
-   },
-   "https://www.aesan.gob.es/alertas/2026_78": {
-    "alergeno": "ninguno",
-    "producto": "complementos"
+   "https://www.aesan.gob.es/alertas/2026_89": {
+    "alergeno": "mostaza",
+    "producto": "cereales"
    },
    "https://www.aesan.gob.es/alertas/2026_84": {
     "alergeno": "soja",
@@ -1004,13 +1000,13 @@
    "https://www.aesan.gob.es/alertas/2026_83": {
     "alergeno": "sulfitos",
     "producto": "pescado"
-   },
-   "https://www.aesan.gob.es/alertas/2026_77": {
-    "alergeno": "huevo",
-    "producto": "pescado"
    }
   },
   "med": {
+   "R_40/2026": {
+    "sinReceta": null,
+    "devolver": 0.14
+   },
    "R_39/2026": {
     "sinReceta": null,
     "devolver": 0.13
@@ -1065,26 +1061,6 @@
    }
   },
   "ofertas": {
-   "698092": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "CÁMARA OPERADOR/A - SAN JUAN DE AZNALFARACHE",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-30",
-    "nivel": "fp_superior",
-    "experiencia": 0.98,
-    "colectivo": "general"
-   },
-   "698089": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "CÁMARA OPERADOR/A - CÓRDOBA",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-28",
-    "nivel": "fp_superior",
-    "experiencia": 0.98,
-    "colectivo": "general"
-   },
    "697621": {
     "zona": false,
     "zv": 4,
@@ -1095,16 +1071,6 @@
     "experiencia": 0.58,
     "colectivo": "general"
    },
-   "698086": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "CÁMARA OPERADOR/A - MÁLAGA",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-28",
-    "nivel": "fp_superior",
-    "experiencia": 0.98,
-    "colectivo": "general"
-   },
    "697630": {
     "zona": false,
     "zv": 4,
@@ -1113,16 +1079,6 @@
     "hasta": "2026-11-29",
     "nivel": "fp_superior",
     "experiencia": 0.05,
-    "colectivo": "general"
-   },
-   "698131": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "OPERADOR/A MONTADOR/A DE VIDEO- SAN JUAN AZNALFARACHE",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-28",
-    "nivel": "fp_superior",
-    "experiencia": 0.97,
     "colectivo": "general"
    },
    "698140": {
@@ -1145,16 +1101,6 @@
     "experiencia": 0.04,
     "colectivo": "general"
    },
-   "698119": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "OPERADOR/A MONTADOR/A DE VIDEO- CÓRDOBA",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-28",
-    "nivel": "fp_superior",
-    "experiencia": 0.97,
-    "colectivo": "general"
-   },
    "698107": {
     "zona": false,
     "zv": 4,
@@ -1165,24 +1111,14 @@
     "experiencia": 0.97,
     "colectivo": "general"
    },
-   "698104": {
-    "zona": true,
-    "zv": 4,
-    "puesto": "CÁMARA OPERADOR/A - ALMERÍA",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-28",
-    "nivel": "fp_superior",
-    "experiencia": 0.98,
-    "colectivo": "general"
-   },
-   "694852": {
+   "698092": {
     "zona": false,
     "zv": 4,
-    "puesto": "Responsable de Control Económico y Presupuestario -2488",
-    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2026-12-09",
-    "nivel": "grado",
-    "experiencia": 0.94,
+    "puesto": "CÁMARA OPERADOR/A - SAN JUAN DE AZNALFARACHE",
+    "entidad": "Canal Sur Radio y Televisión, S.A.",
+    "hasta": "2026-11-30",
+    "nivel": "fp_superior",
+    "experiencia": 0.98,
     "colectivo": "general"
    },
    "694855": {
@@ -1195,34 +1131,14 @@
     "experiencia": 0.94,
     "colectivo": "general"
    },
-   "697594": {
+   "694852": {
     "zona": false,
     "zv": 4,
-    "puesto": "TÉCNICO/A ELECTRÓNICO",
-    "entidad": "Agencia Pública Empresarial de la Radio y Televisión de Andalucía",
-    "hasta": "2026-11-28",
+    "puesto": "Responsable de Control Económico y Presupuestario -2488",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2026-12-09",
     "nivel": "grado",
-    "experiencia": 0.97,
-    "colectivo": "general"
-   },
-   "697588": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "JEFE/A SECCIÓN ECONÓMICO ADMINISTRATIVA",
-    "entidad": "Agencia Pública Empresarial de la Radio y Televisión de Andalucía",
-    "hasta": "2026-11-28",
-    "nivel": "grado",
-    "experiencia": 0.97,
-    "colectivo": "general"
-   },
-   "694699": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico Gestión Prevención de Riesgos Laborales",
-    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
-    "hasta": "2026-11-28",
-    "nivel": "grado",
-    "experiencia": 0.82,
+    "experiencia": 0.94,
     "colectivo": "general"
    },
    "694399": {
@@ -1303,10 +1219,10 @@
     "inscripcion": 0.04
    }
   },
-  "fecha": "2026-11-28"
+  "fecha": "2026-11-29"
  },
  "fap": {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "novedades": [
    {
     "tipo": "circular",
@@ -4216,19 +4132,6 @@
  "cursos": {
   "presenciales": [
    {
-    "id": "398",
-    "codigo": "COMT08",
-    "nombre": "Planificación del aprovisionamiento y gestión de stocks",
-    "fin": "2026-11-28",
-    "inicio": "2026-12-28",
-    "horas": 60,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
     "id": "2334",
     "codigo": "COMT0211",
     "nombre": "Actividades auxiliares de comercio",
@@ -4359,19 +4262,6 @@
     "km": 50
    },
    {
-    "id": "408",
-    "codigo": "COMT09",
-    "nombre": "Psicología aplicada a las ventas",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-15",
-    "horas": 40,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
     "id": "409",
     "codigo": "COMT09",
     "nombre": "Psicología aplicada a las ventas",
@@ -4381,6 +4271,19 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "408",
+    "codigo": "COMT09",
+    "nombre": "Psicología aplicada a las ventas",
+    "fin": "2026-12-15",
+    "inicio": "2027-01-15",
+    "horas": 40,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
     "municipio": "Almería",
     "km": 50
    },
@@ -5148,7 +5051,7 @@
   "lineaTotal": 99,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-11-28"
+  "dia": "2026-11-29"
  },
  "polen": {
   "estacion": "Almería",
@@ -5365,7 +5268,7 @@
     ]
    }
   ],
-  "dias": 385,
+  "dias": 384,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -5920,13 +5823,6 @@
     "enlace": "https://www.incibe.es/ciudadania/avisos/los-ciberdelincuentes-estan-utilizando-cuentas-de-whatsapp-en-iphone-sin",
     "afecta": "Personas que utilizan WhatsApp en un iPhone y cuyos contactos reciben mensajes enviados desde su cuenta que ellas no han escrito.",
     "resumen": "Desde INCIBE hemos identificado una oleada de consultas de usuarios cuyos contactos están recibiendo mensajes enviados desde sus cuentas de WhatsApp que ellos no han escrito. Los mensajes solicitan dinero para resolver una supuesta urgencia y facilitan una cuenta bancaria para realizar el pago."
-   },
-   {
-    "titulo": "Correos y SMS suplantan a la DGT para robar tus datos con falsas multas",
-    "fecha": "2026-09-28",
-    "enlace": "https://www.incibe.es/ciudadania/avisos/correos-y-sms-suplantan-la-dgt-para-robar-tus-datos-con-falsas-multas",
-    "afecta": "Personas que hayan recibido estas comunicaciones, especialmente quienes hayan accedido al enlace y facilitado información personal o bancaria.",
-    "resumen": "Se han identificado correos electrónicos y mensajes de texto que se hacen pasar por la Dirección General de Tráfico (DGT). Utilizan una supuesta multa pendiente o la revisión de un expediente para que accedas a un enlace."
    }
   ],
   "fuente": "INCIBE (Instituto Nacional de Ciberseguridad)",
@@ -6031,90 +5927,6 @@
  },
  "espectaculos": {
   "lista": [
-   {
-    "titulo": "Arde Tardeo",
-    "fecha": "2026-11-28",
-    "tipo": "Espectáculo",
-    "hora": "15:00",
-    "lugar": "La Pajarería",
-    "municipio": "Almería",
-    "precio": "10 €",
-    "enlace": "https://www.turismodealmeria.org/evento/arde-tardeo/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Piratas de la Mar Salada",
-    "fecha": "2026-11-28",
-    "tipo": "Espectáculo",
-    "hora": "17:00",
-    "lugar": "Sala ABBA teatro",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/piratas-de-la-mar-salada/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Tablao Flamenco La Canastera",
-    "fecha": "2026-11-28",
-    "tipo": "Flamenco",
-    "hora": "19:00",
-    "lugar": "La Canastera - Tablao flamenco",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/tablao-flamenco-la-canastera-8/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Juanma Molina",
-    "fecha": "2026-11-28",
-    "tipo": "Espectáculo",
-    "hora": "20:00",
-    "lugar": "Escuela de Teatro y Cine ARTENVACÍO",
-    "municipio": "Almería",
-    "precio": "12 €",
-    "enlace": "https://www.turismodealmeria.org/evento/juanma-molina/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Candilena: Al fin y al Cabo de Gata",
-    "fecha": "2026-11-28",
-    "tipo": "Espectáculo",
-    "hora": "20:30",
-    "lugar": "Teatro Apolo",
-    "municipio": "Almería",
-    "precio": "15 €",
-    "enlace": "https://www.turismodealmeria.org/evento/candilena-al-fin-y-al-cabo-de-gata/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "53 Domingos",
-    "fecha": "2026-11-28",
-    "tipo": "Teatro",
-    "hora": "21:00",
-    "lugar": "Teatro Auditorio de Roquetas",
-    "municipio": "Roquetas de Mar",
-    "enlace": "https://farocultural.roquetasdemar.es/actividad/1810/info-actividad",
-    "fuente": "Ayuntamiento de Roquetas de Mar"
-   },
-   {
-    "titulo": "Concierto: Nixon en Almería",
-    "fecha": "2026-11-28",
-    "tipo": "Concierto",
-    "hora": "21:30",
-    "lugar": "Berlin Social Club",
-    "municipio": "Almería",
-    "precio": "19,80 €",
-    "enlace": "https://www.turismodealmeria.org/evento/concierto-nixon-en-almeria/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Mapogo y Gusano Jack",
-    "fecha": "2026-11-28",
-    "tipo": "Espectáculo",
-    "hora": "21:30",
-    "lugar": "Dragonfly Rock Café",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/mapogo-y-gusano-jack/",
-    "fuente": "Turismo de Almería"
-   },
    {
     "titulo": "Banda Municipal de Almería: Una mirada a nuestros solistas (3)",
     "fecha": "2026-11-29",
@@ -6829,6 +6641,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-11-28"
+  "dia": "2026-11-29"
  }
 }
