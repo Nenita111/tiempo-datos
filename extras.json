@@ -67,49 +67,49 @@
    "codigo": "LEI",
    "vuelos": [
     {
+     "destino": "Madrid",
+     "ida": "2026-12-14",
+     "vuelta": "2026-12-16",
+     "precio": 66,
+     "compania": "Wizz Air",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/cykbqxybc8"
+    },
+    {
      "destino": "Liverpool",
-     "ida": "2026-12-12",
-     "vuelta": "2026-12-15",
+     "ida": "2026-12-08",
+     "vuelta": "2026-12-12",
      "precio": 91,
      "compania": "easyJet",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/tzqs4j3qxf"
-    },
-    {
-     "destino": "Madrid",
-     "ida": "2027-01-01",
-     "vuelta": "2027-01-06",
-     "precio": 97,
-     "compania": "Iberia / Wizz Air",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/xzhruhuv4r"
-    },
-    {
-     "destino": "Sevilla",
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-05",
-     "precio": 116,
-     "compania": "Iberia",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/fwutzjp7g4"
+     "enlace": "https://kiwi.com/u/h5sddd6dqn"
     },
     {
      "destino": "Bucarest",
      "ida": "2026-12-07",
      "vuelta": "2026-12-11",
-     "precio": 121,
+     "precio": 95,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/xj8h9c58pb"
+     "enlace": "https://kiwi.com/u/bsuf7vnpq7"
+    },
+    {
+     "destino": "Sevilla",
+     "ida": "2026-12-20",
+     "vuelta": "2026-12-25",
+     "precio": 117,
+     "compania": "Iberia",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/ry6hdm4vvq"
     },
     {
      "destino": "Melilla",
      "ida": "2026-12-12",
      "vuelta": "2026-12-15",
-     "precio": 146,
+     "precio": 148,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/zzywf8n4vk"
+     "enlace": "https://kiwi.com/u/dg5cnd4wuv"
     },
     {
      "destino": "Londres",
@@ -119,7 +119,7 @@
      "compania": "easyJet",
      "escalas": "directo",
      "nota": "Gatwick",
-     "enlace": "https://kiwi.com/u/s3wc728b7k"
+     "enlace": "https://kiwi.com/u/pqy6xwvhrx"
     }
    ]
   },
@@ -128,40 +128,41 @@
    "codigo": "GRX",
    "vuelos": [
     {
+     "destino": "Londres",
+     "ida": "2026-12-08",
+     "vuelta": "2026-12-12",
+     "precio": 52,
+     "compania": "Wizz Air",
+     "escalas": "directo",
+     "nota": "Luton",
+     "enlace": "https://kiwi.com/u/zf9tnwk4kg"
+    },
+    {
      "destino": "Oporto",
      "ida": "2026-12-13",
      "vuelta": "2026-12-17",
-     "precio": 50,
+     "precio": 57,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/nn89rgu93q"
+     "enlace": "https://kiwi.com/u/j6r4hpufrr"
     },
     {
      "destino": "Santander",
      "ida": "2026-12-11",
      "vuelta": "2026-12-14",
-     "precio": 54,
+     "precio": 58,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/2bp87jmmtx"
+     "enlace": "https://kiwi.com/u/hscrr66ryd"
     },
     {
      "destino": "Madrid",
-     "ida": "2026-12-13",
-     "vuelta": "2026-12-15",
+     "ida": "2026-12-24",
+     "vuelta": "2026-12-29",
      "precio": 61,
-     "compania": "Volotea",
+     "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/mzypgqh8hb"
-    },
-    {
-     "destino": "Asturias",
-     "ida": "2027-01-01",
-     "vuelta": "2027-01-06",
-     "precio": 61,
-     "compania": "Volotea",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/9nt7r58868"
+     "enlace": "https://kiwi.com/u/p7xrdrsct9"
     },
     {
      "destino": "Nantes",
@@ -170,17 +171,16 @@
      "precio": 61,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/w9hhrp62nh"
+     "enlace": "https://kiwi.com/u/fnj9wfhqqp"
     },
     {
-     "destino": "Londres",
-     "ida": "2026-12-08",
-     "vuelta": "2026-12-12",
-     "precio": 61,
-     "compania": "Wizz Air",
+     "destino": "Asturias",
+     "ida": "2027-01-01",
+     "vuelta": "2027-01-06",
+     "precio": 67,
+     "compania": "Volotea",
      "escalas": "directo",
-     "nota": "Luton",
-     "enlace": "https://kiwi.com/u/h9w6zrp9mz"
+     "enlace": "https://kiwi.com/u/398cqpjnkb"
     }
    ]
   },
@@ -195,16 +195,16 @@
      "precio": 33,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/uv9tfzpy3b"
+     "enlace": "https://kiwi.com/u/stjjtyh38v"
     },
     {
-     "destino": "Bilbao",
-     "ida": "2026-12-20",
-     "vuelta": "2026-12-24",
-     "precio": 34,
-     "compania": "Vueling",
+     "destino": "Turín",
+     "ida": "2026-12-17",
+     "vuelta": "2026-12-20",
+     "precio": 36,
+     "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/839bzu9jfy"
+     "enlace": "https://kiwi.com/u/mcfpjuwdr4"
     },
     {
      "destino": "Ibiza",
@@ -213,34 +213,35 @@
      "precio": 39,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/g3nzysnwg7"
+     "enlace": "https://kiwi.com/u/3rrm5ukrum"
     },
     {
-     "destino": "Turín",
-     "ida": "2026-12-13",
-     "vuelta": "2026-12-17",
-     "precio": 41,
-     "compania": "Wizz Air",
+     "destino": "Bilbao",
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-05",
+     "precio": 39,
+     "compania": "Vueling / Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/2uf2bbdq9h"
+     "enlace": "https://kiwi.com/u/s4kqu9k5zg"
     },
     {
      "destino": "Santiago de Compostela",
      "ida": "2027-01-01",
      "vuelta": "2027-01-06",
-     "precio": 47,
+     "precio": 45,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/zfgsmndvdb"
+     "enlace": "https://kiwi.com/u/p68s9rtb86"
     },
     {
-     "destino": "Oporto",
-     "ida": "2026-12-14",
-     "vuelta": "2026-12-19",
-     "precio": 48,
-     "compania": "Ryanair",
+     "destino": "Milán",
+     "ida": "2026-12-12",
+     "vuelta": "2026-12-14",
+     "precio": 45,
+     "compania": "Wizz Air / easyJet",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/w42vgwgscs"
+     "nota": "Malpensa",
+     "enlace": "https://kiwi.com/u/zcpn8t2fbm"
     }
    ]
   },
@@ -255,64 +256,64 @@
      "precio": 50,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/tzvbkym7b7"
-    },
-    {
-     "destino": "Barcelona",
-     "ida": "2026-12-21",
-     "vuelta": "2026-12-25",
-     "precio": 58,
-     "compania": "Volotea",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/bb9gm4r7b2"
+     "enlace": "https://kiwi.com/u/zmd7cpp275"
     },
     {
      "destino": "Londres",
      "ida": "2026-12-30",
      "vuelta": "2027-01-01",
-     "precio": 58,
+     "precio": 57,
      "compania": "Ryanair",
      "escalas": "directo",
      "nota": "Stansted",
-     "enlace": "https://kiwi.com/u/p6gpj44xp6"
+     "enlace": "https://kiwi.com/u/urxybtyrkq"
     },
     {
-     "destino": "Mánchester",
-     "ida": "2026-12-18",
-     "vuelta": "2026-12-22",
-     "precio": 64,
-     "compania": "Ryanair",
+     "destino": "Barcelona",
+     "ida": "2026-12-21",
+     "vuelta": "2026-12-25",
+     "precio": 65,
+     "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/2jsn2wrygx"
+     "enlace": "https://kiwi.com/u/rzc2p83y8d"
     },
     {
      "destino": "Dublín",
      "ida": "2026-12-29",
-     "vuelta": "2027-01-02",
-     "precio": 66,
+     "vuelta": "2026-12-31",
+     "precio": 69,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/8vcwvgx7cf"
+     "enlace": "https://kiwi.com/u/8w2grxpqnx"
+    },
+    {
+     "destino": "Mánchester",
+     "ida": "2026-12-29",
+     "vuelta": "2027-01-01",
+     "precio": 74,
+     "compania": "Ryanair",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/56gqhgmnkq"
     },
     {
      "destino": "Birmingham",
      "ida": "2026-12-27",
      "vuelta": "2027-01-01",
-     "precio": 73,
+     "precio": 80,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/qtsp6qtzyb"
+     "enlace": "https://kiwi.com/u/pmbn4hm45y"
     }
    ]
   }
  ],
- "vuelosBuscado": "2026-11-28",
- "vuelosBusqueda": "ida y vuelta del 01/12 al 02/01, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
+ "vuelosBuscado": "2026-11-30",
+ "vuelosBusqueda": "ida y vuelta del 03/12 al 04/01, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-11-29",
- "actualizado": "2026-11-29T06:20+01:00",
+ "sorteosBuscado": "2026-11-30",
+ "actualizado": "2026-11-30T06:17+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -478,17 +479,7 @@
   ],
   "fuente": "Instituto Geográfico Nacional · Observatorio Astronómico Nacional"
  },
- "agenda": [
-  {
-   "titulo": "Campeonato de Andalucía de Petanca de FANDDI",
-   "fecha": "2026-11-28",
-   "fuente": "Noticias de Almería",
-   "ine": "04003",
-   "hasta": "2026-11-29",
-   "lugar": "Adra",
-   "enlace": "https://www.noticiasdealmeria.com/adra-acoge-este-fin-de-semana-el-campeonato-de-andalucia-de-petanca-de-fanddi"
-  }
- ],
+ "agenda": [],
  "raif": {
   "provincia": "Almería",
   "cultivos": [
@@ -821,19 +812,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-11-29",
-  "nombre": "Caldo de pimentón",
+  "fecha": "2026-11-30",
+  "nombre": "Crema de calabaza",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
    "wind": "light wind",
-   "sky": "Nubes altas"
+   "sky": "Poco nuboso"
   },
   "recientes": [
-   {
-    "fecha": "2026-11-23",
-    "nombre": "Lombarda con manzana"
-   },
    {
     "fecha": "2026-11-24",
     "nombre": "Ensalada de granada"
@@ -857,12 +844,46 @@
    {
     "fecha": "2026-11-29",
     "nombre": "Caldo de pimentón"
+   },
+   {
+    "fecha": "2026-11-30",
+    "nombre": "Crema de calabaza"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-11-29",
+  "fecha": "2026-11-30",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/231/27": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/231/28": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/231/29": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/231/30": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/231/31": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/231/32": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
    "https://www.juntadeandalucia.es/boja/2026/230/19": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -949,21 +970,6 @@
     }
    },
    "https://www.juntadeandalucia.es/boja/2026/227/27": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/226/18": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/226/19": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/226/20": {
     "tipo": "convocatoria",
     "provincia": "otra",
     "zona": "otra"
@@ -1061,26 +1067,6 @@
    }
   },
   "ofertas": {
-   "697621": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "JEFE/A DE RADIOENLACES Y UNIDADES MÓVILES",
-    "entidad": "Agencia Pública Empresarial de la Radio y Televisión de Andalucía",
-    "hasta": "2026-11-30",
-    "nivel": "grado",
-    "experiencia": 0.58,
-    "colectivo": "general"
-   },
-   "697630": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Jefe/a de Cocina (Área Repostería)",
-    "entidad": "Servicio Andaluz de Empleo",
-    "hasta": "2026-11-29",
-    "nivel": "fp_superior",
-    "experiencia": 0.05,
-    "colectivo": "general"
-   },
    "698140": {
     "zona": false,
     "zv": 4,
@@ -1119,6 +1105,16 @@
     "hasta": "2026-11-30",
     "nivel": "fp_superior",
     "experiencia": 0.98,
+    "colectivo": "general"
+   },
+   "697621": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "JEFE/A DE RADIOENLACES Y UNIDADES MÓVILES",
+    "entidad": "Agencia Pública Empresarial de la Radio y Televisión de Andalucía",
+    "hasta": "2026-11-30",
+    "nivel": "grado",
+    "experiencia": 0.58,
     "colectivo": "general"
    },
    "694855": {
@@ -1163,42 +1159,6 @@
    }
   },
   "sae": {
-   "01-2026-52909": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.08
-   },
-   "01-2026-53517": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
-   "01-2026-53650": {
-    "nivel": "grado",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.09
-   },
-   "01-2026-51272": {
-    "nivel": "fp_medio",
-    "entidad": "junta",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
-   "01-2026-53235": {
-    "nivel": "grado",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
-   "01-2026-53467": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.08
-   },
    "01-2026-49596": {
     "nivel": "grado",
     "entidad": "otra",
@@ -1212,17 +1172,11 @@
     "experiencia": 0.07
    }
   },
-  "agenda": {
-   "2026-11-28|Campeonato de Andalucía de Petanca de FANDDI": {
-    "gratis": 0.02,
-    "familias": 0.21,
-    "inscripcion": 0.04
-   }
-  },
-  "fecha": "2026-11-29"
+  "agenda": {},
+  "fecha": "2026-11-30"
  },
  "fap": {
-  "fecha": "2026-11-29",
+  "fecha": "2026-11-30",
   "novedades": [
    {
     "tipo": "circular",
@@ -4453,7 +4407,6 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
-    "convocado": true,
     "municipio": "Almería",
     "km": 50
    },
@@ -4467,7 +4420,6 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
-    "convocado": true,
     "municipio": "Huércal-Overa",
     "km": 120
    },
@@ -4481,7 +4433,6 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "mañana",
-    "convocado": true,
     "municipio": "Huércal-Overa",
     "km": 120
    },
@@ -4495,7 +4446,6 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
-    "convocado": true,
     "municipio": "Huércal-Overa",
     "km": 120
    },
@@ -4535,7 +4485,6 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
-    "convocado": true,
     "municipio": "Roquetas de Mar",
     "km": 36
    },
@@ -4549,7 +4498,6 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
-    "convocado": true,
     "municipio": "Roquetas de Mar",
     "km": 36
    },
@@ -4588,7 +4536,6 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
-    "convocado": true,
     "municipio": "Huércal-Overa",
     "km": 120
    },
@@ -5051,7 +4998,7 @@
   "lineaTotal": 99,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-11-29"
+  "dia": "2026-11-30"
  },
  "polen": {
   "estacion": "Almería",
@@ -5268,36 +5215,12 @@
     ]
    }
   ],
-  "dias": 384,
+  "dias": 383,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
  "actividades": {
   "lista": [
-   {
-    "titulo": "Banda Municipal de Almería: Una mirada a nuestros solistas (3)",
-    "inicio": "2026-11-29",
-    "hora": "12:00",
-    "lugar": "Teatro Apolo",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/banda-municipal-de-almeria-una-mirada-a-nuestros-solistas-3/",
-    "fuente": "Turismo de Almería",
-    "gratis": true
-   },
-   {
-    "titulo": "Sendero Rambla de Bolaños. Los 4 Bancos",
-    "inicio": "2026-11-29",
-    "lugar": "salida desde Merendero Rambla de Bolaños",
-    "enlace": "https://www.adra.es/documents/20122/1266013/Adra+en+la+senda+2026-2027.pdf/10bb8dd4-e94a-10ee-06aa-d364c7e1f254?t=1791286633887",
-    "fuente": "Ayuntamiento de Adra (Adra en la Senda)",
-    "aireLibre": true,
-    "programa": "Adra en la Senda",
-    "hora": "salida a las 09:00",
-    "detalle": "12 km · 4 h · dificultad media-alta · desnivel 390 m · desde 14 años",
-    "gratis": true,
-    "senderismo": true,
-    "inscripcion": "inscripción: 677 942 005 (Juventud)"
-   },
    {
     "titulo": "Sendero Urbano en Granada Iluminada",
     "inicio": "2026-12-06",
@@ -5375,7 +5298,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-11-27"
+  "dia": "2026-11-30"
  },
  "sasOfertas": {
   "lista": [
@@ -5559,7 +5482,7 @@
    }
   ],
   "fuente": "Festivos: calendario laboral de la Junta de Andalucía. Vuelos: Kiwi.com",
-  "buscado": "2026-11-23",
+  "buscado": "2026-11-30",
   "aeropuertos": [
    {
     "origen": "Almería",
@@ -5569,56 +5492,56 @@
       "destino": "Sevilla",
       "ida": "2026-12-04",
       "vuelta": "2026-12-07",
-      "precio": 133,
+      "precio": 167,
       "compania": "Iberia",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/uyhgqpzssx"
+      "enlace": "https://kiwi.com/u/d2kjutjfx8"
      },
      {
       "destino": "Bucarest",
       "ida": "2026-12-04",
       "vuelta": "2026-12-07",
-      "precio": 152,
+      "precio": 177,
       "compania": "Wizz Air",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/7q85gtc332"
-     },
-     {
-      "destino": "Melilla",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-08",
-      "precio": 211,
-      "compania": "Iberia",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/kjf32kzuq6"
+      "enlace": "https://kiwi.com/u/xxkydud63f"
      },
      {
       "destino": "Liverpool",
       "ida": "2026-12-05",
       "vuelta": "2026-12-08",
-      "precio": 212,
+      "precio": 196,
       "compania": "easyJet",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/pvwnrgdb63"
+      "enlace": "https://kiwi.com/u/d8q9huhphu"
      },
      {
       "destino": "Madrid",
       "ida": "2026-12-05",
       "vuelta": "2026-12-07",
-      "precio": 214,
+      "precio": 209,
       "compania": "Iberia",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/q7f5wnkzt5"
+      "enlace": "https://kiwi.com/u/ktujuwmx9y"
+     },
+     {
+      "destino": "Melilla",
+      "ida": "2026-12-04",
+      "vuelta": "2026-12-08",
+      "precio": 219,
+      "compania": "Iberia",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/kzzn5vrk5u"
      },
      {
       "destino": "Londres",
       "ida": "2026-12-05",
       "vuelta": "2026-12-07",
-      "precio": 281,
+      "precio": 263,
       "compania": "easyJet",
       "escalas": "directo",
       "nota": "Gatwick",
-      "enlace": "https://kiwi.com/u/zgbhqv6zxk"
+      "enlace": "https://kiwi.com/u/yturrkyqy9"
      }
     ]
    },
@@ -5629,57 +5552,56 @@
      {
       "destino": "Madrid",
       "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 94,
-      "compania": "Iberia / Volotea",
+      "vuelta": "2026-12-08",
+      "precio": 76,
+      "compania": "Volotea",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/mzfggm5nw9"
+      "enlace": "https://kiwi.com/u/jnzwj6459f"
      },
      {
       "destino": "Barcelona",
       "ida": "2026-12-05",
       "vuelta": "2026-12-07",
-      "precio": 122,
+      "precio": 134,
       "compania": "Vueling",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/5fpkuh4fmb"
+      "enlace": "https://kiwi.com/u/cxh8w2dmmy"
      },
      {
       "destino": "Palma de Mallorca",
       "ida": "2026-12-05",
       "vuelta": "2026-12-08",
-      "precio": 138,
+      "precio": 145,
       "compania": "Air Europa / Vueling",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/mrzxzpfzhq"
+      "enlace": "https://kiwi.com/u/7z8btyknq7"
+     },
+     {
+      "destino": "Santander",
+      "ida": "2026-12-04",
+      "vuelta": "2026-12-07",
+      "precio": 183,
+      "compania": "Volotea",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/j6gtth4qtu"
      },
      {
       "destino": "Gran Canaria",
       "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 154,
+      "vuelta": "2026-12-08",
+      "precio": 212,
       "compania": "Vueling",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/zd2pkh7v44"
+      "enlace": "https://kiwi.com/u/ng4gzgm2q3"
      },
      {
-      "destino": "Asturias",
+      "destino": "Melilla",
       "ida": "2026-12-04",
       "vuelta": "2026-12-07",
-      "precio": 160,
-      "compania": "Volotea",
+      "precio": 215,
+      "compania": "Iberia",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/tkmyk2gnhg"
-     },
-     {
-      "destino": "Londres",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-08",
-      "precio": 178,
-      "compania": "Wizz Air",
-      "escalas": "directo",
-      "nota": "Luton",
-      "enlace": "https://kiwi.com/u/q5n4gdjwfs"
+      "enlace": "https://kiwi.com/u/4q2jn6hzdp"
      }
     ]
    },
@@ -5691,57 +5613,56 @@
       "destino": "Palma de Mallorca",
       "ida": "2026-12-05",
       "vuelta": "2026-12-07",
-      "precio": 32,
+      "precio": 40,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/nxf52fbwkj"
-     },
-     {
-      "destino": "Londres",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 75,
-      "compania": "Ryanair / Wizz Air",
-      "escalas": "directo",
-      "nota": "ida a Stansted, vuelta desde Gatwick",
-      "enlace": "https://kiwi.com/u/8jcjtfxspd"
-     },
-     {
-      "destino": "Birmingham",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 79,
-      "compania": "easyJet / Jet2",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/kvrq5s95gz"
+      "enlace": "https://kiwi.com/u/uu8v6v7xwc"
      },
      {
       "destino": "Madrid",
       "ida": "2026-12-05",
       "vuelta": "2026-12-08",
       "precio": 84,
+      "compania": "Volotea / Wizz Air",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/qpyymwhx6q"
+     },
+     {
+      "destino": "Londres",
+      "ida": "2026-12-05",
+      "vuelta": "2026-12-07",
+      "precio": 96,
+      "compania": "Ryanair / Wizz Air",
+      "escalas": "directo",
+      "nota": "ida a Stansted, vuelta desde Gatwick",
+      "enlace": "https://kiwi.com/u/gz7mxmvjfy"
+     },
+     {
+      "destino": "Birmingham",
+      "ida": "2026-12-04",
+      "vuelta": "2026-12-07",
+      "precio": 97,
+      "compania": "Ryanair / Jet2",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/ywqnv3rck5"
+     },
+     {
+      "destino": "Asturias",
+      "ida": "2026-12-05",
+      "vuelta": "2026-12-07",
+      "precio": 119,
+      "compania": "Volotea",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/fsvydq2m8c"
+     },
+     {
+      "destino": "Budapest",
+      "ida": "2026-12-05",
+      "vuelta": "2026-12-07",
+      "precio": 127,
       "compania": "Wizz Air",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/ysk4grv7qu"
-     },
-     {
-      "destino": "Oporto",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 113,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/j8qh9sj4mz"
-     },
-     {
-      "destino": "Milán",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 115,
-      "compania": "Wizz Air / easyJet",
-      "escalas": "directo",
-      "nota": "Malpensa",
-      "enlace": "https://kiwi.com/u/hppvpqq632"
+      "enlace": "https://kiwi.com/u/cgvjdhvvxp"
      }
     ]
    },
@@ -5750,59 +5671,59 @@
     "codigo": "RMU",
     "vuelos": [
      {
-      "destino": "Mánchester",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-08",
-      "precio": 119,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/swxv424qc6"
-     },
-     {
-      "destino": "Dublín",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 132,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/bz8q7zr77c"
-     },
-     {
       "destino": "Birmingham",
       "ida": "2026-12-04",
       "vuelta": "2026-12-07",
-      "precio": 136,
+      "precio": 114,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/ykfp4cpgrf"
-     },
-     {
-      "destino": "Londres",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 197,
-      "compania": "easyJet / Ryanair",
-      "escalas": "directo",
-      "nota": "ida a Gatwick, vuelta desde Stansted",
-      "enlace": "https://kiwi.com/u/qpdzxsyc7m"
-     },
-     {
-      "destino": "Barcelona",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 213,
-      "compania": "Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/9wzhvjb763"
+      "enlace": "https://kiwi.com/u/xy9djzyy8v"
      },
      {
       "destino": "Bilbao",
       "ida": "2026-12-05",
       "vuelta": "2026-12-08",
-      "precio": 223,
+      "precio": 152,
       "compania": "Volotea",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/32w3un94rh"
+      "enlace": "https://kiwi.com/u/ju8kr8hj8k"
+     },
+     {
+      "destino": "Londres",
+      "ida": "2026-12-04",
+      "vuelta": "2026-12-07",
+      "precio": 180,
+      "compania": "Ryanair",
+      "escalas": "directo",
+      "nota": "Stansted",
+      "enlace": "https://kiwi.com/u/v68cfh8ryz"
+     },
+     {
+      "destino": "Mánchester",
+      "ida": "2026-12-04",
+      "vuelta": "2026-12-08",
+      "precio": 183,
+      "compania": "Ryanair",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/yuskv6xrpk"
+     },
+     {
+      "destino": "Dublín",
+      "ida": "2026-12-05",
+      "vuelta": "2026-12-07",
+      "precio": 199,
+      "compania": "Ryanair",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/n6prtvzc7u"
+     },
+     {
+      "destino": "Gran Canaria",
+      "ida": "2026-12-04",
+      "vuelta": "2026-12-08",
+      "precio": 1018,
+      "compania": "Binter",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/nufdfwg96z"
      }
     ]
    }
@@ -5927,37 +5848,6 @@
  },
  "espectaculos": {
   "lista": [
-   {
-    "titulo": "Banda Municipal de Almería: Una mirada a nuestros solistas (3)",
-    "fecha": "2026-11-29",
-    "tipo": "Concierto",
-    "hora": "12:00",
-    "lugar": "Teatro Apolo",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/banda-municipal-de-almeria-una-mirada-a-nuestros-solistas-3/",
-    "fuente": "Turismo de Almería",
-    "gratis": true
-   },
-   {
-    "titulo": "David Dominguez «El raro de los 90, las risas continúan»",
-    "fecha": "2026-11-29",
-    "tipo": "Humor",
-    "hora": "18:30",
-    "lugar": "Auditorio de El Ejido",
-    "municipio": "El Ejido",
-    "enlace": "https://cultura.elejido.es/?ai1ec_event=david-dominguez-el-raro-de-los-90-las-risas-continuan-domingo-29-de-noviembre-auditorio-1830-h",
-    "fuente": "Ayuntamiento de El Ejido"
-   },
-   {
-    "titulo": "OCAL: «Titán». Mahler, 1ª Sinfonía",
-    "fecha": "2026-11-29",
-    "tipo": "Concierto",
-    "hora": "19:00",
-    "lugar": "Auditorio Municipal Maestro Padilla",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/ocal-titan-mahler-1a-sinfonia/",
-    "fuente": "Turismo de Almería"
-   },
    {
     "titulo": "Paco Calavera",
     "fecha": "2026-12-04",
@@ -6633,6 +6523,17 @@
     "municipio": "Roquetas de Mar",
     "enlace": "https://farocultural.roquetasdemar.es/actividad/1872/info-actividad",
     "fuente": "Ayuntamiento de Roquetas de Mar"
+   },
+   {
+    "titulo": "Sienna",
+    "fecha": "2027-01-29",
+    "tipo": "Espectáculo",
+    "hora": "21:30",
+    "lugar": "Berlin Social Club",
+    "municipio": "Almería",
+    "precio": "19,80 €",
+    "enlace": "https://www.turismodealmeria.org/evento/sienna/",
+    "fuente": "Turismo de Almería"
    }
   ],
   "fuentes": [
@@ -6641,6 +6542,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-11-29"
+  "dia": "2026-11-30"
  }
 }
