@@ -312,8 +312,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-11-30",
- "actualizado": "2026-11-30T06:17+01:00",
+ "sorteosBuscado": "2026-12-01",
+ "actualizado": "2026-12-01T06:15+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -812,19 +812,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-11-30",
-  "nombre": "Crema de calabaza",
+  "fecha": "2026-12-01",
+  "nombre": "Olla de trigo",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
    "wind": "light wind",
-   "sky": "Poco nuboso"
+   "sky": "Despejado"
   },
   "recientes": [
-   {
-    "fecha": "2026-11-24",
-    "nombre": "Ensalada de granada"
-   },
    {
     "fecha": "2026-11-25",
     "nombre": "Lentejas con verduras"
@@ -848,12 +844,31 @@
    {
     "fecha": "2026-11-30",
     "nombre": "Crema de calabaza"
+   },
+   {
+    "fecha": "2026-12-01",
+    "nombre": "Olla de trigo"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-01",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/232/20": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/232/21": {
+    "tipo": "lista_provisional",
+    "provincia": "andalucia",
+    "zona": "andalucia"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/232/22": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
    "https://www.juntadeandalucia.es/boja/2026/231/27": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -923,67 +938,9 @@
     "tipo": "convocatoria",
     "provincia": "otra",
     "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/17": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/18": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/19": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/20": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/21": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/22": {
-    "tipo": "otra",
-    "provincia": "andalucia",
-    "zona": "andalucia"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/23": {
-    "tipo": "traslado",
-    "provincia": "andalucia",
-    "zona": "andalucia"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/26": {
-    "tipo": "convocatoria",
-    "provincia": "almeria",
-    "zona": "almeria",
-    "plazo": {
-     "n": 10,
-     "unidad": "habiles",
-     "hasta": "2026-12-10"
-    }
-   },
-   "https://www.juntadeandalucia.es/boja/2026/227/27": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
    }
   },
-  "avisar": [
-   {
-    "url": "https://www.juntadeandalucia.es/boja/2026/227/26",
-    "fecha": "2026-11-24",
-    "boletin": "BOJA",
-    "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio, próximo a quedar vacante, de Jefe/a de Sección Facultativo de Cirugía Ortopédica y Traumatología en el Hospital Universitario Torrecárdenas de Almería (BOJA núm. 222, de 17.11.2026)",
-    "hasta": "2026-12-10"
-   }
-  ]
+  "avisar": []
  },
  "etiquetas": {
   "alim": {
@@ -1009,6 +966,10 @@
    }
   },
   "med": {
+   "R_41/2026": {
+    "sinReceta": null,
+    "devolver": 0.12
+   },
    "R_40/2026": {
     "sinReceta": null,
     "devolver": 0.14
@@ -1067,14 +1028,14 @@
    }
   },
   "ofertas": {
-   "698140": {
+   "698455": {
     "zona": false,
     "zv": 4,
-    "puesto": "OPERADOR/A MONTADOR/A DE VIDEO - MÁLAGA",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-30",
+    "puesto": "Profesor/a 2º Jefe/a de Partida",
+    "entidad": "Servicio Andaluz de Empleo",
+    "hasta": "2026-12-04",
     "nivel": "fp_superior",
-    "experiencia": 0.97,
+    "experiencia": 0.04,
     "colectivo": "general"
    },
    "697735": {
@@ -1085,36 +1046,6 @@
     "hasta": "2026-12-11",
     "nivel": "grado",
     "experiencia": 0.04,
-    "colectivo": "general"
-   },
-   "698107": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "CÁMARA OPERADOR/A - CÁDIZ",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-30",
-    "nivel": "fp_superior",
-    "experiencia": 0.97,
-    "colectivo": "general"
-   },
-   "698092": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "CÁMARA OPERADOR/A - SAN JUAN DE AZNALFARACHE",
-    "entidad": "Canal Sur Radio y Televisión, S.A.",
-    "hasta": "2026-11-30",
-    "nivel": "fp_superior",
-    "experiencia": 0.98,
-    "colectivo": "general"
-   },
-   "697621": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "JEFE/A DE RADIOENLACES Y UNIDADES MÓVILES",
-    "entidad": "Agencia Pública Empresarial de la Radio y Televisión de Andalucía",
-    "hasta": "2026-11-30",
-    "nivel": "grado",
-    "experiencia": 0.58,
     "colectivo": "general"
    },
    "694855": {
@@ -1173,10 +1104,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-11-30"
+  "fecha": "2026-12-01"
  },
  "fap": {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-01",
   "novedades": [
    {
     "tipo": "circular",
@@ -3573,51 +3504,6 @@
  "ayudas": {
   "lista": [
    {
-    "num": "922528",
-    "titulo": "Para la inserción laboral y el fomento de la contratación en el ámbito de la Comunidad Autónoma de Andalucía. Programa Emplea-T (Línea 5). MINIMI GENERAL",
-    "ambito": "Junta de Andalucía",
-    "organo": "Consejería de Empleo, Empresa y Trabajo Autónomo",
-    "estado": "abierta",
-    "desde": "2026-08-06",
-    "hasta": "2026-11-30",
-    "importe": 3500000,
-    "para": [
-     "autónomos y pymes"
-    ],
-    "boletin": "https://juntadeandalucia.es/boja/2026/150/3",
-    "registrada": "2026-07-30"
-   },
-   {
-    "num": "922529",
-    "titulo": "Para la inserción laboral y el fomento de la contratación en el ámbito de la Comunidad Autónoma de Andalucía. Programa Emplea-T (Línea 5). MINIMIS PESCA Y ACUICULTURA",
-    "ambito": "Junta de Andalucía",
-    "organo": "Consejería de Empleo, Empresa y Trabajo Autónomo",
-    "estado": "abierta",
-    "desde": "2026-08-06",
-    "hasta": "2026-11-30",
-    "importe": 500000,
-    "para": [
-     "autónomos y pymes"
-    ],
-    "boletin": "https://juntadeandalucia.es/boja/2026/150/3",
-    "registrada": "2026-07-30"
-   },
-   {
-    "num": "922530",
-    "titulo": "Para la inserción laboral y el fomento de la contratación en el ámbito de la Comunidad Autónoma de Andalucía. Programa Emplea-T (Línea 5). MINIMIS SECTOR AGRÍCOLA",
-    "ambito": "Junta de Andalucía",
-    "organo": "Consejería de Empleo, Empresa y Trabajo Autónomo",
-    "estado": "abierta",
-    "desde": "2026-08-06",
-    "hasta": "2026-11-30",
-    "importe": 1000000,
-    "para": [
-     "autónomos y pymes"
-    ],
-    "boletin": "https://juntadeandalucia.es/boja/2026/150/3",
-    "registrada": "2026-07-30"
-   },
-   {
     "num": "877024",
     "titulo": "Ayudas económicas, en régimen de concurrencia no competitiva, Línea 1 Ayudas económicas a víctimas de violencia de género, recuperacion psicosocial 2026",
     "ambito": "Junta de Andalucía",
@@ -4081,23 +3967,10 @@
   ],
   "fuente": "Base de Datos Nacional de Subvenciones (BDNS)",
   "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-  "dia": "2026-11-28"
+  "dia": "2026-12-01"
  },
  "cursos": {
   "presenciales": [
-   {
-    "id": "2334",
-    "codigo": "COMT0211",
-    "nombre": "Actividades auxiliares de comercio",
-    "fin": "2026-11-30",
-    "inicio": "2027-01-07",
-    "horas": 270,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Huércal de Almería",
-    "km": 54
-   },
    {
     "id": "399",
     "codigo": "INAD0002",
@@ -4216,19 +4089,6 @@
     "km": 50
    },
    {
-    "id": "409",
-    "codigo": "COMT09",
-    "nombre": "Psicología aplicada a las ventas",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-15",
-    "horas": 40,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "tarde",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
     "id": "408",
     "codigo": "COMT09",
     "nombre": "Psicología aplicada a las ventas",
@@ -4238,6 +4098,19 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "409",
+    "codigo": "COMT09",
+    "nombre": "Psicología aplicada a las ventas",
+    "fin": "2026-12-15",
+    "inicio": "2027-01-15",
+    "horas": 40,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "tarde",
     "municipio": "Almería",
     "km": 50
    },
@@ -4554,61 +4427,6 @@
    }
   ],
   "linea": [
-   {
-    "id": "95",
-    "codigo": "COMT17",
-    "nombre": "Bases de datos de clientela: segmentación y explotación comercial",
-    "fin": "2026-11-30",
-    "inicio": "2026-12-18",
-    "horas": 20,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "día completo"
-   },
-   {
-    "id": "112",
-    "codigo": "SEAD097PO",
-    "nombre": "Gestión de la PRL en PYMES y micropymes",
-    "fin": "2026-11-30",
-    "inicio": "2026-12-09",
-    "horas": 30,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "día completo"
-   },
-   {
-    "id": "2970",
-    "codigo": "MF0239",
-    "nombre": "Operaciones de venta",
-    "fin": "2026-11-30",
-    "inicio": "2026-12-28",
-    "horas": 160,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "mañana"
-   },
-   {
-    "id": "2873",
-    "codigo": "MF0971",
-    "nombre": "Reproducción y archivo",
-    "fin": "2026-11-30",
-    "inicio": "2026-12-10",
-    "horas": 120,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2929",
-    "codigo": "MF1973",
-    "nombre": "Sistemas de gestión ambiental",
-    "fin": "2026-11-30",
-    "inicio": "2026-12-10",
-    "horas": 150,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
    {
     "id": "2952",
     "codigo": "MF1443",
@@ -4993,12 +4811,67 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "tarde"
+   },
+   {
+    "id": "2820",
+    "codigo": "MF0977",
+    "nombre": "Lengua extranjera profesional para la gestión administrativa en la relación con el cliente",
+    "fin": "2026-12-18",
+    "inicio": "2027-01-21",
+    "horas": 90,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
+    "id": "87",
+    "codigo": "SSCE0137",
+    "nombre": "Metodologías activas para la formación permanente en las cooperativas",
+    "fin": "2026-12-18",
+    "inicio": "2027-01-26",
+    "horas": 40,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
+    "id": "76",
+    "codigo": "SSCE0137",
+    "nombre": "Metodologías activas para la formación permanente en las cooperativas",
+    "fin": "2026-12-18",
+    "inicio": "2027-01-26",
+    "horas": 40,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
+    "id": "2207",
+    "codigo": "HOTR0208",
+    "nombre": "Operaciones básicas de restaurante y BAR",
+    "fin": "2026-12-18",
+    "inicio": "2027-01-19",
+    "horas": 290,
+    "para": "desempleadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
+    "id": "2880",
+    "codigo": "MF0239",
+    "nombre": "Operaciones de venta",
+    "fin": "2026-12-18",
+    "inicio": "2027-01-14",
+    "horas": 160,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
    }
   ],
-  "lineaTotal": 99,
+  "lineaTotal": 94,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-11-30"
+  "dia": "2026-12-01"
  },
  "polen": {
   "estacion": "Almería",
@@ -5215,7 +5088,7 @@
     ]
    }
   ],
-  "dias": 383,
+  "dias": 382,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -5752,91 +5625,81 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-11-23",
+  "fecha": "2026-12-01",
   "peliculas": [
+   {
+    "titulo": "Hechizo: Bienvenidos a Hexe",
+    "horas": [
+     "16:00",
+     "17:00",
+     "18:10",
+     "19:15",
+     "20:20",
+     "21:30"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Ahora los suegros son ellos",
+    "horas": [
+     "16:15",
+     "18:30",
+     "20:30",
+     "21:45",
+     "22:40"
+    ],
+    "version": "Versión doblada"
+   },
    {
     "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
     "horas": [
      "16:00",
      "17:45",
-     "19:00",
+     "19:10",
      "20:45",
      "22:00"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "El director",
+    "titulo": "Scrooge y los fantasmas de la Navidad",
     "horas": [
      "16:00",
-     "18:15",
-     "20:30",
+     "18:10",
      "22:40"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Cómo robar un banco",
-    "horas": [
-     "15:50",
-     "22:35"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "La otra madre",
-    "horas": [
-     "16:00"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "La Bola Negra",
-    "horas": [
-     "16:15",
-     "19:10"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Karateka",
-    "horas": [
-     "16:15"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Ratones al ataque: Operación Navidad",
     "horas": [
-     "16:20"
+     "16:10"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "El gato con sombrero",
     "horas": [
-     "18:00"
+     "17:00"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "Scrooge y los fantasmas de la Navidad",
+    "titulo": "La Bola Negra",
     "horas": [
-     "18:10",
-     "20:30",
-     "22:35"
+     "18:50"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Ruega por nosotras",
     "horas": [
-     "20:10"
+     "20:20"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "En el corazón de la bestia",
+    "titulo": "El director",
     "horas": [
      "22:30"
     ],
@@ -6242,6 +6105,16 @@
     "fuente": "Turismo de Almería"
    },
    {
+    "titulo": "Quedada de elfos",
+    "fecha": "2026-12-23",
+    "tipo": "Espectáculo",
+    "hora": "18:00",
+    "lugar": "Puerta de Purchena",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/quedada-de-elfos-fiesta-del-elfo-en-la-puerta-de-purchena/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "Navidad El Ejido 2026",
     "fecha": "2026-12-23",
     "tipo": "Espectáculo",
@@ -6494,6 +6367,17 @@
     "fuente": "Turismo de Almería"
    },
    {
+    "titulo": "Los barones - cain",
+    "fecha": "2027-01-23",
+    "tipo": "Concierto",
+    "hora": "20:00",
+    "lugar": "Teatro Calderón de la Barca",
+    "municipio": "Motril",
+    "precio": "9.00€",
+    "enlace": "https://motrilturismo.com/es/agenda/barones-cain",
+    "fuente": "Motril Turismo"
+   },
+   {
     "titulo": "Ser adulta es un marrón",
     "fecha": "2027-01-23",
     "tipo": "Espectáculo",
@@ -6534,6 +6418,38 @@
     "precio": "19,80 €",
     "enlace": "https://www.turismodealmeria.org/evento/sienna/",
     "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Monólogo. Makeba sin sentido",
+    "fecha": "2027-01-30",
+    "tipo": "Humor",
+    "hora": "19:00",
+    "lugar": "Sala emma",
+    "municipio": "Almería",
+    "precio": "12 €",
+    "enlace": "https://www.turismodealmeria.org/evento/monologo-makeba-sin-sentido/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Ballet de Kiev, El Cascanueces",
+    "fecha": "2027-01-30",
+    "tipo": "Danza",
+    "hora": "21:00",
+    "lugar": "Teatro Auditorio de Roquetas",
+    "municipio": "Roquetas de Mar",
+    "enlace": "https://farocultural.roquetasdemar.es/actividad/1878/info-actividad",
+    "fuente": "Ayuntamiento de Roquetas de Mar"
+   },
+   {
+    "titulo": "Pedrá (tributo a Extremoduro)",
+    "fecha": "2027-01-30",
+    "tipo": "Concierto",
+    "hora": "21:00",
+    "lugar": "Berlin Social Club",
+    "municipio": "Almería",
+    "precio": "19,80 €",
+    "enlace": "https://www.turismodealmeria.org/evento/pedra-tributo-a-extremoduro/",
+    "fuente": "Turismo de Almería"
    }
   ],
   "fuentes": [
@@ -6542,6 +6458,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-11-30"
+  "dia": "2026-12-01"
  }
 }
