@@ -179,6 +179,9 @@
   "922096",
   "922164",
   "922234",
+  "922528",
+  "922529",
+  "922530",
   "923162",
   "923975",
   "924013",
@@ -228,20 +231,20 @@
   "vale": "2026-11-23"
  },
  "fallos": {
-  "cine": {
-   "desde": "2026-11-24"
-  },
   "estafas": {
    "desde": "2026-11-30"
   },
-  "fuente iss": {
-   "desde": "2026-11-28"
+  "fuente alimentarias": {
+   "desde": "2026-12-01"
+  },
+  "fuente farmacias": {
+   "desde": "2026-12-01"
   },
   "fuente rfep": {
    "desde": "2026-11-27"
   },
-  "vuelos": {
-   "desde": "2026-11-29"
+  "fuente sae": {
+   "desde": "2026-12-01"
   }
  },
  "fechasEjido": {
