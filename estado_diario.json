@@ -211,7 +211,8 @@
   "937101",
   "937102",
   "938972",
-  "943021"
+  "943021",
+  "945973"
  ],
  "estafasVistas": [
   "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
@@ -231,19 +232,19 @@
   "vale": "2026-11-23"
  },
  "fallos": {
-  "estafas": {
-   "desde": "2026-11-30"
-  },
-  "fuente alimentarias": {
-   "desde": "2026-12-01"
+  "cine": {
+   "desde": "2026-12-02"
   },
   "fuente farmacias": {
    "desde": "2026-12-01"
   },
+  "fuente gasolina": {
+   "desde": "2026-12-02"
+  },
   "fuente rfep": {
    "desde": "2026-11-27"
   },
-  "fuente sae": {
+  "vuelos": {
    "desde": "2026-12-01"
   }
  },
@@ -270,7 +271,6 @@
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03",
   "https://cultura.elejido.es/?ai1ec_event=otono-cultural-2026-el-ejido-ciclo-de-cine-mediterraneo-love-me-tender-martes-15-de-diciembre-2030h": "2026-12-15",
-  "https://cultura.elejido.es/?ai1ec_event=otono-cultural-2026-el-ejido-ciclo-de-cine-mediterraneo-tres-adioses-martes-1-de-diciembre-2030h": "2026-12-01",
   "https://cultura.elejido.es/?ai1ec_event=toni-bright-magia-de-la-mente-creer-es-poder-domingo-20-de-diciembre-auditorio-1830-h": "2026-12-20",
   "https://cultura.elejido.es/?ai1ec_event=visitas-guiadas-al-yacimiento-de-ciavieja-de-guia-una-arqueologa-sabado-12-de-septiembre-2": "2026-12-12"
  },
