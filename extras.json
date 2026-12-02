@@ -312,8 +312,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-01",
- "actualizado": "2026-12-01T06:15+01:00",
+ "sorteosBuscado": "2026-12-02",
+ "actualizado": "2026-12-02T06:13+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -812,19 +812,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-01",
-  "nombre": "Olla de trigo",
+  "fecha": "2026-12-02",
+  "nombre": "Ensalada de aguacate y mandarina",
   "tiempo": {
-   "temperature": "cool",
+   "temperature": "mild",
    "rain": "dry",
    "wind": "light wind",
-   "sky": "Despejado"
+   "sky": "Poco nuboso"
   },
   "recientes": [
-   {
-    "fecha": "2026-11-25",
-    "nombre": "Lentejas con verduras"
-   },
    {
     "fecha": "2026-11-26",
     "nombre": "Crema de puerros"
@@ -848,12 +844,31 @@
    {
     "fecha": "2026-12-01",
     "nombre": "Olla de trigo"
+   },
+   {
+    "fecha": "2026-12-02",
+    "nombre": "Ensalada de aguacate y mandarina"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/233/21": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/233/22": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/233/23": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
    "https://www.juntadeandalucia.es/boja/2026/232/20": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -925,16 +940,6 @@
     "zona": "andalucia"
    },
    "https://www.juntadeandalucia.es/boja/2026/229/28": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/228/19": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/228/20": {
     "tipo": "convocatoria",
     "provincia": "otra",
     "zona": "otra"
@@ -1028,6 +1033,36 @@
    }
   },
   "ofertas": {
+   "698644": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Auxiliar del Medio Natural Biodiversidad",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-06",
+    "nivel": "eso",
+    "experiencia": 0.72,
+    "colectivo": "general"
+   },
+   "698650": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Auxiliar del Medio Natural Biodiversidad",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-06",
+    "nivel": "eso",
+    "experiencia": 0.77,
+    "colectivo": "general"
+   },
+   "698647": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Auxiliar del Medio Natural Biodiversidad",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-06",
+    "nivel": "eso",
+    "experiencia": 0.7,
+    "colectivo": "general"
+   },
    "698455": {
     "zona": false,
     "zv": 4,
@@ -1036,6 +1071,16 @@
     "hasta": "2026-12-04",
     "nivel": "fp_superior",
     "experiencia": 0.04,
+    "colectivo": "general"
+   },
+   "698713": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a en el Departamento de Ingeniería y Soluciones.",
+    "entidad": "Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A.M.P. (SANDETEL)",
+    "hasta": "2026-12-30",
+    "nivel": "grado",
+    "experiencia": 0.1,
     "colectivo": "general"
    },
    "697735": {
@@ -1090,24 +1135,54 @@
    }
   },
   "sae": {
-   "01-2026-49596": {
+   "01-2026-53736": {
     "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.08
+   },
+   "01-2026-53723": {
+    "nivel": "no_consta",
+    "entidad": "junta",
+    "colectivo": "general",
+    "experiencia": 0.07
+   },
+   "01-2026-54106": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.06
+   },
+   "01-2026-54109": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.06
+   },
+   "01-2026-54114": {
+    "nivel": "no_consta",
     "entidad": "otra",
     "colectivo": "general",
     "experiencia": 0.07
    },
-   "01-2026-52693": {
+   "01-2026-54117": {
     "nivel": "no_consta",
-    "entidad": "ayuntamiento",
+    "entidad": "otra",
     "colectivo": "general",
-    "experiencia": 0.07
+    "experiencia": 0.06
+   },
+   "01-2026-53855": {
+    "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.06
    }
   },
   "agenda": {},
-  "fecha": "2026-12-01"
+  "fecha": "2026-12-02"
  },
  "fap": {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "novedades": [
    {
     "tipo": "circular",
@@ -4549,6 +4624,17 @@
     "horario": "mañana"
    },
    {
+    "id": "95",
+    "codigo": "COMT17",
+    "nombre": "Bases de datos de clientela: segmentación y explotación comercial",
+    "fin": "2026-12-09",
+    "inicio": "2026-12-18",
+    "horas": 20,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
     "id": "2870",
     "codigo": "MF0979",
     "nombre": "Gestión operativa de tesorería",
@@ -4824,7 +4910,7 @@
     "horario": "día completo"
    },
    {
-    "id": "87",
+    "id": "76",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4835,7 +4921,7 @@
     "horario": "día completo"
    },
    {
-    "id": "76",
+    "id": "87",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4855,23 +4941,12 @@
     "para": "desempleadas",
     "modalidad": "en línea",
     "horario": "día completo"
-   },
-   {
-    "id": "2880",
-    "codigo": "MF0239",
-    "nombre": "Operaciones de venta",
-    "fin": "2026-12-18",
-    "inicio": "2027-01-14",
-    "horas": 160,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
    }
   ],
-  "lineaTotal": 94,
+  "lineaTotal": 96,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-01"
+  "dia": "2026-12-02"
  },
  "polen": {
   "estacion": "Almería",
@@ -5088,12 +5163,21 @@
     ]
    }
   ],
-  "dias": 382,
+  "dias": 381,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
  "actividades": {
   "lista": [
+   {
+    "titulo": "Almería Cup, torneo internacional de fútbol base",
+    "inicio": "2026-12-06",
+    "fin": "2026-12-08",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/almeria-cup-futbol-base/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
    {
     "titulo": "Sendero Urbano en Granada Iluminada",
     "inicio": "2026-12-06",
@@ -5164,6 +5248,16 @@
     "precio": "Por determinar",
     "detalle": "4 h · dificultad baja · desde 10 años",
     "inscripcion": "inscripción: 677 942 005 (Juventud)"
+   },
+   {
+    "titulo": "Delfines de Aguadulce",
+    "inicio": "2027-01-16",
+    "hora": "12:00",
+    "lugar": "Pabellón de Historia Natural, PHN",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/delfines-de-aguadulce/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
    }
   ],
   "fuentes": [
@@ -5171,7 +5265,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-11-30"
+  "dia": "2026-12-02"
  },
  "sasOfertas": {
   "lista": [
@@ -5186,8 +5280,8 @@
     "titulo": "Convocatoria Pública para la Provisión Temporal de un puesto de Técnico Medio Función Administrativa opción Administración General para el AGS Sur de Granada.",
     "puesto": "Técnico Medio Función Administrativa opción Administración General",
     "enlace": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ooe_file/401463/88122/107080",
-    "docs": 2,
-    "estado": "lista provisional de admitidos",
+    "docs": 3,
+    "estado": "lista definitiva de admitidos",
     "plazo": null
    },
    {
@@ -5342,265 +5436,15 @@
   ]
  },
  "puente": {
-  "desde": "2026-12-05",
-  "hasta": "2026-12-08",
+  "desde": "2026-12-25",
+  "hasta": "2026-12-27",
   "festivos": [
    {
-    "fecha": "2026-12-07",
-    "nombre": "Día de la Constitución Española"
-   },
-   {
-    "fecha": "2026-12-08",
-    "nombre": "Inmaculada Concepción"
+    "fecha": "2026-12-25",
+    "nombre": "Natividad del Señor"
    }
   ],
-  "fuente": "Festivos: calendario laboral de la Junta de Andalucía. Vuelos: Kiwi.com",
-  "buscado": "2026-11-30",
-  "aeropuertos": [
-   {
-    "origen": "Almería",
-    "codigo": "LEI",
-    "vuelos": [
-     {
-      "destino": "Sevilla",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 167,
-      "compania": "Iberia",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/d2kjutjfx8"
-     },
-     {
-      "destino": "Bucarest",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 177,
-      "compania": "Wizz Air",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/xxkydud63f"
-     },
-     {
-      "destino": "Liverpool",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-08",
-      "precio": 196,
-      "compania": "easyJet",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/d8q9huhphu"
-     },
-     {
-      "destino": "Madrid",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 209,
-      "compania": "Iberia",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/ktujuwmx9y"
-     },
-     {
-      "destino": "Melilla",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-08",
-      "precio": 219,
-      "compania": "Iberia",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/kzzn5vrk5u"
-     },
-     {
-      "destino": "Londres",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 263,
-      "compania": "easyJet",
-      "escalas": "directo",
-      "nota": "Gatwick",
-      "enlace": "https://kiwi.com/u/yturrkyqy9"
-     }
-    ]
-   },
-   {
-    "origen": "Granada",
-    "codigo": "GRX",
-    "vuelos": [
-     {
-      "destino": "Madrid",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-08",
-      "precio": 76,
-      "compania": "Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/jnzwj6459f"
-     },
-     {
-      "destino": "Barcelona",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 134,
-      "compania": "Vueling",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/cxh8w2dmmy"
-     },
-     {
-      "destino": "Palma de Mallorca",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-08",
-      "precio": 145,
-      "compania": "Air Europa / Vueling",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/7z8btyknq7"
-     },
-     {
-      "destino": "Santander",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 183,
-      "compania": "Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/j6gtth4qtu"
-     },
-     {
-      "destino": "Gran Canaria",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-08",
-      "precio": 212,
-      "compania": "Vueling",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/ng4gzgm2q3"
-     },
-     {
-      "destino": "Melilla",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 215,
-      "compania": "Iberia",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/4q2jn6hzdp"
-     }
-    ]
-   },
-   {
-    "origen": "Málaga",
-    "codigo": "AGP",
-    "vuelos": [
-     {
-      "destino": "Palma de Mallorca",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 40,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/uu8v6v7xwc"
-     },
-     {
-      "destino": "Madrid",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-08",
-      "precio": 84,
-      "compania": "Volotea / Wizz Air",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/qpyymwhx6q"
-     },
-     {
-      "destino": "Londres",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 96,
-      "compania": "Ryanair / Wizz Air",
-      "escalas": "directo",
-      "nota": "ida a Stansted, vuelta desde Gatwick",
-      "enlace": "https://kiwi.com/u/gz7mxmvjfy"
-     },
-     {
-      "destino": "Birmingham",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 97,
-      "compania": "Ryanair / Jet2",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/ywqnv3rck5"
-     },
-     {
-      "destino": "Asturias",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 119,
-      "compania": "Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/fsvydq2m8c"
-     },
-     {
-      "destino": "Budapest",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 127,
-      "compania": "Wizz Air",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/cgvjdhvvxp"
-     }
-    ]
-   },
-   {
-    "origen": "Murcia",
-    "codigo": "RMU",
-    "vuelos": [
-     {
-      "destino": "Birmingham",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 114,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/xy9djzyy8v"
-     },
-     {
-      "destino": "Bilbao",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-08",
-      "precio": 152,
-      "compania": "Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/ju8kr8hj8k"
-     },
-     {
-      "destino": "Londres",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-07",
-      "precio": 180,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "nota": "Stansted",
-      "enlace": "https://kiwi.com/u/v68cfh8ryz"
-     },
-     {
-      "destino": "Mánchester",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-08",
-      "precio": 183,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/yuskv6xrpk"
-     },
-     {
-      "destino": "Dublín",
-      "ida": "2026-12-05",
-      "vuelta": "2026-12-07",
-      "precio": 199,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/n6prtvzc7u"
-     },
-     {
-      "destino": "Gran Canaria",
-      "ida": "2026-12-04",
-      "vuelta": "2026-12-08",
-      "precio": 1018,
-      "compania": "Binter",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/nufdfwg96z"
-     }
-    ]
-   }
-  ]
+  "fuente": "Festivos: calendario laboral de la Junta de Andalucía. Vuelos: Kiwi.com"
  },
  "estafas": {
   "lista": [
