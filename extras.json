@@ -312,8 +312,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-02",
- "actualizado": "2026-12-02T06:13+01:00",
+ "sorteosBuscado": "2026-12-03",
+ "actualizado": "2026-12-03T06:13+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -812,8 +812,8 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-02",
-  "nombre": "Ensalada de aguacate y mandarina",
+  "fecha": "2026-12-03",
+  "nombre": "Lentejas con verduras",
   "tiempo": {
    "temperature": "mild",
    "rain": "dry",
@@ -821,10 +821,6 @@
    "sky": "Poco nuboso"
   },
   "recientes": [
-   {
-    "fecha": "2026-11-26",
-    "nombre": "Crema de puerros"
-   },
    {
     "fecha": "2026-11-27",
     "nombre": "Sopa de ajo"
@@ -848,12 +844,46 @@
    {
     "fecha": "2026-12-02",
     "nombre": "Ensalada de aguacate y mandarina"
+   },
+   {
+    "fecha": "2026-12-03",
+    "nombre": "Lentejas con verduras"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/234/20": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "costa_granada",
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-21"
+    }
+   },
+   "https://www.juntadeandalucia.es/boja/2026/234/21": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/234/22": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/234/23": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/234/24": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
    "https://www.juntadeandalucia.es/boja/2026/233/21": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -923,39 +953,23 @@
     "tipo": "convocatoria",
     "provincia": "otra",
     "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/229/25": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/229/26": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/229/27": {
-    "tipo": "lista_provisional",
-    "provincia": "andalucia",
-    "zona": "andalucia"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/229/28": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
    }
   },
-  "avisar": []
+  "avisar": [
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2026/234/20",
+    "fecha": "2026-12-03",
+    "boletin": "BOJA",
+    "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio, próximo a quedar vacante, de Jefe/a de Grupo de Gestión y Servicios en el Área de Gestión Sanitaria Sur de Granada",
+    "hasta": "2026-12-21"
+   }
+  ]
  },
  "etiquetas": {
   "alim": {
    "https://www.aesan.gob.es/alertas/2026_87_ampliacion": {
     "alergeno": "ninguno",
     "producto": "otro"
-   },
-   "https://www.aesan.gob.es/alertas/2026_88": {
-    "alergeno": "ninguno",
-    "producto": "frutas_verduras"
    },
    "https://www.aesan.gob.es/alertas/2026_89": {
     "alergeno": "mostaza",
@@ -1033,14 +1047,24 @@
    }
   },
   "ofertas": {
-   "698644": {
+   "694930": {
     "zona": false,
     "zv": 4,
-    "puesto": "Auxiliar del Medio Natural Biodiversidad",
+    "puesto": "Jefatura de Gestión de Asesoría Jurídica",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-18",
+    "nivel": "grado",
+    "experiencia": 0.86,
+    "colectivo": "general"
+   },
+   "698683": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Auxiliar Operativo/Auxiliar Analista",
     "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
     "hasta": "2026-12-06",
     "nivel": "eso",
-    "experiencia": 0.72,
+    "experiencia": 0.59,
     "colectivo": "general"
    },
    "698650": {
@@ -1061,6 +1085,16 @@
     "hasta": "2026-12-06",
     "nivel": "eso",
     "experiencia": 0.7,
+    "colectivo": "general"
+   },
+   "698644": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Auxiliar del Medio Natural Biodiversidad",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-06",
+    "nivel": "eso",
+    "experiencia": 0.72,
     "colectivo": "general"
    },
    "698455": {
@@ -1093,20 +1127,20 @@
     "experiencia": 0.04,
     "colectivo": "general"
    },
-   "694855": {
+   "694852": {
     "zona": false,
     "zv": 4,
-    "puesto": "Técnico/a de Fomento de la Investigación - 2489",
+    "puesto": "Responsable de Control Económico y Presupuestario -2488",
     "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
     "hasta": "2026-12-09",
     "nivel": "grado",
     "experiencia": 0.94,
     "colectivo": "general"
    },
-   "694852": {
+   "694855": {
     "zona": false,
     "zv": 4,
-    "puesto": "Responsable de Control Económico y Presupuestario -2488",
+    "puesto": "Técnico/a de Fomento de la Investigación - 2489",
     "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
     "hasta": "2026-12-09",
     "nivel": "grado",
@@ -1130,6 +1164,16 @@
     "entidad": "Fundación Pública Andaluza Parque Tecnológico de Ciencias de la Salud de Granada",
     "hasta": "2026-12-04",
     "nivel": "fp_superior",
+    "experiencia": 0.04,
+    "colectivo": "general"
+   },
+   "681568": {
+    "zona": true,
+    "zv": 4,
+    "puesto": "Bolsa de trabajo temporal",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-28",
+    "nivel": "sin_titulo",
     "experiencia": 0.04,
     "colectivo": "general"
    }
@@ -1171,6 +1215,36 @@
     "colectivo": "general",
     "experiencia": 0.06
    },
+   "01-2026-54118": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.06
+   },
+   "01-2026-54130": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.06
+   },
+   "01-2026-54131": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.07
+   },
+   "01-2026-54132": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.06
+   },
+   "01-2026-54483": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.07
+   },
    "01-2026-53855": {
     "nivel": "grado",
     "entidad": "otra",
@@ -1179,10 +1253,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-02"
+  "fecha": "2026-12-03"
  },
  "fap": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "novedades": [
    {
     "tipo": "circular",
@@ -3644,11 +3718,13 @@
     "ambito": "Junta de Andalucía",
     "organo": "Consejería de Empleo, Empresa y Trabajo Autónomo",
     "estado": "abierta",
+    "desde": "2026-12-03",
     "hasta": "2027-01-29",
     "importe": 28800,
     "para": [
      "autónomos y pymes"
     ],
+    "boletin": "https://juntadeandalucia.es/boja/2026/233/2",
     "registrada": "2026-11-24"
    },
    {
@@ -3812,22 +3888,6 @@
     ],
     "boletin": "https://juntadeandalucia.es/boja/2026/185/5",
     "registrada": "2026-09-14"
-   },
-   {
-    "num": "872439",
-    "titulo": "Ayudas a la parada temporal de la flota con puerto base en Andalucía de la modalidad de cerco que faena en el caladero Golfo de Cádiz",
-    "ambito": "Junta de Andalucía",
-    "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
-    "estado": "abierta",
-    "plazo": "Ültimo día hábil de la parada",
-    "importe": 1500000,
-    "para": [
-     "personas",
-     "autónomos y pymes",
-     "empresas"
-    ],
-    "boletin": "https://juntadeandalucia.es/boja/2025/245/3",
-    "registrada": "2025-12-02"
    },
    {
     "num": "903636",
@@ -4042,7 +4102,7 @@
   ],
   "fuente": "Base de Datos Nacional de Subvenciones (BDNS)",
   "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-  "dia": "2026-12-01"
+  "dia": "2026-12-03"
  },
  "cursos": {
   "presenciales": [
@@ -4294,6 +4354,19 @@
     "km": 50
    },
    {
+    "id": "193",
+    "codigo": "INAD01",
+    "nombre": "Seguridad e higiene en la industria alimentaria",
+    "fin": "2026-12-21",
+    "inicio": "2027-01-11",
+    "horas": 60,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
     "id": "403",
     "codigo": "COMT07",
     "nombre": "Gestión básica del almacén",
@@ -4503,17 +4576,6 @@
   ],
   "linea": [
    {
-    "id": "2952",
-    "codigo": "MF1443",
-    "nombre": "Selección, elaboración, adaptación y utilización de materiales, medios y recursos didácticos en formación profesional para el empleo",
-    "fin": "2026-12-02",
-    "inicio": "2027-01-19",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
     "id": "2920",
     "codigo": "MF1001",
     "nombre": "Gestión de la fuerza de ventas y equipos de comerciales",
@@ -4545,17 +4607,6 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "día completo"
-   },
-   {
-    "id": "2829",
-    "codigo": "MF1328",
-    "nombre": "Manipulación y movimientos con transpalés y carretillas de mano",
-    "fin": "2026-12-03",
-    "inicio": "2027-01-11",
-    "horas": 50,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
    },
    {
     "id": "2918",
@@ -4723,6 +4774,17 @@
     "horario": "tarde"
    },
    {
+    "id": "2818",
+    "codigo": "MF0973",
+    "nombre": "Grabación de datos",
+    "fin": "2026-12-14",
+    "inicio": "2027-01-12",
+    "horas": 90,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
     "id": "2865",
     "codigo": "MF0249",
     "nombre": "Higiene y atención sanitaria domiciliaria",
@@ -4787,6 +4849,17 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "tarde"
+   },
+   {
+    "id": "103",
+    "codigo": "ADGN12",
+    "nombre": "Fiscalidad cooperativa avanzada",
+    "fin": "2026-12-16",
+    "inicio": "2027-01-11",
+    "horas": 40,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
    },
    {
     "id": "456756",
@@ -4910,7 +4983,7 @@
     "horario": "día completo"
    },
    {
-    "id": "76",
+    "id": "87",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4921,7 +4994,7 @@
     "horario": "día completo"
    },
    {
-    "id": "87",
+    "id": "76",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4943,10 +5016,10 @@
     "horario": "día completo"
    }
   ],
-  "lineaTotal": 96,
+  "lineaTotal": 98,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-02"
+  "dia": "2026-12-03"
  },
  "polen": {
   "estacion": "Almería",
@@ -5163,12 +5236,42 @@
     ]
    }
   ],
-  "dias": 381,
+  "dias": 380,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
  "actividades": {
   "lista": [
+   {
+    "titulo": "Jam Funk – Port of Spain",
+    "inicio": "2026-12-03",
+    "hora": "22:00",
+    "lugar": "Port of Spain",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/jam-funk-port-of-spain/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
+    "titulo": "Visita las Casas Consistoriales",
+    "inicio": "2026-12-04",
+    "hora": "10:30",
+    "lugar": "Plaza Vieja",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/visita-las-casas-consistoriales/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
+    "titulo": "Fran del Mundo",
+    "inicio": "2026-12-04",
+    "hora": "18:00",
+    "lugar": "Port of Spain",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/fran-del-mundo/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
    {
     "titulo": "Almería Cup, torneo internacional de fútbol base",
     "inicio": "2026-12-06",
@@ -5258,6 +5361,20 @@
     "enlace": "https://www.turismodealmeria.org/evento/delfines-de-aguadulce/",
     "fuente": "Turismo de Almería",
     "gratis": true
+   },
+   {
+    "titulo": "Sendero Camino Mozárabe de Santiago y Minas de Alquife. Jerez del Marquesado",
+    "inicio": "2027-01-17",
+    "lugar": "salida desde Cruz Roja Adra",
+    "enlace": "https://www.adra.es/documents/20122/1266013/Adra+en+la+senda+2026-2027.pdf/10bb8dd4-e94a-10ee-06aa-d364c7e1f254?t=1791286633887",
+    "fuente": "Ayuntamiento de Adra (Adra en la Senda)",
+    "aireLibre": true,
+    "programa": "Adra en la Senda",
+    "hora": "salida a las 07:30",
+    "precio": "15 €",
+    "detalle": "12 km · 4 h · dificultad baja · desnivel 176 m · desde 12 años",
+    "senderismo": true,
+    "inscripcion": "inscripción: 677 942 005 (Juventud)"
    }
   ],
   "fuentes": [
@@ -5265,7 +5382,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-02"
+  "dia": "2026-12-03"
  },
  "sasOfertas": {
   "lista": [
@@ -5469,7 +5586,7 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-03",
   "peliculas": [
    {
     "titulo": "Hechizo: Bienvenidos a Hexe",
@@ -5556,6 +5673,17 @@
  "espectaculos": {
   "lista": [
    {
+    "titulo": "Fran del Mundo",
+    "fecha": "2026-12-04",
+    "tipo": "Espectáculo",
+    "hora": "18:00",
+    "lugar": "Port of Spain",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/fran-del-mundo/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
     "titulo": "Paco Calavera",
     "fecha": "2026-12-04",
     "tipo": "Espectáculo",
@@ -5585,6 +5713,16 @@
     "municipio": "Almería",
     "precio": "15 €",
     "enlace": "https://www.turismodealmeria.org/evento/antonio-gomez-quartet/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Flamenco en La Canastera Tablao Flamenco",
+    "fecha": "2026-12-05",
+    "tipo": "Flamenco",
+    "hora": "18:50",
+    "lugar": "La Canastera - Tablao flamenco",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/flamenco-en-la-canastera-tablao-flamenco/",
     "fuente": "Turismo de Almería"
    },
    {
@@ -5651,6 +5789,17 @@
     "fuente": "Turismo de Almería"
    },
    {
+    "titulo": "Red de Flamenco Joven con el Centro de Flamenco y Danza María Carricondo",
+    "fecha": "2026-12-09",
+    "tipo": "Flamenco",
+    "hora": "19:00",
+    "lugar": "La Guajira",
+    "municipio": "Almería",
+    "precio": "4 €",
+    "enlace": "https://www.turismodealmeria.org/evento/red-de-flamenco-joven-con-el-centro-de-flamenco-y-danza-maria-carricondo/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "«El cielo puede esperar», en el Teatro Apolo",
     "fecha": "2026-12-09",
     "tipo": "Teatro",
@@ -5670,6 +5819,17 @@
     "municipio": "Almería",
     "precio": "10 €",
     "enlace": "https://www.turismodealmeria.org/evento/el-cielo-puede-esperar-gata-teatro/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Flamenco con Lucía Ufarte",
+    "fecha": "2026-12-09",
+    "tipo": "Flamenco",
+    "hora": "22:00",
+    "lugar": "La Guajira",
+    "municipio": "Almería",
+    "precio": "6 €",
+    "enlace": "https://www.turismodealmeria.org/evento/flamenco-con-lucia-ufarte/",
     "fuente": "Turismo de Almería"
    },
    {
@@ -5791,6 +5951,17 @@
     "municipio": "Motril",
     "enlace": "https://motrilturismo.com/es/agenda/navidas-flamenca-motril-al-son-las-ninas",
     "fuente": "Motril Turismo"
+   },
+   {
+    "titulo": "Gala de Navidad 2026",
+    "fecha": "2026-12-13",
+    "tipo": "Espectáculo",
+    "hora": "12:00",
+    "lugar": "Sala emma",
+    "municipio": "Almería",
+    "precio": "5 €",
+    "enlace": "https://www.turismodealmeria.org/evento/gala-de-navidad-2026/",
+    "fuente": "Turismo de Almería"
    },
    {
     "titulo": "Navidad El Ejido 2026",
@@ -6302,6 +6473,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-01"
+  "dia": "2026-12-03"
  }
 }
