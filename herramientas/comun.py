@@ -260,3 +260,19 @@ def fallar(e, codigo=1):
     """Un paso que no ha podido: lo dice en su línea ({"error": …}) y sale con su código; extras.json queda como estaba."""
     decir({"error": str(e)[:200]})
     sys.exit(codigo)
+
+
+REPO_NUBE = "Nenita111/tiempo-datos"
+
+
+def despertar_nube():
+    """4 dic 2026: GitHub apenas lanza el cron de «Página en internet» (de 1 a 4 veces al día desde mediados de noviembre, en vez de
+    cada media hora), así que la página llevaba horas sin datos. Las tareas programadas la piden al acabar (workflow_dispatch por la
+    API REST: la sesión lleva la credencial). Sin gh o sin permiso no pasa nada: queda el cron. Solo desde «__main__» (las pruebas,
+    sin red, llaman a main())."""
+    try:
+        r = subprocess.run(["gh", "api", "-X", "POST", f"repos/{REPO_NUBE}/actions/workflows/nube.yml/dispatches", "-f", "ref=main"],
+                           capture_output=True, text=True, timeout=60)
+        return r.returncode == 0
+    except (OSError, subprocess.SubprocessError):
+        return False

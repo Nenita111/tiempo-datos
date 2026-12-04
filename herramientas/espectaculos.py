@@ -15,7 +15,7 @@ Se guarda en extras.json («espectaculos»: {lista: [{titulo, fecha, hora, lugar
 fuente}], fuentes, dia}). Lo de una fuente que hoy falla se deja como estaba. Imprime una línea JSON: {"espectaculos": N, "fuentes": {…},
 "fallos": […]} o {"error": …} (si fallan todas; sale con 1).
 """
-import datetime as dt, html, json, os, re, sys, time
+import datetime as dt, html, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comun, actividades as A
 

@@ -465,4 +465,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        comun.despertar_nube()   # la página de internet, puesta al día (GitHub apenas lanza su cron)
