@@ -34,10 +34,10 @@ Para cada captura (como mucho 15 por pasada, de la más antigua a la más nueva)
 5. Cómo acaba cada una: «OK», «REVISAR (falta …)» / «REVISAR (no cuadra …)», «ACABADO», «FUERA» o «NO ES SORTEO».
 
 Después del push de la tarea (o si no había nada que subir), en Drive con update_file: «OK», «ACABADO», «FUERA» y «NO ES SORTEO»
-se mueven a «Procesados» (parentId 1lTa7VbZA-nA0Edt5DavBzwr6Ga9ZMTIc) con el título «<estado> – <título original>»; las
+se mueven a «Procesados» (su id la da la tarea: el repositorio es público) con el título «<estado> – <título original>»; las
 «REVISAR (…)» se quedan en su sitio con eso delante del título (y la tarea las salta la próxima vez).
 
 API oficial de Instagram (solo si la variable IG_TOKEN existe: `test -n "$IG_TOKEN"`; nunca la imprimas): lee con read_file_content el
-documento «Cuentas a vigilar» (fileId 1CJM_CuvJWRE998Etx6ofOXSQzQFEDWBc0bhKfveQAUs), quédate con las líneas que empiezan por @ y
+documento «Cuentas a vigilar» (su id la da la tarea), quédate con las líneas que empiezan por @ y
 `python3 herramientas/instagram_oficial.py <cuentas> > /tmp/candidatos.json` (código 3: no configurada). Cada candidato, con las
 reglas del sorteo de arriba y `--fuente "API de Instagram"`; si no trae todos los datos, no se apunta.
