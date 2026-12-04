@@ -468,4 +468,5 @@ if __name__ == "__main__":
     try:
         main()
     finally:
-        comun.despertar_nube()   # la página de internet, puesta al día (GitHub apenas lanza su cron)
+        if "--hace-falta-jev" not in sys.argv:   # la pregunta de antes no cambia nada
+            comun.despertar_nube()   # la página de internet, puesta al día (GitHub apenas lanza su cron)
