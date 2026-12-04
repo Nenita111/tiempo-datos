@@ -1,8 +1,8 @@
 {
-  "versionCode": 79,
-  "versionName": "4.48",
-  "apk": "app/Tiempo.apk",
-  "sha256": "cb6ef402e2066c2516165825af1dcf2fcb1564eaaf9f844c3df29b22e5800e73",
-  "bytes": 1475320,
-  "notas": "4.48: la lluvia del año y lo normal del mes; las horas para remar y las olas; en voz «Buenos días» a la hora que elijas (menú ≡ → Letra, voz y fuentes), las ofertas del SAS de tu categoría y un listado nuevo de la bolsa; en la bolsa, cuánto subes; letra más grande; los números del mando llevan a esa pantalla; copia de seguridad en la tele."
+  "versionCode": 80,
+  "versionName": "4.49",
+  "sha256": "978e4b983788b14fdb7f2aecde34c2802689659d4d29fdeb7f3b4263eaf1c195",
+  "bytes": 1476716,
+  "notas": "4.49: la gasolina, también por el otro servidor del Ministerio cuando el de siempre falla; «Buenos días» dice lo que lleva 2 días o más sin llegar; la copia de seguridad se repone sin frenar la pantalla.",
+  "apk": "app/Tiempo.apk"
 }

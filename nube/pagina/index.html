@@ -1686,7 +1686,6 @@ function lugarSismo(t) {   // «SE GÓJAR.GR» → «Gójar (GR)»
 }
 const hm = m => m >= 60 ? `${Math.floor(m / 60)} h ${dosd(m % 60)}` : `${m} min`;
 const GOTA = `<svg class="g" viewBox="0 0 10 14"><path d="M5 0C5 0 0 6.5 0 9a5 5 0 0 0 10 0C10 6.5 5 0 5 0z"/></svg>`;
-const RAYO = `<svg class="g r" viewBox="0 0 10 14"><path d="M6.5 0 L1 8 H4.5 L3 14 L9.5 5.5 H5.8 Z"/></svg>`;
 /* tormentas: probabilidad por horas que da AEMET (periodos de 6 horas) */
 /* la previsión por horas desde la hora de ahora (Kotlin la recorta al bajarla, cada 30 min: su primera hora puede haber pasado) */
 function horasAhora() {
@@ -2064,6 +2063,17 @@ function paginaEsperando() {
   const l = deAyer().map(t => NOMBRE_FUENTE[t] || t);
   return `<div class="main espera-main"><div class="tile espera"><div class="k">Datos de hoy</div><h2>Poniendo al día los datos de hoy…</h2>
     <p>Lo guardado de ${l.slice(0, -1).join(", ")}${l.length > 1 ? " y " : ""}${l[l.length - 1]} es de ayer: en cuanto llegue lo de hoy, se enseña.</p></div></div>`;
+}
+/* 4.49 (4 dic 2026): lo que lleva 2 días o más sin llegar bien (de lo desfasado, lo que se sabe desde cuándo), para «Buenos días»:
+   [{n: nombre, t: lo último que llegó bien}], primero lo que ha dejado de llegar hace menos (lo que lleva semanas ya se sabe) */
+const PARADA_H = 48;
+const fuentesParadas = () => Object.entries((E && E.desfasadas) || {}).filter(([, t]) => t > 0 && Date.now() - t >= PARADA_H * 36e5)
+  .map(([k, t]) => ({n: NOMBRE_FUENTE[k] || k, t})).sort((a, b) => b.t - a.t);
+function lineaParadas() {
+  const P = fuentesParadas();
+  if (!P.length) return "";
+  const l = P.slice(0, 3).map(x => `${esc(may(x.n))}, desde el ${diaFecha(isoDe(new Date(x.t)))}`);
+  return `<li class="rs-par"><b>Sin llegar</b><span>${l.join(" · ")}${P.length > 3 ? ` y ${P.length - 3} más (menú ≡)` : ""}</span></li>`;
 }
 function textoCaidas(l) {
   const F = E.fuentes || {}, D = E.desfasadas || {}, ok = l.map(t => D[t] || (F[t] || {}).ok || 0), nombres = l.slice(0, 2).map(t => NOMBRE_FUENTE[t] || t).join(" y ") + (l.length > 2 ? ` y ${l.length - 2} más` : "");
@@ -3403,7 +3413,7 @@ function pResumen() {
   const nov = `<div data-f="boja boe x alimentarias" class="tile" style="--i:3"><div class="k">Novedades de las últimas 24 horas</div><ul class="rs-l">
     <li><b>SAS</b><span>${nSas.length ? `${nSas.length} ${nSas.length === 1 ? "novedad" : "novedades"}: ${esc(abreviarSas(nSas[0][1].resumen || nSas[0][1].puesto || nSas[0][1].titulo || ""))}` : "nada nuevo"}</span></li>
     ${(n => n ? `<li><b>Tu categoría</b><span>${n} ${n === 1 ? "oferta o convocatoria" : "ofertas o convocatorias"} de técnico/a de salud en el SAS</span></li>` : "")([...sasBoja(), ...sasBoe()].filter(x => suCategoria(x.resumen)).length + ofertasSas().filter(o => suCategoria(`${o.puesto} ${o.titulo}`)).length)}
-    <li><b>Alertas</b><span>${nAl.length ? `${nAl.length} ${nAl.length === 1 ? "nueva" : "nuevas"}: ${esc(nAl[0][1].titulo || nAl[0][1].producto || nAl[0][1].nombre || "")}` : "nada nuevo"}</span></li></ul></div>`;
+    <li><b>Alertas</b><span>${nAl.length ? `${nAl.length} ${nAl.length === 1 ? "nueva" : "nuevas"}: ${esc(nAl[0][1].titulo || nAl[0][1].producto || nAl[0][1].nombre || "")}` : "nada nuevo"}</span></li>${lineaParadas()}</ul></div>`;
   return `<div class="main" style="grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)"><div class="col" style="grid-template-rows:1fr">${tiempo}</div><div class="col" style="grid-template-rows:auto 1fr">${agenda}${nov}</div></div>`;
 }
 /* 21 nov 2026 (lo pidió Isa: «añade la temperatura del mar» y «calcula cuándo se ve la Estación Espacial»): el agua de la boya, en Ahora
@@ -3823,7 +3833,6 @@ const pNaturaleza = () => `<div class="main" style="grid-template-columns:600px 
    AEMET de las próximas 48 horas. La lluvia del radar, con los rayos encima, está en Ahora. Sale solo si hay algo que contar. ---------- */
 const rayoUltimo = () => { const U = (E.rayos || {}).ultimo; return U && U.t && Date.now() - U.t < 7 * 864e5 ? U : null; };
 const tormentaPrevista48 = () => horasAhora().slice(0, 48).filter(h => (h.tormenta || 0) >= 20);
-const hayTormentas = () => !!(rayosRecientes() || rayoUltimo() || tormentaPrevista48().length);
 /* 4.32 (lo pidió Isa el 7 nov 2026: «junta Ahora y Tormentas»): lo que era la pantalla Tormentas va en Ahora. 4.35 (lo pidió Isa el 8 nov
    2026: «pon las próximas 48 horas en Ahora»): la probabilidad de tormenta va en las 48 horas (con su %, 4.34) y los rayos cerca, aparte
    (los de la última media hora, dibujados encima del radar; el último a 50 km o menos y los días con rayos del último mes) */
@@ -5069,7 +5078,7 @@ function qrSismo(T) {
    ayer y que haya salido en la tele por primera vez hace menos de 24 horas; sin fecha, lo que salió por primera vez hace menos de 24 horas.
    Se apunta en el navegador de la app cuándo se vio cada cosa por primera vez; la primera vez que se usa una lista no se marca nada de ella
    (si no, todo saldría como nuevo). Lo nuevo va delante en su lista. */
-const SESION = Date.now(), CLAVE_VISTOS = "tiempo.vistos", H24 = 864e5;
+const CLAVE_VISTOS = "tiempo.vistos", H24 = 864e5;
 let vistos = {}, primeraSesion = false, guardarVistosT = null;
 try { const v = localStorage.getItem(CLAVE_VISTOS); if (v) vistos = JSON.parse(v) || {}; else primeraSesion = true; } catch (e) { primeraSesion = false; vistos = {}; }
 const claveNuevo = k => `data-visto="${esc(k)}"`;
@@ -6010,7 +6019,6 @@ function cursosVivos() {
   const pre = (C.presenciales || []).filter(c => v(c) && aqui(c)), lin = (C.linea || []).filter(v);
   return {pre: agrupar(pre), lin: agrupar(lin), total: C.lineaTotal || 0, nPre: pre.length, nLin: lin.length};
 }
-const hayAyudas = () => { const c = cursosVivos(); return ayudasVivas().length + c.pre.length + c.lin.length > 0; };
 function itemAyuda(a) {
   const pl = a.estado === "proxima" ? `<span class="pl">se abre el ${diaFecha(a.desde)}${a.hasta ? `, hasta el ${diaFecha(a.hasta)}` : ""}</span>`
     : a.hasta ? `<span class="pl${diasHasta(a.hasta) <= 3 ? " ya" : ""}">solicitudes hasta el ${diaFecha(a.hasta)}</span>${a.plazo ? ` · ${esc(a.plazo)}` : ""}` : `<span class="pl">plazo: ${esc(a.plazo || "sin fecha de cierre")}</span>`;
@@ -6080,13 +6088,6 @@ function tarjetaPolen(i) {
 }
 /* 4.34 (lo pidió Isa el 7 nov 2026: «redistribuye la información en la menor cantidad de pestañas posible y aprovechando los espacios»):
    Terremotos con el mundo (la lista de cerca, su mapa y, a la derecha, el mundo: su mapa y los más fuertes) */
-function pSismosMundo() {
-  if (!E.sismosMundo) return pSismos();
-  if (!E.terremotos) return pMundo();
-  const m = tarjetaMapaCerca(2);
-  return `<div class="main" style="grid-template-columns:minmax(0,0.9fr) minmax(0,1fr) minmax(0,1fr)"><div class="col" style="grid-template-rows:1fr">${tarjetaSismosCerca(!!m)}</div>
-    ${m ? `<div class="col" style="grid-template-rows:1fr">${m}</div>` : ""}<div class="col" style="grid-template-rows:auto minmax(0,1fr)">${tarjetaMundoMapa()}${tarjetaMundoResto(4, true) || tarjetaMundoLista()}</div></div>`;
-}
 /* Empleo con el SAS, las ayudas y los cursos: tres columnas (las ofertas · el SAS y su Bolsa · las ayudas y los cursos), cada lista por turnos */
 /* ---------- 4.38 (lo pidió Isa el 9 nov 2026: «añade las ofertas recientes del sur de Granada, poniente almeriense y Almería capital»): las
    ofertas de provisión temporal del SAS (puestos base, cargos intermedios y puestos directivos) de los últimos 30 días en esos centros, de la
@@ -6309,7 +6310,6 @@ function capaTema(p) {
   const mece = (px, py, dib, du = 5, ro = 2.5, de = 0) => mueve(px, py, dib, "mvMece", du, de, `--ro:${ro}deg;--di:alternate`);
   const late = (px, py, dib, du = 4, sc = 1.06, de = 0) => mueve(px, py, dib, "mvLate", du, de, `--sc:${sc}`);
   const parpadea = (px, py, dib, du = 4, de = 0, op = .3) => mueve(px, py, dib, "mvParpadea", du, de, `--op:${op}`);
-  const onda = (px, py, dib, du = 6, de = 0) => mueve(px, py, dib, "mvOnda", du, de, "--tm:ease-out");
   const cae = (px, py, dib, du, dy, de = 0, dx = 0) => mueve(px, py, dib, "mvCae", du, de, `--dx:${dx}px;--dy:${dy}px;--tm:linear`);
   // el brillo del agua: la línea de una ola, que va y viene sobre ella
   const brillo = (y, A, L, f = 0, du = 9, de = 0) => va(960, y, `<path class="eco" d="${dOlas(y + 12, A, L, f)}"/>`, du, E2(L / 2), 0, de);
