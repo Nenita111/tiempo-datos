@@ -14,7 +14,7 @@ Los robots.txt de las tres dejan esas páginas. La agenda de la Junta ya está e
 
 Imprime una línea JSON: {"actividades": N, "fuentes": {…}, "fallos": […]} o {"error": …} (sale con 1 si fallan todas; deja lo que había).
 """
-import datetime as dt, html, json, os, re, sys, time
+import datetime as dt, html, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comun
 

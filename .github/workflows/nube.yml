@@ -9,7 +9,7 @@ on:
   # también al cambiar la página o la parte de la app que baja los datos (publicar_nube.py): así sale enseguida
   push:
     branches: [main]
-    paths: ["nube/**", ".github/workflows/nube.yml"]
+    paths: ["nube/**", ".github/workflows/nube.yml", "extras.json"]   # y con los datos del día (4 dic 2026: el cron casi no salta)
 permissions:
   contents: read
   pages: write

@@ -14,7 +14,7 @@ las novedades de barco dragón de la Federación Andaluza de Piragüismo (fap.py
 Imprime una línea JSON: {"bien": N (los pasos que fueron bien, sin contarlos uno a uno), "pasos": {solo los que fallaron o fueron sin
 Jev: "sequia": "código 2: …", …}, "sortea2": [candidatos], "agenda_titulares": […],
 "sangre_titulares": […], "agenda": N, "sangre": N,
-"sorteos": N, "cortes": N, "toca": {"vuelos": …, "web": …, "puente": {"ida": […], "vuelta": […]} (solo si toca)}, "subir": ["extras.json", "estado_diario.json"] (lo que se sube si ha cambiado),
+"sorteos": N, "cortes": N, "toca": {"vuelos": …, "web": …, "puente": {"ida": […], "vuelta": […]} (solo si toca)}, "kiwi": cómo cargar su herramienta (si toca), "subir": ["extras.json", "estado_diario.json"] (lo que se sube si ha cambiado),
 "jev": "N respuestas por Composio, M sin respuesta", "rotas": ["fuente: fallo", …], "avisar": ["⚠️ Tele: «vuelos» falla desde el 11 nov: …", …]
 (solo si hay algo que lleva 2 días o más fallando: la tarea lo manda al móvil; se repite cada 7 días mientras siga)}.
 «toca» (4.10, menos tokens): los vuelos, una vez al día (4.13, lo pidió Isa: antes, un día sí y otro no); las búsquedas web de sorteos,
@@ -77,6 +77,8 @@ def toca(x, hoy=None):
 
 
 AVISO_DIAS, AVISO_CADA = 2, 7        # se avisa al móvil de lo que lleva 2 días fallando, y luego cada 7
+# 4 dic 2026: del 1 al 4 dic la tarea no buscó vuelos (seguramente la herramienta de Kiwi.com llegaba sin cargar a la sesión): se lo recuerda la línea
+KIWI = "mcp__Kiwi_com__search-flight (si no está cargada: ToolSearch «select:mcp__Kiwi_com__search-flight»; si no aparece o falla, decirlo)"
 
 
 def dia_corto(d):
@@ -146,6 +148,8 @@ def main():
            "agenda": len(x.get("agenda") or []), "sangre": len((x.get("sangre") or {}).get("colectas") or []),
            "sorteos": len(x.get("sorteos") or []), "cortes": len(x.get("cortes") or []), "toca": toca(x),
            "subir": ["extras.json", comun.ESTADO]}          # lo que hay que subir si ha cambiado: los datos y lo que recuerdan los scripts
+    if res["toca"]["vuelos"] or "puente" in res["toca"]:
+        res["kiwi"] = KIWI
     if cache:
         try: n = len(comun.leer(cache))
         except (OSError, ValueError): n = 0
