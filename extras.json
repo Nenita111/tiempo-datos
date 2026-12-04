@@ -312,8 +312,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-03",
- "actualizado": "2026-12-03T06:13+01:00",
+ "sorteosBuscado": "2026-12-04",
+ "actualizado": "2026-12-04T06:14+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -812,19 +812,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-03",
-  "nombre": "Lentejas con verduras",
+  "fecha": "2026-12-04",
+  "nombre": "Ensalada de granada",
   "tiempo": {
    "temperature": "mild",
    "rain": "dry",
    "wind": "light wind",
-   "sky": "Poco nuboso"
+   "sky": "Despejado"
   },
   "recientes": [
-   {
-    "fecha": "2026-11-27",
-    "nombre": "Sopa de ajo"
-   },
    {
     "fecha": "2026-11-28",
     "nombre": "Potaje de acelgas"
@@ -848,12 +844,36 @@
    {
     "fecha": "2026-12-03",
     "nombre": "Lentejas con verduras"
+   },
+   {
+    "fecha": "2026-12-04",
+    "nombre": "Ensalada de granada"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/235/19": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/235/20": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/235/21": {
+    "tipo": "convocatoria",
+    "provincia": "almeria",
+    "zona": "almeria",
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-22"
+    }
+   },
    "https://www.juntadeandalucia.es/boja/2026/234/20": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -944,24 +964,34 @@
     "provincia": "otra",
     "zona": "otra"
    },
-   "https://www.juntadeandalucia.es/boja/2026/230/19": {
+   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25432": {
     "tipo": "convocatoria",
     "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/230/20": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
+    "zona": "andalucia",
+    "plazo": null
    }
   },
   "avisar": [
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2026/235/21",
+    "fecha": "2026-12-04",
+    "boletin": "BOJA",
+    "resumen": "Anuncia convocatoria pública para cubrir puesto de trabajo de carácter directivo de Subdirección de Enfermería en el Área de Gestión Sanitaria Norte de Almería",
+    "hasta": "2026-12-22"
+   },
    {
     "url": "https://www.juntadeandalucia.es/boja/2026/234/20",
     "fecha": "2026-12-03",
     "boletin": "BOJA",
     "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio, próximo a quedar vacante, de Jefe/a de Grupo de Gestión y Servicios en el Área de Gestión Sanitaria Sur de Granada",
     "hasta": "2026-12-21"
+   },
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25432",
+    "fecha": "2026-12-03",
+    "boletin": "BOE",
+    "resumen": "Convoca concurso de acceso a plaza vinculada de cuerpos docentes universitarios",
+    "hasta": null
    }
   ]
  },
@@ -985,6 +1015,14 @@
    }
   },
   "med": {
+   "R_43/2026": {
+    "sinReceta": null,
+    "devolver": 0.31
+   },
+   "R_42/2026": {
+    "sinReceta": null,
+    "devolver": 0.31
+   },
    "R_41/2026": {
     "sinReceta": null,
     "devolver": 0.12
@@ -1008,13 +1046,12 @@
    "R_36/2026": {
     "sinReceta": false,
     "devolver": 0.26
-   },
-   "R_35/2026": {
-    "sinReceta": null,
-    "devolver": 0.12
    }
   },
   "prod": {
+   "10119940": {
+    "ninos": 0.02
+   },
    "10119934": {
     "ninos": 0.07
    },
@@ -1040,9 +1077,6 @@
     "ninos": 0.02
    },
    "10118818": {
-    "ninos": 0.05
-   },
-   "10118787": {
     "ninos": 0.05
    }
   },
@@ -1127,20 +1161,20 @@
     "experiencia": 0.04,
     "colectivo": "general"
    },
-   "694852": {
+   "694855": {
     "zona": false,
     "zv": 4,
-    "puesto": "Responsable de Control Económico y Presupuestario -2488",
+    "puesto": "Técnico/a de Fomento de la Investigación - 2489",
     "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
     "hasta": "2026-12-09",
     "nivel": "grado",
     "experiencia": 0.94,
     "colectivo": "general"
    },
-   "694855": {
+   "694852": {
     "zona": false,
     "zv": 4,
-    "puesto": "Técnico/a de Fomento de la Investigación - 2489",
+    "puesto": "Responsable de Control Económico y Presupuestario -2488",
     "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
     "hasta": "2026-12-09",
     "nivel": "grado",
@@ -1250,13 +1284,25 @@
     "entidad": "otra",
     "colectivo": "general",
     "experiencia": 0.06
+   },
+   "01-2026-54031": {
+    "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.1
+   },
+   "01-2026-54460": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.07
    }
   },
   "agenda": {},
-  "fecha": "2026-12-03"
+  "fecha": "2026-12-04"
  },
  "fap": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "novedades": [
    {
     "tipo": "circular",
@@ -4053,6 +4099,19 @@
     "lineas": 2
    },
    {
+    "num": "946654",
+    "titulo": "SUBV. DIRECTA ADIARA \"V edición del evento “Mujeres y Liderazgo en Andalucía",
+    "ambito": "Diputación de Almería",
+    "organo": "Diputación Provincial de Almería",
+    "estado": "abierta",
+    "plazo": "sin fecha de cierre",
+    "importe": 3000,
+    "para": [
+     "autónomos y pymes"
+    ],
+    "registrada": "2026-12-03"
+   },
+   {
     "num": "932330",
     "titulo": "Subvenciones para apoyo a mujeres empresarias (autónomas y profesionales) de la provincia de Almería 2026",
     "ambito": "Diputación de Almería",
@@ -4102,23 +4161,10 @@
   ],
   "fuente": "Base de Datos Nacional de Subvenciones (BDNS)",
   "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-  "dia": "2026-12-03"
+  "dia": "2026-12-04"
  },
  "cursos": {
   "presenciales": [
-   {
-    "id": "399",
-    "codigo": "INAD0002",
-    "nombre": "Manipulación de alimentos de alto riesgo",
-    "fin": "2026-12-03",
-    "inicio": "2027-01-11",
-    "horas": 25,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "El Ejido",
-    "km": 19
-   },
    {
     "id": "353",
     "codigo": "IMAI0003",
@@ -4576,61 +4622,6 @@
   ],
   "linea": [
    {
-    "id": "2920",
-    "codigo": "MF1001",
-    "nombre": "Gestión de la fuerza de ventas y equipos de comerciales",
-    "fin": "2026-12-03",
-    "inicio": "2027-01-07",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2930",
-    "codigo": "MF1792",
-    "nombre": "Gestión de la prevención de riesgos laborales en pequeños negocios",
-    "fin": "2026-12-03",
-    "inicio": "2026-12-15",
-    "horas": 60,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "108",
-    "codigo": "ADGD0058",
-    "nombre": "Gestión de secciones de crédito de cooperativas agrarias",
-    "fin": "2026-12-03",
-    "inicio": "2027-01-25",
-    "horas": 50,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "día completo"
-   },
-   {
-    "id": "2918",
-    "codigo": "MF0970",
-    "nombre": "Operaciones básicas de comunicación",
-    "fin": "2026-12-03",
-    "inicio": "2027-01-07",
-    "horas": 120,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "456732",
-    "codigo": "IFCD99",
-    "nombre": "Programación en inteligencia artificial y BIG data aplicables en entornos 5G",
-    "fin": "2026-12-03",
-    "inicio": "2027-01-25",
-    "horas": 150,
-    "para": "desempleadas",
-    "modalidad": "en línea",
-    "municipio": "Málaga"
-   },
-   {
     "id": "2950",
     "codigo": "MF1329",
     "nombre": "Atención básica al cliente",
@@ -4673,6 +4664,17 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "mañana"
+   },
+   {
+    "id": "2811",
+    "codigo": "MF1429",
+    "nombre": "Atención y vigilancia en la actividad del recreo del alumnado con necesidades educativas especiales",
+    "fin": "2026-12-09",
+    "inicio": "2027-01-11",
+    "horas": 120,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
    },
    {
     "id": "95",
@@ -4983,7 +4985,7 @@
     "horario": "día completo"
    },
    {
-    "id": "87",
+    "id": "76",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4994,7 +4996,7 @@
     "horario": "día completo"
    },
    {
-    "id": "76",
+    "id": "87",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -5014,12 +5016,56 @@
     "para": "desempleadas",
     "modalidad": "en línea",
     "horario": "día completo"
+   },
+   {
+    "id": "2880",
+    "codigo": "MF0239",
+    "nombre": "Operaciones de venta",
+    "fin": "2026-12-18",
+    "inicio": "2027-01-14",
+    "horas": 160,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
+    "id": "2824",
+    "codigo": "MF0239",
+    "nombre": "Operaciones de venta",
+    "fin": "2026-12-18",
+    "inicio": "2027-01-22",
+    "horas": 160,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
+    "id": "2377",
+    "codigo": "MF0996",
+    "nombre": "Limpieza del mobiliario interior",
+    "fin": "2026-12-20",
+    "inicio": "2027-01-18",
+    "horas": 30,
+    "para": "desempleadas",
+    "modalidad": "en línea",
+    "horario": "mañana"
+   },
+   {
+    "id": "2788",
+    "codigo": "MF1019",
+    "nombre": "Apoyo psicosocial, atención relacional y comunicativa en instituciones",
+    "fin": "2026-12-21",
+    "inicio": "2027-01-11",
+    "horas": 130,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "mañana"
    }
   ],
-  "lineaTotal": 98,
+  "lineaTotal": 94,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-03"
+  "dia": "2026-12-04"
  },
  "polen": {
   "estacion": "Almería",
@@ -5236,22 +5282,12 @@
     ]
    }
   ],
-  "dias": 380,
+  "dias": 379,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
  "actividades": {
   "lista": [
-   {
-    "titulo": "Jam Funk – Port of Spain",
-    "inicio": "2026-12-03",
-    "hora": "22:00",
-    "lugar": "Port of Spain",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/jam-funk-port-of-spain/",
-    "fuente": "Turismo de Almería",
-    "gratis": true
-   },
    {
     "titulo": "Visita las Casas Consistoriales",
     "inicio": "2026-12-04",
@@ -5382,10 +5418,29 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-03"
+  "dia": "2026-12-04"
  },
  "sasOfertas": {
   "lista": [
+   {
+    "id": "402747",
+    "cod": "10513",
+    "tipo": "intermedio",
+    "fecha": "2026-12-03",
+    "boja": true,
+    "centro": "Área de gestión sanitaria Sur de Granada",
+    "area": "sur_granada",
+    "titulo": "Ref. 9648 Resolución de 27 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio, próximo a quedar vacante, de Jefe/a de Grupo de Gestión y Servicios en el Área de Gestión Sanitaria Sur de Granada",
+    "puesto": "Jefe/a de Grupo de Gestión y Servicios",
+    "enlace": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ooe_file/402747/88694/107687",
+    "docs": 1,
+    "estado": null,
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-21"
+    }
+   },
    {
     "id": "401463",
     "cod": "11849",
@@ -5586,28 +5641,42 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "peliculas": [
    {
-    "titulo": "Hechizo: Bienvenidos a Hexe",
+    "titulo": "Noche de paz 2",
     "horas": [
      "16:00",
-     "17:00",
-     "18:10",
-     "19:15",
-     "20:20",
-     "21:30"
+     "18:15",
+     "20:25",
+     "22:35"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "Ahora los suegros son ellos",
+    "titulo": "Burundanga",
     "horas": [
-     "16:15",
-     "18:30",
-     "20:30",
-     "21:45",
-     "22:40"
+     "16:00",
+     "17:45",
+     "20:45",
+     "22:30"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Momonsters. La película de Navidad",
+    "horas": [
+     "16:15"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Desposados",
+    "horas": [
+     "16:30",
+     "18:15",
+     "20:00",
+     "22:30"
     ],
     "version": "Versión doblada"
    },
@@ -5616,53 +5685,53 @@
     "horas": [
      "16:00",
      "17:45",
-     "19:10",
-     "20:45",
+     "19:00",
      "22:00"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Scrooge y los fantasmas de la Navidad",
-    "horas": [
-     "16:00",
-     "18:10",
-     "22:40"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Ratones al ataque: Operación Navidad",
-    "horas": [
-     "16:10"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "El gato con sombrero",
     "horas": [
-     "17:00"
+     "16:10"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "La Bola Negra",
+    "titulo": "Hechizo: Bienvenidos a Hexe",
+    "horas": [
+     "16:45",
+     "18:10",
+     "20:20"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Scrooge y los fantasmas de la Navidad",
     "horas": [
      "18:50"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "Ruega por nosotras",
+    "titulo": "Ahora los suegros son ellos",
     "horas": [
-     "20:20"
+     "19:30",
+     "21:40"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "El director",
+    "titulo": "Ruega por nosotras",
     "horas": [
-     "22:30"
+     "21:00"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "La Bola Negra",
+    "horas": [
+     "21:45"
     ],
     "version": "Versión doblada"
    }
