@@ -233,17 +233,17 @@
   "vale": "2026-11-23"
  },
  "fallos": {
+  "cine": {
+   "desde": "2026-12-05"
+  },
   "estafas": {
    "desde": "2026-12-03"
   },
   "fuente gasolina": {
    "desde": "2026-12-02"
   },
-  "fuente iss": {
-   "desde": "2026-12-04"
-  },
-  "fuente paro": {
-   "desde": "2026-12-04"
+  "fuente olas": {
+   "desde": "2026-12-05"
   },
   "fuente rfep": {
    "desde": "2026-11-27"
@@ -260,7 +260,6 @@
   "https://cultura.elejido.es/?ai1ec_event=luis-piedrahita-apocalipticamente-correcto-viernes-11-de-diciembre-auditorio-21-h": "2026-12-11",
   "https://cultura.elejido.es/?ai1ec_event=medina-azahara-el-musical-viernes-12-de-marzo-auditorio-2030-h": "2027-03-12",
   "https://cultura.elejido.es/?ai1ec_event=musica-mulhacen-producciones-amor-en-los-80-la-chica-de-ayer-sabado-19-de-diciembre-auditorio-19-h": "2026-12-19",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-belen-municipal-patio-de-luces-del-ayuntamiento-del-4-al-6-de-enero": "2026-12-04",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-concierto-navidad-de-la-osm-plaza-parroco-jose-jimenez-miercoles-30-de-diciembre-20-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-cuentacuentos-navideno-nunca-dejes-que-un-unicornio-se-encuentre-a-un-reno-sabado-19-de-diciembre-1030-h": "2026-12-19",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-banda-sinfonica-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1200-h": "2026-12-26",
@@ -554,6 +553,10 @@
    [
     "2026-11-30",
     33
+   ],
+   [
+    "2026-12-05",
+    33
    ]
   ],
   "GRX": [
@@ -584,6 +587,10 @@
    [
     "2026-11-30",
     52
+   ],
+   [
+    "2026-12-05",
+    57
    ]
   ],
   "LEI": [
@@ -614,6 +621,10 @@
    [
     "2026-11-30",
     66
+   ],
+   [
+    "2026-12-05",
+    77
    ]
   ],
   "RMU": [
@@ -643,6 +654,10 @@
    ],
    [
     "2026-11-30",
+    50
+   ],
+   [
+    "2026-12-05",
     50
    ]
   ]
