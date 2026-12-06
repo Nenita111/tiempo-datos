@@ -233,23 +233,29 @@
   "vale": "2026-11-23"
  },
  "fallos": {
-  "cine": {
-   "desde": "2026-12-05"
-  },
   "estafas": {
    "desde": "2026-12-03"
+  },
+  "fuente alimentarias": {
+   "desde": "2026-12-06"
+  },
+  "fuente bolsaSas": {
+   "desde": "2026-12-06"
+  },
+  "fuente farmacias": {
+   "desde": "2026-12-06"
   },
   "fuente gasolina": {
    "desde": "2026-12-02"
   },
-  "fuente olas": {
-   "desde": "2026-12-05"
+  "fuente radiacion": {
+   "desde": "2026-12-06"
   },
   "fuente rfep": {
    "desde": "2026-11-27"
   },
-  "vuelos": {
-   "desde": "2026-12-01"
+  "fuente sae": {
+   "desde": "2026-12-06"
   }
  },
  "fechasEjido": {

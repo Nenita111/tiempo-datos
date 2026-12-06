@@ -311,7 +311,7 @@
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
  "sorteosBuscado": "2026-12-05",
- "actualizado": "2026-12-05T06:15+01:00",
+ "actualizado": "2026-12-06T06:31+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -810,19 +810,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-05",
-  "nombre": "Crema de puerros",
+  "fecha": "2026-12-06",
+  "nombre": "Potaje de acelgas",
   "tiempo": {
    "temperature": "cool",
-   "rain": "dry",
+   "rain": "rain likely",
    "wind": "light wind",
-   "sky": "Poco nuboso"
+   "sky": "Intervalos nubosos con lluvia"
   },
   "recientes": [
-   {
-    "fecha": "2026-11-29",
-    "nombre": "Caldo de pimentón"
-   },
    {
     "fecha": "2026-11-30",
     "nombre": "Crema de calabaza"
@@ -846,11 +842,15 @@
    {
     "fecha": "2026-12-05",
     "nombre": "Crema de puerros"
+   },
+   {
+    "fecha": "2026-12-06",
+    "nombre": "Potaje de acelgas"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "etiquetas": {
    "https://www.juntadeandalucia.es/boja/2026/235/19": {
     "tipo": "convocatoria",
@@ -1067,16 +1067,6 @@
    }
   },
   "ofertas": {
-   "698386": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Jefatura de Sección de Parque Público de Vivienda en la Dirección Provincial de Málaga",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2026-12-21",
-    "nivel": "grado",
-    "experiencia": 0.04,
-    "colectivo": "general"
-   },
    "699451": {
     "zona": false,
     "zv": 4,
@@ -1097,6 +1087,16 @@
     "experiencia": 0.04,
     "colectivo": "general"
    },
+   "698386": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Jefatura de Sección de Parque Público de Vivienda en la Dirección Provincial de Málaga",
+    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
+    "hasta": "2026-12-21",
+    "nivel": "grado",
+    "experiencia": 0.04,
+    "colectivo": "general"
+   },
    "694930": {
     "zona": false,
     "zv": 4,
@@ -1105,6 +1105,16 @@
     "hasta": "2026-12-18",
     "nivel": "grado",
     "experiencia": 0.86,
+    "colectivo": "general"
+   },
+   "698644": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Auxiliar del Medio Natural Biodiversidad",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-06",
+    "nivel": "eso",
+    "experiencia": 0.72,
     "colectivo": "general"
    },
    "698683": {
@@ -1135,16 +1145,6 @@
     "hasta": "2026-12-06",
     "nivel": "eso",
     "experiencia": 0.7,
-    "colectivo": "general"
-   },
-   "698644": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Auxiliar del Medio Natural Biodiversidad",
-    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
-    "hasta": "2026-12-06",
-    "nivel": "eso",
-    "experiencia": 0.72,
     "colectivo": "general"
    },
    "698713": {
@@ -1333,10 +1333,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-05"
+  "fecha": "2026-12-06"
  },
  "fap": {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "novedades": [
    {
     "tipo": "circular",
@@ -5316,7 +5316,7 @@
     ]
    }
   ],
-  "dias": 378,
+  "dias": 377,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -5866,97 +5866,54 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-06",
   "peliculas": [
-   {
-    "titulo": "Noche de paz 2",
-    "horas": [
-     "16:00",
-     "18:15",
-     "20:25",
-     "22:35"
-    ],
-    "version": "Versión doblada"
-   },
    {
     "titulo": "Burundanga",
     "horas": [
-     "16:00",
-     "17:45",
-     "20:45",
-     "22:30"
+     "12:00"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Momonsters. La película de Navidad",
     "horas": [
-     "16:15"
+     "12:10"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Desposados",
     "horas": [
-     "16:30",
-     "18:15",
-     "20:00",
-     "22:30"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
-    "horas": [
-     "16:00",
-     "17:45",
-     "19:00",
-     "22:00"
+     "12:10"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "El gato con sombrero",
     "horas": [
-     "16:10"
+     "12:10"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Hechizo: Bienvenidos a Hexe",
     "horas": [
-     "16:45",
-     "18:10",
-     "20:20"
+     "12:10"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Scrooge y los fantasmas de la Navidad",
     "horas": [
-     "18:50"
+     "12:00"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "Ahora los suegros son ellos",
+    "titulo": "Ratones al ataque: Operación Navidad",
     "horas": [
-     "19:30",
-     "21:40"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Ruega por nosotras",
-    "horas": [
-     "21:00"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "La Bola Negra",
-    "horas": [
-     "21:45"
+     "12:15"
     ],
     "version": "Versión doblada"
    }
@@ -5966,38 +5923,6 @@
  },
  "espectaculos": {
   "lista": [
-   {
-    "titulo": "Flamenco en La Canastera Tablao Flamenco",
-    "fecha": "2026-12-05",
-    "tipo": "Flamenco",
-    "hora": "18:50",
-    "lugar": "La Canastera - Tablao flamenco",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/flamenco-en-la-canastera-tablao-flamenco/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Monólogos con Labordeta y Kikín",
-    "fecha": "2026-12-05",
-    "tipo": "Humor",
-    "hora": "20:00",
-    "lugar": "Sala emma",
-    "municipio": "Almería",
-    "precio": "12 €",
-    "enlace": "https://www.turismodealmeria.org/evento/monologos-con-labordeta-y-kikin/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Twilight + Satürno en Dragonfly Rock Café",
-    "fecha": "2026-12-05",
-    "tipo": "Concierto",
-    "hora": "21:30",
-    "lugar": "Dragonfly Rock Café",
-    "municipio": "Almería",
-    "precio": "6 €",
-    "enlace": "https://www.turismodealmeria.org/evento/twilight-saturno-en-dragonfly-rock-cafe/",
-    "fuente": "Turismo de Almería"
-   },
    {
     "titulo": "Queen vs. ABBA (Candlelight)",
     "fecha": "2026-12-06",
@@ -6724,6 +6649,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-05"
+  "dia": "2026-12-06"
  }
 }
