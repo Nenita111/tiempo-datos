@@ -310,8 +310,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-05",
- "actualizado": "2026-12-06T06:31+01:00",
+ "sorteosBuscado": "2026-12-07",
+ "actualizado": "2026-12-07T06:33+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -810,19 +810,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-06",
-  "nombre": "Potaje de acelgas",
+  "fecha": "2026-12-07",
+  "nombre": "Sopa de ajo",
   "tiempo": {
-   "temperature": "cool",
-   "rain": "rain likely",
+   "temperature": "mild",
+   "rain": "dry",
    "wind": "light wind",
-   "sky": "Intervalos nubosos con lluvia"
+   "sky": "Intervalos nubosos"
   },
   "recientes": [
-   {
-    "fecha": "2026-11-30",
-    "nombre": "Crema de calabaza"
-   },
    {
     "fecha": "2026-12-01",
     "nombre": "Olla de trigo"
@@ -846,11 +842,15 @@
    {
     "fecha": "2026-12-06",
     "nombre": "Potaje de acelgas"
+   },
+   {
+    "fecha": "2026-12-07",
+    "nombre": "Sopa de ajo"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "etiquetas": {
    "https://www.juntadeandalucia.es/boja/2026/235/19": {
     "tipo": "convocatoria",
@@ -928,36 +928,6 @@
     "zona": "andalucia"
    },
    "https://www.juntadeandalucia.es/boja/2026/232/22": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/231/27": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/231/28": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/231/29": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/231/30": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/231/31": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/231/32": {
     "tipo": "convocatoria",
     "provincia": "otra",
     "zona": "otra"
@@ -1107,46 +1077,6 @@
     "experiencia": 0.86,
     "colectivo": "general"
    },
-   "698644": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Auxiliar del Medio Natural Biodiversidad",
-    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
-    "hasta": "2026-12-06",
-    "nivel": "eso",
-    "experiencia": 0.72,
-    "colectivo": "general"
-   },
-   "698683": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Auxiliar Operativo/Auxiliar Analista",
-    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
-    "hasta": "2026-12-06",
-    "nivel": "eso",
-    "experiencia": 0.59,
-    "colectivo": "general"
-   },
-   "698650": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Auxiliar del Medio Natural Biodiversidad",
-    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
-    "hasta": "2026-12-06",
-    "nivel": "eso",
-    "experiencia": 0.77,
-    "colectivo": "general"
-   },
-   "698647": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Auxiliar del Medio Natural Biodiversidad",
-    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
-    "hasta": "2026-12-06",
-    "nivel": "eso",
-    "experiencia": 0.7,
-    "colectivo": "general"
-   },
    "698713": {
     "zona": false,
     "zv": 4,
@@ -1199,42 +1129,6 @@
    }
   },
   "sae": {
-   "01-2026-53736": {
-    "nivel": "grado",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.08
-   },
-   "01-2026-53723": {
-    "nivel": "no_consta",
-    "entidad": "junta",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
-   "01-2026-54106": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
-   "01-2026-54109": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
-   "01-2026-54114": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
-   "01-2026-54117": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
    "01-2026-54118": {
     "nivel": "no_consta",
     "entidad": "otra",
@@ -1333,10 +1227,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-06"
+  "fecha": "2026-12-07"
  },
  "fap": {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "novedades": [
    {
     "tipo": "circular",
@@ -5316,7 +5210,7 @@
     ]
    }
   ],
-  "dias": 377,
+  "dias": 376,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -5330,20 +5224,6 @@
     "enlace": "https://www.turismodealmeria.org/evento/almeria-cup-futbol-base/",
     "fuente": "Turismo de Almería",
     "gratis": true
-   },
-   {
-    "titulo": "Sendero Urbano en Granada Iluminada",
-    "inicio": "2026-12-06",
-    "lugar": "salida desde Cruz Roja Adra",
-    "enlace": "https://www.adra.es/documents/20122/1266013/Adra+en+la+senda+2026-2027.pdf/10bb8dd4-e94a-10ee-06aa-d364c7e1f254?t=1791286633887",
-    "fuente": "Ayuntamiento de Adra (Adra en la Senda)",
-    "aireLibre": true,
-    "programa": "Adra en la Senda",
-    "hora": "salida a las 07:30",
-    "precio": "20 €",
-    "detalle": "10 km · Todo el día · dificultad baja · desde 12 años",
-    "senderismo": true,
-    "inscripcion": "inscripción: 677 942 005 (Juventud)"
    },
    {
     "titulo": "Jimena Quirós: Ciencia, Mares y Océanos",
@@ -5432,7 +5312,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-05"
+  "dia": "2026-12-07"
  },
  "sasOfertas": {
   "lista": [
@@ -5923,37 +5803,6 @@
  },
  "espectaculos": {
   "lista": [
-   {
-    "titulo": "Queen vs. ABBA (Candlelight)",
-    "fecha": "2026-12-06",
-    "tipo": "Espectáculo",
-    "hora": "17:00",
-    "lugar": "Círculo Mercantil de Almería",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/queen-vs-abba-candlelight/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Coldplay e Imagine Dragons (Candlelight)",
-    "fecha": "2026-12-06",
-    "tipo": "Espectáculo",
-    "hora": "19:00",
-    "lugar": "Círculo Mercantil de Almería",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/coldplay-e-imagine-dragons-candlelight/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Ópera: L’elisir d’amore",
-    "fecha": "2026-12-06",
-    "tipo": "Concierto",
-    "hora": "19:00",
-    "lugar": "Auditorio Municipal Maestro Padilla",
-    "municipio": "Almería",
-    "precio": "30 €",
-    "enlace": "https://www.turismodealmeria.org/evento/opera-lelisir-damore/",
-    "fuente": "Turismo de Almería"
-   },
    {
     "titulo": "Zambomba Flamenca - 7 de diciembre",
     "fecha": "2026-12-07",
@@ -6649,6 +6498,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-06"
+  "dia": "2026-12-07"
  }
 }
