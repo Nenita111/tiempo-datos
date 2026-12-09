@@ -310,8 +310,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-07",
- "actualizado": "2026-12-08T06:30+01:00",
+ "sorteosBuscado": "2026-12-09",
+ "actualizado": "2026-12-09T06:32+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -810,19 +810,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-08",
-  "nombre": "Crema de calabaza",
+  "fecha": "2026-12-09",
+  "nombre": "Olla de trigo",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
    "wind": "light wind",
-   "sky": "Intervalos nubosos"
+   "sky": "Poco nuboso"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-02",
-    "nombre": "Ensalada de aguacate y mandarina"
-   },
    {
     "fecha": "2026-12-03",
     "nombre": "Lentejas con verduras"
@@ -846,12 +842,51 @@
    {
     "fecha": "2026-12-08",
     "nombre": "Crema de calabaza"
+   },
+   {
+    "fecha": "2026-12-09",
+    "nombre": "Olla de trigo"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/236/21": {
+    "tipo": "convocatoria",
+    "provincia": "almeria",
+    "zona": "almeria",
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-23"
+    }
+   },
+   "https://www.juntadeandalucia.es/boja/2026/236/22": {
+    "tipo": "convocatoria",
+    "provincia": "almeria",
+    "zona": "almeria",
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-23"
+    }
+   },
+   "https://www.juntadeandalucia.es/boja/2026/236/23": {
+    "tipo": "convocatoria",
+    "provincia": "almeria",
+    "zona": "almeria",
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-23"
+    }
+   },
+   "https://www.juntadeandalucia.es/boja/2026/236/24": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
    "https://www.juntadeandalucia.es/boja/2026/235/19": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -902,21 +937,6 @@
     "provincia": "otra",
     "zona": "otra"
    },
-   "https://www.juntadeandalucia.es/boja/2026/233/21": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/233/22": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/233/23": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25432": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -925,6 +945,20 @@
    }
   },
   "avisar": [
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2026/236/21",
+    "fecha": "2026-12-09",
+    "boletin": "BOJA",
+    "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio de Jefe/a de Servicio de Gestión y Servicios en el Área de Gestión Sanitaria Norte de Almería",
+    "hasta": "2026-12-23"
+   },
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2026/236/22",
+    "fecha": "2026-12-09",
+    "boletin": "BOJA",
+    "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio de Jefe/a de Servicio de Gestión y Servicios en el Área de Gestión Sanitaria Norte de Almería",
+    "hasta": "2026-12-23"
+   },
    {
     "url": "https://www.juntadeandalucia.es/boja/2026/235/21",
     "fecha": "2026-12-04",
@@ -1022,6 +1056,16 @@
    }
   },
   "ofertas": {
+   "699451": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a Nivel II para el Registro de Cáncer de Granada",
+    "entidad": "Escuela Andaluza de Salud Pública, S.A.",
+    "hasta": "2026-12-22",
+    "nivel": "grado",
+    "experiencia": 0.03,
+    "colectivo": "general"
+   },
    "698389": {
     "zona": false,
     "zv": 4,
@@ -1040,16 +1084,6 @@
     "hasta": "2026-12-21",
     "nivel": "grado",
     "experiencia": 0.04,
-    "colectivo": "general"
-   },
-   "699451": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico/a Nivel II para el Registro de Cáncer de Granada",
-    "entidad": "Escuela Andaluza de Salud Pública, S.A.",
-    "hasta": "2026-12-22",
-    "nivel": "grado",
-    "experiencia": 0.03,
     "colectivo": "general"
    },
    "694930": {
@@ -1114,54 +1148,6 @@
    }
   },
   "sae": {
-   "01-2026-53855": {
-    "nivel": "grado",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
-   "01-2026-54031": {
-    "nivel": "grado",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.1
-   },
-   "01-2026-54460": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
-   "01-2026-54889": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
-   "01-2026-54924": {
-    "nivel": "grado",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
-   "01-2026-54934": {
-    "nivel": "grado",
-    "entidad": "junta",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
-   "01-2026-54954": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
-   "01-2026-54971": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
    "01-2026-54951": {
     "nivel": "no_consta",
     "entidad": "otra",
@@ -1182,10 +1168,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  "fap": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "novedades": [],
   "juzgados": {
    "0ce7309bb0cf": {
@@ -4025,19 +4011,6 @@
  "cursos": {
   "presenciales": [
    {
-    "id": "2534",
-    "codigo": "COML0309",
-    "nombre": "Organización y gestión de almacenes",
-    "fin": "2026-12-08",
-    "inicio": "2027-01-08",
-    "horas": 390,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "tarde",
-    "municipio": "Alhama de Almería",
-    "km": 46
-   },
-   {
     "id": "2533",
     "codigo": "COML0309",
     "nombre": "Organización y gestión de almacenes",
@@ -4116,19 +4089,6 @@
     "km": 50
    },
    {
-    "id": "408",
-    "codigo": "COMT09",
-    "nombre": "Psicología aplicada a las ventas",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-15",
-    "horas": 40,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
     "id": "409",
     "codigo": "COMT09",
     "nombre": "Psicología aplicada a las ventas",
@@ -4138,6 +4098,19 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "408",
+    "codigo": "COMT09",
+    "nombre": "Psicología aplicada a las ventas",
+    "fin": "2026-12-15",
+    "inicio": "2027-01-15",
+    "horas": 40,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
     "municipio": "Almería",
     "km": 50
    },
@@ -4924,7 +4897,7 @@
   "lineaTotal": 91,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-05"
+  "dia": "2026-12-09"
  },
  "polen": {
   "estacion": "Almería",
@@ -5137,21 +5110,12 @@
     ]
    }
   ],
-  "dias": 389,
+  "dias": 388,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
  "actividades": {
   "lista": [
-   {
-    "titulo": "Almería Cup, torneo internacional de fútbol base",
-    "inicio": "2026-12-06",
-    "fin": "2026-12-08",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/almeria-cup-futbol-base/",
-    "fuente": "Turismo de Almería",
-    "gratis": true
-   },
    {
     "titulo": "Jimena Quirós: Ciencia, Mares y Océanos",
     "inicio": "2026-12-12",
@@ -5239,7 +5203,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-07"
+  "dia": "2026-12-09"
  },
  "sasOfertas": {
   "lista": [
@@ -5673,7 +5637,7 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "peliculas": [
    {
     "titulo": "Noche de paz 2",
@@ -6198,15 +6162,14 @@
     "fuente": "Turismo de Almería"
    },
    {
-    "titulo": "Teatros infantiles en las plazas",
+    "titulo": "Dulce Navidad, Compañía Somos La Fiesta",
     "fecha": "2026-12-29",
     "tipo": "Teatro",
     "hora": "12:00",
     "lugar": "Aguadulce",
     "municipio": "Roquetas de Mar",
     "enlace": "https://farocultural.roquetasdemar.es/actividad/1857/info-actividad",
-    "fuente": "Ayuntamiento de Roquetas de Mar",
-    "infantil": true
+    "fuente": "Ayuntamiento de Roquetas de Mar"
    },
    {
     "titulo": "Navidad 2026",
@@ -6229,15 +6192,14 @@
     "fuente": "Turismo de Almería"
    },
    {
-    "titulo": "Teatros infantiles en las plazas",
+    "titulo": "Jugando en la Fábrica de Juguetes, Cía. Somos la fiesta",
     "fecha": "2026-12-30",
     "tipo": "Teatro",
     "hora": "12:00",
     "lugar": "Anfiteatro",
     "municipio": "Roquetas de Mar",
     "enlace": "https://farocultural.roquetasdemar.es/actividad/1858/info-actividad",
-    "fuente": "Ayuntamiento de Roquetas de Mar",
-    "infantil": true
+    "fuente": "Ayuntamiento de Roquetas de Mar"
    },
    {
     "titulo": "Navidad 2026",
@@ -6468,6 +6430,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-08"
+  "dia": "2026-12-09"
  }
 }
