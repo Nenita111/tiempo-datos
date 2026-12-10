@@ -236,17 +236,20 @@
   "acuiferos": {
    "desde": "2026-12-07"
   },
-  "estafas": {
-   "desde": "2026-12-03"
-  },
-  "fuente alimentarias": {
-   "desde": "2026-12-06"
+  "cine": {
+   "desde": "2026-12-10"
   },
   "fuente farmacias": {
    "desde": "2026-12-06"
   },
   "fuente gasolina": {
    "desde": "2026-12-02"
+  },
+  "fuente ipc": {
+   "desde": "2026-12-10"
+  },
+  "fuente paro": {
+   "desde": "2026-12-10"
   },
   "fuente rfep": {
    "desde": "2026-11-27"
@@ -263,12 +266,14 @@
   "https://cultura.elejido.es/?ai1ec_event=luis-piedrahita-apocalipticamente-correcto-viernes-11-de-diciembre-auditorio-21-h": "2026-12-11",
   "https://cultura.elejido.es/?ai1ec_event=medina-azahara-el-musical-viernes-12-de-marzo-auditorio-2030-h": "2027-03-12",
   "https://cultura.elejido.es/?ai1ec_event=musica-mulhacen-producciones-amor-en-los-80-la-chica-de-ayer-sabado-19-de-diciembre-auditorio-19-h": "2026-12-19",
+  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-carlos-lopez-jazz-de-luna-plaza-del-mercado-de-abastos-jueves-24-de-diciembre-11-h": "2026-12-24",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-concierto-navidad-de-la-osm-plaza-parroco-jose-jimenez-miercoles-30-de-diciembre-20-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-cuentacuentos-navideno-nunca-dejes-que-un-unicornio-se-encuentre-a-un-reno-sabado-19-de-diciembre-1030-h": "2026-12-19",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-banda-sinfonica-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1200-h": "2026-12-26",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-conservatorio-profesional-de-musica-de-el-ejido-concierto-de-navidad-jueves-17-de-diciembre-1800-h": "2026-12-16",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-conservatorio-profesional-de-musica-de-el-ejido-concierto-de-navidad-jueves-17-de-diciembre-1800-h-2": "2026-12-17",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-d-t-trumpet-jazz-swing-clasicos-y-villancicos-martes-29-de-diciembre-1900-h": "2026-12-29",
+  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-rondalla-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1700-h": "2026-12-26",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-taller-creativo-de-colgadores-de-navidad-sabado-12-de-diciembre-1030-h": "2026-12-12",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-agrupacion-musical-santa-maria-de-la-paz-de-el-ejido-concierto-de-navidad-domingo-13-de-diciembre-teatro-municipal-12-h": "2026-12-13",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-concierto-de-navidad-coral-lola-callejon-sabado-19-de-diciembre-iglesia-san-isidro-labrador": "2026-12-19",
