@@ -310,8 +310,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-09",
- "actualizado": "2026-12-09T06:32+01:00",
+ "sorteosBuscado": "2026-12-10",
+ "actualizado": "2026-12-10T06:15+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -810,8 +810,8 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-09",
-  "nombre": "Olla de trigo",
+  "fecha": "2026-12-10",
+  "nombre": "Gurullos con conejo",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
@@ -819,10 +819,6 @@
    "sky": "Poco nuboso"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-03",
-    "nombre": "Lentejas con verduras"
-   },
    {
     "fecha": "2026-12-04",
     "nombre": "Ensalada de granada"
@@ -846,12 +842,21 @@
    {
     "fecha": "2026-12-09",
     "nombre": "Olla de trigo"
+   },
+   {
+    "fecha": "2026-12-10",
+    "nombre": "Gurullos con conejo"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/237/26": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
    "https://www.juntadeandalucia.es/boja/2026/236/21": {
     "tipo": "convocatoria",
     "provincia": "almeria",
@@ -906,42 +911,6 @@
      "unidad": "habiles",
      "hasta": "2026-12-22"
     }
-   },
-   "https://www.juntadeandalucia.es/boja/2026/234/20": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "costa_granada",
-    "plazo": {
-     "n": 10,
-     "unidad": "habiles",
-     "hasta": "2026-12-21"
-    }
-   },
-   "https://www.juntadeandalucia.es/boja/2026/234/21": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/234/22": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/234/23": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/234/24": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25432": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "andalucia",
-    "plazo": null
    }
   },
   "avisar": [
@@ -965,20 +934,6 @@
     "boletin": "BOJA",
     "resumen": "Anuncia convocatoria pública para cubrir puesto de trabajo de carácter directivo de Subdirección de Enfermería en el Área de Gestión Sanitaria Norte de Almería",
     "hasta": "2026-12-22"
-   },
-   {
-    "url": "https://www.juntadeandalucia.es/boja/2026/234/20",
-    "fecha": "2026-12-03",
-    "boletin": "BOJA",
-    "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio, próximo a quedar vacante, de Jefe/a de Grupo de Gestión y Servicios en el Área de Gestión Sanitaria Sur de Granada",
-    "hasta": "2026-12-21"
-   },
-   {
-    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25432",
-    "fecha": "2026-12-03",
-    "boletin": "BOE",
-    "resumen": "Convoca concurso de acceso a plaza vinculada de cuerpos docentes universitarios",
-    "hasta": null
    }
   ]
  },
@@ -1116,26 +1071,6 @@
     "experiencia": 0.04,
     "colectivo": "general"
    },
-   "694855": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico/a de Fomento de la Investigación - 2489",
-    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2026-12-09",
-    "nivel": "grado",
-    "experiencia": 0.94,
-    "colectivo": "general"
-   },
-   "694852": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Responsable de Control Económico y Presupuestario -2488",
-    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2026-12-09",
-    "nivel": "grado",
-    "experiencia": 0.94,
-    "colectivo": "general"
-   },
    "681568": {
     "zona": true,
     "zv": 4,
@@ -1148,30 +1083,42 @@
    }
   },
   "sae": {
-   "01-2026-54951": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
    "01-2026-54469": {
     "nivel": "no_consta",
     "entidad": "ayuntamiento",
     "colectivo": "general",
     "experiencia": 0.07
    },
+   "01-2026-52234": {
+    "nivel": "no_consta",
+    "entidad": "junta",
+    "colectivo": "general",
+    "experiencia": 0.09
+   },
+   "01-2026-54559": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "programa_empleo",
+    "experiencia": 0.09
+   },
    "01-2026-54773": {
     "nivel": "no_consta",
     "entidad": "junta",
     "colectivo": "general",
     "experiencia": 0.09
+   },
+   "01-2026-55133": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.07
    }
   },
   "agenda": {},
-  "fecha": "2026-12-09"
+  "fecha": "2026-12-10"
  },
  "fap": {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "novedades": [],
   "juzgados": {
    "0ce7309bb0cf": {
@@ -4002,40 +3949,28 @@
     ],
     "boletin": "https://juntadeandalucia.es/boja/2026/185/5",
     "registrada": "2026-09-14"
+   },
+   {
+    "num": "947393",
+    "titulo": "La presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+    "ambito": "Junta de Andalucía",
+    "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+    "estado": "proxima",
+    "desde": "2027-01-01",
+    "hasta": "2027-10-31",
+    "importe": 136000000,
+    "para": [
+     "autónomos y pymes"
+    ],
+    "registrada": "2026-12-09"
    }
   ],
   "fuente": "Base de Datos Nacional de Subvenciones (BDNS)",
   "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-  "dia": "2026-12-04"
+  "dia": "2026-12-10"
  },
  "cursos": {
   "presenciales": [
-   {
-    "id": "2533",
-    "codigo": "COML0309",
-    "nombre": "Organización y gestión de almacenes",
-    "fin": "2026-12-09",
-    "inicio": "2027-01-08",
-    "horas": 390,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Alhama de Almería",
-    "km": 46
-   },
-   {
-    "id": "395",
-    "codigo": "SSCE20",
-    "nombre": "Competencias digitales para formadores y tutores según el marco de referencia de competencia digital docente",
-    "fin": "2026-12-09",
-    "inicio": "2027-01-08",
-    "horas": 80,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "tarde",
-    "municipio": "Almería",
-    "km": 50
-   },
    {
     "id": "2538",
     "codigo": "SSCS0108",
@@ -4219,6 +4154,19 @@
     "km": 50
    },
    {
+    "id": "192",
+    "codigo": "ADGD359PO",
+    "nombre": "Lean manufacturing",
+    "fin": "2026-12-21",
+    "inicio": "2027-01-11",
+    "horas": 50,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
     "id": "193",
     "codigo": "INAD01",
     "nombre": "Seguridad e higiene en la industria alimentaria",
@@ -4241,6 +4189,19 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "tarde",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "401",
+    "codigo": "IFCD85",
+    "nombre": "Programación para dispositivos móviles Android",
+    "fin": "2026-12-28",
+    "inicio": "2027-01-28",
+    "horas": 380,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
     "municipio": "Almería",
     "km": 50
    },
@@ -4280,6 +4241,19 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "395",
+    "codigo": "SSCE20",
+    "nombre": "Competencias digitales para formadores y tutores según el marco de referencia de competencia digital docente",
+    "fin": "2027-01-04",
+    "inicio": "2027-02-02",
+    "horas": 80,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "tarde",
     "municipio": "Almería",
     "km": 50
    },
@@ -4347,6 +4321,32 @@
     "horario": "mañana",
     "municipio": "Huércal de Almería",
     "km": 54
+   },
+   {
+    "id": "190",
+    "codigo": "ADGD14",
+    "nombre": "Venta online en la empresa: RRSS y herramientas de comunicación",
+    "fin": "2027-01-13",
+    "inicio": "2027-02-01",
+    "horas": 50,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "398",
+    "codigo": "COMT08",
+    "nombre": "Planificación del aprovisionamiento y gestión de stocks",
+    "fin": "2027-01-14",
+    "inicio": "2027-02-11",
+    "horas": 60,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
    },
    {
     "id": "546",
@@ -4453,50 +4453,6 @@
    }
   ],
   "linea": [
-   {
-    "id": "2811",
-    "codigo": "MF1429",
-    "nombre": "Atención y vigilancia en la actividad del recreo del alumnado con necesidades educativas especiales",
-    "fin": "2026-12-09",
-    "inicio": "2027-01-11",
-    "horas": 120,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "día completo"
-   },
-   {
-    "id": "95",
-    "codigo": "COMT17",
-    "nombre": "Bases de datos de clientela: segmentación y explotación comercial",
-    "fin": "2026-12-09",
-    "inicio": "2026-12-18",
-    "horas": 20,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "día completo"
-   },
-   {
-    "id": "2870",
-    "codigo": "MF0979",
-    "nombre": "Gestión operativa de tesorería",
-    "fin": "2026-12-09",
-    "inicio": "2026-12-22",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2960",
-    "codigo": "MF0973",
-    "nombre": "Grabación de datos",
-    "fin": "2026-12-09",
-    "inicio": "2027-01-07",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
    {
     "id": "2763",
     "codigo": "MF1001",
@@ -4892,12 +4848,56 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "tarde"
+   },
+   {
+    "id": "2918",
+    "codigo": "MF0970",
+    "nombre": "Operaciones básicas de comunicación",
+    "fin": "2026-12-22",
+    "inicio": "2027-01-15",
+    "horas": 120,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
+    "id": "2914",
+    "codigo": "MF0975",
+    "nombre": "Técnicas de recepción y comunicación",
+    "fin": "2026-12-22",
+    "inicio": "2027-01-19",
+    "horas": 90,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
+    "id": "2941",
+    "codigo": "MF0241",
+    "nombre": "Información y atención al cliente/consumidor/usuario",
+    "fin": "2026-12-23",
+    "inicio": "2027-01-18",
+    "horas": 120,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
+    "id": "2829",
+    "codigo": "MF1328",
+    "nombre": "Manipulación y movimientos con transpalés y carretillas de mano",
+    "fin": "2026-12-23",
+    "inicio": "2027-03-12",
+    "horas": 50,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
    }
   ],
-  "lineaTotal": 91,
+  "lineaTotal": 89,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-09"
+  "dia": "2026-12-10"
  },
  "polen": {
   "estacion": "Almería",
@@ -5110,12 +5110,22 @@
     ]
    }
   ],
-  "dias": 388,
+  "dias": 387,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
  "actividades": {
   "lista": [
+   {
+    "titulo": "Presentación del libro «Tu risa me hace libre», de José Antonio Lucero",
+    "inicio": "2026-12-10",
+    "hora": "19:00",
+    "lugar": "Centro Fundación Unicaja de Almería",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/presentacion-del-libro-tu-risa-me-hace-libre-de-jose-antonio-lucero/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
    {
     "titulo": "Jimena Quirós: Ciencia, Mares y Océanos",
     "inicio": "2026-12-12",
@@ -5203,7 +5213,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-09"
+  "dia": "2026-12-10"
  },
  "sasOfertas": {
   "lista": [
@@ -5237,7 +5247,7 @@
     "titulo": "Convocatoria Pública para la Provisión Temporal de un puesto de Técnico Medio Función Administrativa opción Administración General para el AGS Sur de Granada.",
     "puesto": "Técnico Medio Función Administrativa opción Administración General",
     "enlace": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ooe_file/401463/88122/107080",
-    "docs": 3,
+    "docs": 5,
     "estado": "lista definitiva de admitidos",
     "plazo": null
    },
@@ -5252,8 +5262,8 @@
     "titulo": "Ref. 9647 Resolución de 11 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio de Jefe/a de Sección Facultativo de Anestesiología y Reanimación en el Hospital Universitario Torrecárdenas de Almería",
     "puesto": "Jefe/a de Sección Facultativo de Anestesiología y Reanimación",
     "enlace": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ooe_file/401419/88090/107049",
-    "docs": 1,
-    "estado": null,
+    "docs": 2,
+    "estado": "lista provisional de admitidos",
     "plazo": {
      "n": 10,
      "unidad": "habiles",
@@ -5334,25 +5344,6 @@
      "n": 10,
      "unidad": "habiles",
      "hasta": "2026-11-24"
-    }
-   },
-   {
-    "id": "401108",
-    "cod": "10464",
-    "tipo": "intermedio",
-    "fecha": "2026-11-09",
-    "boja": true,
-    "centro": "Área de gestión sanitaria Sur de Granada",
-    "area": "sur_granada",
-    "titulo": "Resolución de 4 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se convoca mediante el sistema de concurso de méritos la cobertura de un puesto de Jefe/a de Equipo de Gestión y Servicios como encargo complementario de funciones para la Unidad de Gestión Clínica de Almuñécar en el Área de Gestión Sanitaria Sur de Granada.",
-    "puesto": "Jefe/a de Equipo de Gestión y Servicios como encargo complementario de funciones para la Unidad de Gestión Clínica de Almuñécar",
-    "enlace": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ooe_file/401108/87776/106741",
-    "docs": 3,
-    "estado": "lista definitiva de admitidos",
-    "plazo": {
-     "n": 10,
-     "unidad": "habiles",
-     "hasta": "2026-11-23"
     }
    }
   ],
@@ -5738,47 +5729,13 @@
  "espectaculos": {
   "lista": [
    {
-    "titulo": "Red de Flamenco Joven con el Centro de Flamenco y Danza María Carricondo",
-    "fecha": "2026-12-09",
-    "tipo": "Flamenco",
+    "titulo": "«Las voces de Cervantes» en la Biblioteca Villaespesa",
+    "fecha": "2026-12-10",
+    "tipo": "Espectáculo",
     "hora": "19:00",
-    "lugar": "La Guajira",
+    "lugar": "Biblioteca Pública Francisco Villaespesa",
     "municipio": "Almería",
-    "precio": "4 €",
-    "enlace": "https://www.turismodealmeria.org/evento/red-de-flamenco-joven-con-el-centro-de-flamenco-y-danza-maria-carricondo/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "«El cielo puede esperar», en el Teatro Apolo",
-    "fecha": "2026-12-09",
-    "tipo": "Teatro",
-    "hora": "19:30",
-    "lugar": "Teatro Apolo",
-    "municipio": "Almería",
-    "precio": "10 euros",
-    "enlace": "https://www.turismodealmeria.org/evento/el-cielo-puede-esperar-en-el-teatro-apolo/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "El cielo puede esperar: Gata Teatro",
-    "fecha": "2026-12-09",
-    "tipo": "Teatro",
-    "hora": "20:30",
-    "lugar": "Teatro Apolo",
-    "municipio": "Almería",
-    "precio": "10 €",
-    "enlace": "https://www.turismodealmeria.org/evento/el-cielo-puede-esperar-gata-teatro/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Flamenco con Lucía Ufarte",
-    "fecha": "2026-12-09",
-    "tipo": "Flamenco",
-    "hora": "22:00",
-    "lugar": "La Guajira",
-    "municipio": "Almería",
-    "precio": "6 €",
-    "enlace": "https://www.turismodealmeria.org/evento/flamenco-con-lucia-ufarte/",
+    "enlace": "https://www.turismodealmeria.org/evento/las-voces-de-cervantes-en-la-biblioteca-villaespesa/",
     "fuente": "Turismo de Almería"
    },
    {
@@ -5790,6 +5747,16 @@
     "municipio": "Almería",
     "precio": "33 €",
     "enlace": "https://www.turismodealmeria.org/evento/el-cascanueces-ballet-clasico-internacional/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Toda la noche oyeron pasar pájaros: Gil de Biedma",
+    "fecha": "2026-12-10",
+    "tipo": "Espectáculo",
+    "hora": "21:00",
+    "lugar": "Clasijazz",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/toda-la-noche-oyeron-pasar-pajaros-gil-de-biedma/",
     "fuente": "Turismo de Almería"
    },
    {
@@ -5883,6 +5850,17 @@
     "fuente": "Ayuntamiento de El Ejido"
    },
    {
+    "titulo": "II Zambombada Navideña, gala solidaria contra el cáncer",
+    "fecha": "2026-12-12",
+    "tipo": "Flamenco",
+    "hora": "20:00",
+    "lugar": "Claustro de la catedral",
+    "municipio": "Almería",
+    "precio": "10 €",
+    "enlace": "https://www.turismodealmeria.org/evento/ii-zambombada-navidena-gala-solidaria-contra-el-cancer/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "Cómicos fin de año",
     "fecha": "2026-12-12",
     "tipo": "Humor",
@@ -5922,6 +5900,16 @@
     "fuente": "Ayuntamiento de El Ejido"
    },
    {
+    "titulo": "La noche sosegada. San Juan de la Cruz en música y poesía – 13 de diciembre",
+    "fecha": "2026-12-13",
+    "tipo": "Concierto",
+    "hora": "19:00",
+    "lugar": "Monasterio de la Purísima Concepción",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/la-noche-sosegada-san-juan-de-la-cruz-en-musica-y-poesia-13-de-diciembre/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "Coro Gospel Clasijazz: Concierto de Navidad",
     "fecha": "2026-12-15",
     "tipo": "Concierto",
@@ -5940,6 +5928,15 @@
     "municipio": "El Ejido",
     "enlace": "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-conservatorio-profesional-de-musica-de-el-ejido-concierto-de-navidad-jueves-17-de-diciembre-1800-h",
     "fuente": "Ayuntamiento de El Ejido"
+   },
+   {
+    "titulo": "Así canta jerez en navidad",
+    "fecha": "2026-12-16",
+    "tipo": "Concierto",
+    "hora": "22:00",
+    "municipio": "Motril",
+    "enlace": "https://motrilturismo.com/es/agenda/asi-canta-jerez-navidad",
+    "fuente": "Motril Turismo"
    },
    {
     "titulo": "Navidad 2026",
@@ -6089,9 +6086,18 @@
    },
    {
     "titulo": "Navidad 2026",
+    "fecha": "2026-12-24",
+    "tipo": "Espectáculo",
+    "hora": "11:00",
+    "municipio": "El Ejido",
+    "enlace": "https://cultura.elejido.es/?ai1ec_event=navidad-2026-carlos-lopez-jazz-de-luna-plaza-del-mercado-de-abastos-jueves-24-de-diciembre-11-h",
+    "fuente": "Ayuntamiento de El Ejido"
+   },
+   {
+    "titulo": "Navidad 2026",
     "fecha": "2026-12-26",
     "tipo": "Espectáculo",
-    "hora": "12:00",
+    "hora": "12:00 y 17:00",
     "municipio": "El Ejido",
     "enlace": "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-banda-sinfonica-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1200-h",
     "fuente": "Ayuntamiento de El Ejido"
@@ -6149,6 +6155,16 @@
     "municipio": "El Ejido",
     "enlace": "https://cultura.elejido.es/?ai1ec_event=candileja-musicales-para-todos-dumbo-el-musical-domingo-27-de-diciembre-auditorio-18-h",
     "fuente": "Ayuntamiento de El Ejido"
+   },
+   {
+    "titulo": "La noche sosegada. San Juan de la Cruz en música y poesía – 27 de diciembre",
+    "fecha": "2026-12-27",
+    "tipo": "Concierto",
+    "hora": "19:00",
+    "lugar": "Monasterio de la Purísima Concepción",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/la-noche-sosegada-san-juan-de-la-cruz-en-musica-y-poesia-27-de-diciembre/",
+    "fuente": "Turismo de Almería"
    },
    {
     "titulo": "El lago de los cisnes. Ballet Clásico Internacional",
@@ -6430,6 +6446,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-09"
+  "dia": "2026-12-10"
  }
 }
