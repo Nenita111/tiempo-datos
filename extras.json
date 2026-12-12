@@ -312,8 +312,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-11",
- "actualizado": "2026-12-11T06:16+01:00",
+ "sorteosBuscado": "2026-12-12",
+ "actualizado": "2026-12-12T06:15+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -485,36 +485,36 @@
   "cultivos": [
    {
     "cultivo": "Tomate",
-    "desde": "2026-11-23",
-    "hasta": "2026-11-27",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-11",
     "destacados": "Mosca blanca y Trips",
     "enlace": "https://www.juntadeandalucia.es/agriculturapescaaguaydesarrollorural/raif/wp-content/uploads/2026/02/Informe_EspecialInteres_Tomate.pdf"
    },
    {
     "cultivo": "Pimiento",
-    "desde": "2026-11-23",
-    "hasta": "2026-11-27",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-11",
     "destacados": "Mosca blanca, Trips",
     "enlace": "https://www.juntadeandalucia.es/agriculturapescaaguaydesarrollorural/raif/wp-content/uploads/2026/02/Informe_EspecialInteres_Pimiento.pdf"
    },
    {
     "cultivo": "Pepino",
-    "desde": "2026-02-02",
-    "hasta": "2026-02-06",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-11",
     "destacados": "Mosca blanca, Trips",
     "enlace": "https://www.juntadeandalucia.es/agriculturapescaaguaydesarrollorural/raif/wp-content/uploads/2026/02/Informe_EspecialInteres_Pepino.pdf"
    },
    {
     "cultivo": "Calabacín",
-    "desde": "2026-10-26",
-    "hasta": "2026-10-30",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-11",
     "destacados": "Mosca blanca, ToLCNDV",
     "enlace": "https://www.juntadeandalucia.es/agriculturapescaaguaydesarrollorural/raif/wp-content/uploads/2026/02/Informe_EspecialInteres_Calabacin.pdf"
    },
    {
     "cultivo": "Berenjena",
-    "desde": "2026-11-09",
-    "hasta": "2026-11-13",
+    "desde": "2026-12-07",
+    "hasta": "2026-12-11",
     "destacados": "Mosca blanca, Trips",
     "enlace": "https://www.juntadeandalucia.es/agriculturapescaaguaydesarrollorural/raif/wp-content/uploads/2026/02/Informe_EspecialInteres_Berenjena.pdf"
    },
@@ -812,19 +812,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-11",
-  "nombre": "Lentejas con verduras",
+  "fecha": "2026-12-12",
+  "nombre": "Ensalada de aguacate y mandarina",
   "tiempo": {
-   "temperature": "cool",
+   "temperature": "mild",
    "rain": "dry",
    "wind": "light wind",
    "sky": "Despejado"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-05",
-    "nombre": "Crema de puerros"
-   },
    {
     "fecha": "2026-12-06",
     "nombre": "Potaje de acelgas"
@@ -848,11 +844,15 @@
    {
     "fecha": "2026-12-11",
     "nombre": "Lentejas con verduras"
+   },
+   {
+    "fecha": "2026-12-12",
+    "nombre": "Ensalada de aguacate y mandarina"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "etiquetas": {
    "https://www.juntadeandalucia.es/boja/2026/238/25": {
     "tipo": "convocatoria",
@@ -1012,6 +1012,9 @@
    }
   },
   "prod": {
+   "10120172": {
+    "ninos": 0.47
+   },
    "10119940": {
     "ninos": 0.02
    },
@@ -1038,12 +1041,69 @@
    },
    "10118951": {
     "ninos": 0.02
-   },
-   "10118818": {
-    "ninos": 0.05
    }
   },
   "ofertas": {
+   "700504": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Resolución de la Dirección Gerencia de la Agencia de Servicios Sociales y Dependencia de Andalucía, por la que se anuncia convocatoria externa definitiva para la cobertura de un puesto de Médica o Médico para el servicio PEPSA de Granada de la Agencia de",
+    "entidad": "",
+    "hasta": "2026-12-28",
+    "nivel": "grado",
+    "experiencia": 0.06,
+    "colectivo": "general"
+   },
+   "700555": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Profesor/a de inglés",
+    "entidad": "Servicio Andaluz de Empleo",
+    "hasta": "2026-12-16",
+    "nivel": "grado",
+    "experiencia": 0.04,
+    "colectivo": "general"
+   },
+   "700561": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.95,
+    "colectivo": "general"
+   },
+   "700474": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a Pipelines y Bioinformática -2490",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.96,
+    "colectivo": "general"
+   },
+   "700552": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Auxiliar Medio Natural Biodiversidad",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-14",
+    "nivel": "eso",
+    "experiencia": 0.04,
+    "colectivo": "general"
+   },
+   "700465": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Administrativa o Administrativo en el Servicio de Valoración de la Dependencia en Málaga de la Agencia de Servicios Sociales y Dependencia de Andalucía",
+    "entidad": "",
+    "hasta": "2026-12-12",
+    "nivel": "fp_superior",
+    "experiencia": 0.06,
+    "colectivo": "general"
+   },
    "700429": {
     "zona": false,
     "zv": 4,
@@ -1052,6 +1112,16 @@
     "hasta": "2026-12-12",
     "nivel": "fp_superior",
     "experiencia": 0.06,
+    "colectivo": "general"
+   },
+   "699451": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a Nivel II para el Registro de Cáncer de Granada",
+    "entidad": "Escuela Andaluza de Salud Pública, S.A.",
+    "hasta": "2026-12-22",
+    "nivel": "grado",
+    "experiencia": 0.03,
     "colectivo": "general"
    },
    "698389": {
@@ -1074,16 +1144,6 @@
     "experiencia": 0.04,
     "colectivo": "general"
    },
-   "699451": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico/a Nivel II para el Registro de Cáncer de Granada",
-    "entidad": "Escuela Andaluza de Salud Pública, S.A.",
-    "hasta": "2026-12-22",
-    "nivel": "grado",
-    "experiencia": 0.03,
-    "colectivo": "general"
-   },
    "694930": {
     "zona": false,
     "zv": 4,
@@ -1104,16 +1164,6 @@
     "experiencia": 0.1,
     "colectivo": "general"
    },
-   "697735": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Dirección de Infraestructuras y Desarrollo",
-    "entidad": "Verificaciones Industriales de Andalucía S.A.",
-    "hasta": "2026-12-11",
-    "nivel": "grado",
-    "experiencia": 0.04,
-    "colectivo": "general"
-   },
    "681568": {
     "zona": true,
     "zv": 4,
@@ -1126,18 +1176,6 @@
    }
   },
   "sae": {
-   "01-2026-54469": {
-    "nivel": "no_consta",
-    "entidad": "ayuntamiento",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
-   "01-2026-54951": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.06
-   },
    "01-2026-55291": {
     "nivel": "no_consta",
     "entidad": "otra",
@@ -1186,6 +1224,36 @@
     "colectivo": "general",
     "experiencia": 0.07
    },
+   "01-2026-55359": {
+    "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.06
+   },
+   "01-2026-55384": {
+    "nivel": "master",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.09
+   },
+   "01-2026-55385": {
+    "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.07
+   },
+   "01-2026-55449": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.08
+   },
+   "01-2026-55460": {
+    "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.08
+   },
    "01-2026-55196": {
     "nivel": "no_consta",
     "entidad": "otra",
@@ -1200,10 +1268,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-11"
+  "fecha": "2026-12-12"
  },
  "fap": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "novedades": [],
   "juzgados": {
    "0ce7309bb0cf": {
@@ -1225,17 +1293,6 @@
  },
  "cruceros": {
   "lista": [
-   {
-    "fecha": "2026-12-11",
-    "dia": "viernes",
-    "entrada": "07:00",
-    "salida": "19:00",
-    "barco": "Sirena",
-    "naviera": "Oceania Cruises",
-    "pasajeros": 684,
-    "desde": "Alicante",
-    "hacia": "Gibraltar"
-   },
    {
     "fecha": "2026-12-26",
     "dia": "sábado",
@@ -4050,27 +4107,42 @@
      "autónomos y pymes"
     ],
     "registrada": "2026-12-09"
+   },
+   {
+    "num": "948056",
+    "titulo": "Ayudas económicas, en régimen de concurrencia no competitiva, Línea 1 Ayudas económicas a víctimas de violencia de género, recuperacion psicosocial 2027",
+    "ambito": "Junta de Andalucía",
+    "organo": "Instituto Andaluz de la Mujer",
+    "estado": "proxima",
+    "desde": "2027-01-01",
+    "hasta": "2027-12-31",
+    "importe": 250000,
+    "para": [
+     "personas"
+    ],
+    "registrada": "2026-12-11"
+   },
+   {
+    "num": "948057",
+    "titulo": "Ayudas económicas, en régimen de concurrencia no competitiva, Línea 2 yudas económicas a víctimas de violencia de género con insuficiencia de recursos",
+    "ambito": "Junta de Andalucía",
+    "organo": "Instituto Andaluz de la Mujer",
+    "estado": "proxima",
+    "desde": "2027-01-01",
+    "hasta": "2027-12-31",
+    "importe": 2000000,
+    "para": [
+     "personas"
+    ],
+    "registrada": "2026-12-11"
    }
   ],
   "fuente": "Base de Datos Nacional de Subvenciones (BDNS)",
   "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-  "dia": "2026-12-11"
+  "dia": "2026-12-12"
  },
  "cursos": {
   "presenciales": [
-   {
-    "id": "410",
-    "codigo": "ADGD14",
-    "nombre": "Venta online en la empresa: RRSS y herramientas de comunicación",
-    "fin": "2026-12-11",
-    "inicio": "2027-01-12",
-    "horas": 50,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Roquetas de Mar",
-    "km": 36
-   },
    {
     "id": "755",
     "codigo": "ADGD180PO",
@@ -4397,6 +4469,19 @@
     "km": 54
    },
    {
+    "id": "2534",
+    "codigo": "COML0309",
+    "nombre": "Organización y gestión de almacenes",
+    "fin": "2027-01-11",
+    "inicio": "2027-02-08",
+    "horas": 390,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "tarde",
+    "municipio": "Alhama de Almería",
+    "km": 46
+   },
+   {
     "id": "190",
     "codigo": "ADGD14",
     "nombre": "Venta online en la empresa: RRSS y herramientas de comunicación",
@@ -4527,50 +4612,6 @@
    }
   ],
   "linea": [
-   {
-    "id": "117",
-    "codigo": "ADGD305PO",
-    "nombre": "Gestión de cooperativas de trabajo",
-    "fin": "2026-12-11",
-    "inicio": "2027-01-14",
-    "horas": 64,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "día completo"
-   },
-   {
-    "id": "2878",
-    "codigo": "MF0245",
-    "nombre": "Gestión de quejas y reclamaciones en materia de consumo",
-    "fin": "2026-12-11",
-    "inicio": "2027-01-11",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2876",
-    "codigo": "MF0970",
-    "nombre": "Operaciones básicas de comunicación",
-    "fin": "2026-12-11",
-    "inicio": "2026-12-30",
-    "horas": 120,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2761",
-    "codigo": "MF0503",
-    "nombre": "Promociones en espacios comerciales",
-    "fin": "2026-12-11",
-    "inicio": "2027-01-07",
-    "horas": 70,
-    "para": "desempleadas",
-    "modalidad": "en línea",
-    "horario": "mañana"
-   },
    {
     "id": "2936",
     "codigo": "MF0950",
@@ -4966,12 +5007,58 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "tarde"
+   },
+   {
+    "id": "2925",
+    "codigo": "MF0520",
+    "nombre": "Operaciones básicas en viveros y centros de jardinería",
+    "fin": "2026-12-23",
+    "inicio": "2027-01-28",
+    "horas": 90,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde",
+    "convocado": true
+   },
+   {
+    "id": "2926",
+    "codigo": "MF0522",
+    "nombre": "Operaciones básicas para el mantenimiento de jardines, parques y zonas verdes",
+    "fin": "2026-12-23",
+    "inicio": "2027-02-15",
+    "horas": 70,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde",
+    "convocado": true
+   },
+   {
+    "id": "2883",
+    "codigo": "MF0080",
+    "nombre": "Vigilancia y protección en seguridad privada",
+    "fin": "2026-12-23",
+    "inicio": "2027-01-25",
+    "horas": 250,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
+    "id": "2271",
+    "codigo": "COML0110",
+    "nombre": "Actividades auxiliares de almacén",
+    "fin": "2026-12-27",
+    "inicio": "2027-01-11",
+    "horas": 210,
+    "para": "desempleadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
    }
   ],
-  "lineaTotal": 91,
+  "lineaTotal": 89,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-11"
+  "dia": "2026-12-12"
  },
  "polen": {
   "estacion": "Almería",
@@ -5184,12 +5271,22 @@
     ]
    }
   ],
-  "dias": 386,
+  "dias": 385,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
  "actividades": {
   "lista": [
+   {
+    "titulo": "Navidad en Familia: visitas teatralizadas, talleres y quedada de elfos",
+    "inicio": "2026-12-11",
+    "fin": "2027-01-03",
+    "hora": "00:00",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/navidad-en-familia-visitas-teatralizadas-talleres-y-quedada-de-elfos/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
    {
     "titulo": "Jimena Quirós: Ciencia, Mares y Océanos",
     "inicio": "2026-12-12",
@@ -5277,10 +5374,48 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-11"
+  "dia": "2026-12-12"
  },
  "sasOfertas": {
   "lista": [
+   {
+    "id": "403092",
+    "cod": "11880",
+    "tipo": "base",
+    "fecha": "2026-12-11",
+    "boja": false,
+    "centro": "Distrito Almería",
+    "area": "almeria",
+    "titulo": "Convocatoria Pública para la Provisión Temporal de un puesto de Técnico de Función Administrativa opción Administración General para el Distrito Sanitario Almería",
+    "puesto": "Técnico de Función Administrativa opción Administración General",
+    "enlace": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ooe_file/403092/88962/107954",
+    "docs": 1,
+    "estado": null,
+    "plazo": {
+     "n": 5,
+     "unidad": "habiles",
+     "hasta": "2026-12-18"
+    }
+   },
+   {
+    "id": "403050",
+    "cod": "10527",
+    "tipo": "intermedio",
+    "fecha": "2026-12-11",
+    "boja": true,
+    "centro": "Hospital Universitario Torrecárdenas",
+    "area": "almeria",
+    "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se convoca mediante el sistema de concurso de méritos la cobertura del puesto de cargo intermedio, próximo a quedar vacante, de Jefe/a de Servicio Facultativo de Medicina Interna en el Hospital Universitario Torrecárdenas de Almería.",
+    "puesto": "Jefe/a de Servicio Facultativo de Medicina Interna",
+    "enlace": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ooe_file/403050/88916/107909",
+    "docs": 1,
+    "estado": null,
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-28"
+    }
+   },
    {
     "id": "402747",
     "cod": "10513",
@@ -5754,66 +5889,6 @@
  },
  "espectaculos": {
   "lista": [
-   {
-    "titulo": "Amor Eterno",
-    "fecha": "2026-12-11",
-    "tipo": "Espectáculo",
-    "hora": "20:00",
-    "lugar": "Escuela de Teatro y Cine ARTENVACÍO",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/amor-eterno/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Ara Malikian - Intruso",
-    "fecha": "2026-12-11",
-    "tipo": "Espectáculo",
-    "hora": "20:00",
-    "lugar": "Auditorio Municipal Maestro Padilla",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/ara-malikian-intruso/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Navidad El Ejido 2026",
-    "fecha": "2026-12-11",
-    "tipo": "Espectáculo",
-    "hora": "20:00",
-    "municipio": "El Ejido",
-    "enlace": "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-zambomba-flamenca-alejandra-foruria-escuela-de-danza-viernes-11-de-diciembre-2000-h-pza-parroco-jose-jimenez",
-    "fuente": "Ayuntamiento de El Ejido"
-   },
-   {
-    "titulo": "Eva Jesús: Concierto de Navidad",
-    "fecha": "2026-12-11",
-    "tipo": "Concierto",
-    "hora": "20:30",
-    "lugar": "Teatro Apolo",
-    "municipio": "Almería",
-    "precio": "18 €",
-    "enlace": "https://www.turismodealmeria.org/evento/eva-jesus-concierto-de-navidad/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Zambomba Flamenca “Familia y Tradición”",
-    "fecha": "2026-12-11",
-    "tipo": "Flamenco",
-    "hora": "20:30",
-    "lugar": "Teatro Auditorio de Roquetas",
-    "municipio": "Roquetas de Mar",
-    "enlace": "https://farocultural.roquetasdemar.es/actividad/1811/info-actividad",
-    "fuente": "Ayuntamiento de Roquetas de Mar"
-   },
-   {
-    "titulo": "Luis Piedrahita «Apocalípticamente correcto»",
-    "fecha": "2026-12-11",
-    "tipo": "Espectáculo",
-    "hora": "21:00",
-    "lugar": "Auditorio de El Ejido",
-    "municipio": "El Ejido",
-    "enlace": "https://cultura.elejido.es/?ai1ec_event=luis-piedrahita-apocalipticamente-correcto-viernes-11-de-diciembre-auditorio-21-h",
-    "fuente": "Ayuntamiento de El Ejido"
-   },
    {
     "titulo": "Chanqueños pa Belén en familia",
     "fecha": "2026-12-12",
@@ -6441,6 +6516,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-11"
+  "dia": "2026-12-12"
  }
 }
