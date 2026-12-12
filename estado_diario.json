@@ -213,7 +213,8 @@
   "938972",
   "943021",
   "945973",
-  "946537"
+  "946537",
+  "948271"
  ],
  "estafasVistas": [
   "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
@@ -239,20 +240,17 @@
   "cine": {
    "desde": "2026-12-10"
   },
-  "estafas": {
-   "desde": "2026-12-11"
-  },
   "fuente farmacias": {
    "desde": "2026-12-06"
   },
   "fuente gasolina": {
    "desde": "2026-12-02"
   },
+  "fuente iss": {
+   "desde": "2026-12-12"
+  },
   "fuente rfep": {
    "desde": "2026-11-27"
-  },
-  "vuelos": {
-   "desde": "2026-12-06"
   }
  },
  "fechasEjido": {
@@ -260,7 +258,6 @@
   "https://cultura.elejido.es/?ai1ec_event=dreaming-bubbles-the-bubble-show-miercoles-30-de-diciembre-auditorio-18-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=escuelas-municipales-de-teatro-navidad-minima-viernes-18-y-sabado-19-de-diciembre": "2026-12-18",
   "https://cultura.elejido.es/?ai1ec_event=israel-fernandez-de-oro-y-marfil-sabado-23-de-enero-auditorio-2030-h": "2027-01-23",
-  "https://cultura.elejido.es/?ai1ec_event=luis-piedrahita-apocalipticamente-correcto-viernes-11-de-diciembre-auditorio-21-h": "2026-12-11",
   "https://cultura.elejido.es/?ai1ec_event=medina-azahara-el-musical-viernes-12-de-marzo-auditorio-2030-h": "2027-03-12",
   "https://cultura.elejido.es/?ai1ec_event=musica-mulhacen-producciones-amor-en-los-80-la-chica-de-ayer-sabado-19-de-diciembre-auditorio-19-h": "2026-12-19",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-carlos-lopez-jazz-de-luna-plaza-del-mercado-de-abastos-jueves-24-de-diciembre-11-h": "2026-12-24",
@@ -275,7 +272,6 @@
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-agrupacion-musical-santa-maria-de-la-paz-de-el-ejido-concierto-de-navidad-domingo-13-de-diciembre-teatro-municipal-12-h": "2026-12-13",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-concierto-de-navidad-coral-lola-callejon-sabado-19-de-diciembre-iglesia-san-isidro-labrador": "2026-12-19",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-el-coro-cristo-de-la-luz-de-dalias-canta-a-la-navidad-miercoles-23-de-diciembre-20-h-pza-parroco-jose-jimenez": "2026-12-23",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-zambomba-flamenca-alejandra-foruria-escuela-de-danza-viernes-11-de-diciembre-2000-h-pza-parroco-jose-jimenez": "2026-12-11",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03",
   "https://cultura.elejido.es/?ai1ec_event=otono-cultural-2026-el-ejido-ciclo-de-cine-mediterraneo-love-me-tender-martes-15-de-diciembre-2030h": "2026-12-15",
