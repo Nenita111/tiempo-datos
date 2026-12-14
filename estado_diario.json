@@ -237,8 +237,11 @@
   "acuiferos": {
    "desde": "2026-12-07"
   },
-  "cine": {
-   "desde": "2026-12-10"
+  "fuente afiliados": {
+   "desde": "2026-12-14"
+  },
+  "fuente farmacias": {
+   "desde": "2026-12-14"
   },
   "fuente gasolina": {
    "desde": "2026-12-02"
@@ -248,9 +251,6 @@
   },
   "fuente rfep": {
    "desde": "2026-11-27"
-  },
-  "fuente sae": {
-   "desde": "2026-12-13"
   },
   "vuelos": {
    "desde": "2026-12-12"
@@ -271,7 +271,6 @@
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-conservatorio-profesional-de-musica-de-el-ejido-concierto-de-navidad-jueves-17-de-diciembre-1800-h-2": "2026-12-17",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-d-t-trumpet-jazz-swing-clasicos-y-villancicos-martes-29-de-diciembre-1900-h": "2026-12-29",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-rondalla-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1700-h": "2026-12-26",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-agrupacion-musical-santa-maria-de-la-paz-de-el-ejido-concierto-de-navidad-domingo-13-de-diciembre-teatro-municipal-12-h": "2026-12-13",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-concierto-de-navidad-coral-lola-callejon-sabado-19-de-diciembre-iglesia-san-isidro-labrador": "2026-12-19",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-el-coro-cristo-de-la-luz-de-dalias-canta-a-la-navidad-miercoles-23-de-diciembre-20-h-pza-parroco-jose-jimenez": "2026-12-23",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
@@ -524,7 +523,7 @@
     "titulo": "Camino de Santiago (Francés)"
    }
   ],
-  "visto": "2026-12-07"
+  "visto": "2026-12-14"
  },
  "vuelosMin": {
   "AGP": [
