@@ -312,8 +312,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-13",
- "actualizado": "2026-12-13T06:17+01:00",
+ "sorteosBuscado": "2026-12-14",
+ "actualizado": "2026-12-14T06:24+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -812,8 +812,8 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-13",
-  "nombre": "Crema de puerros",
+  "fecha": "2026-12-14",
+  "nombre": "Potaje de acelgas",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
@@ -821,10 +821,6 @@
    "sky": "Despejado"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-07",
-    "nombre": "Sopa de ajo"
-   },
    {
     "fecha": "2026-12-08",
     "nombre": "Crema de calabaza"
@@ -848,11 +844,15 @@
    {
     "fecha": "2026-12-13",
     "nombre": "Crema de puerros"
+   },
+   {
+    "fecha": "2026-12-14",
+    "nombre": "Potaje de acelgas"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "etiquetas": {
    "https://www.juntadeandalucia.es/boja/2026/238/25": {
     "tipo": "convocatoria",
@@ -983,10 +983,6 @@
    "https://www.aesan.gob.es/alertas/2026_84": {
     "alergeno": "soja",
     "producto": "lacteos"
-   },
-   "https://www.aesan.gob.es/alertas/2026_83": {
-    "alergeno": "sulfitos",
-    "producto": "pescado"
    }
   },
   "med": {
@@ -1044,6 +1040,16 @@
    }
   },
   "ofertas": {
+   "700555": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Profesor/a de inglés",
+    "entidad": "Servicio Andaluz de Empleo",
+    "hasta": "2026-12-16",
+    "nivel": "grado",
+    "experiencia": 0.04,
+    "colectivo": "general"
+   },
    "700561": {
     "zona": false,
     "zv": 4,
@@ -1074,16 +1080,6 @@
     "experiencia": 0.06,
     "colectivo": "general"
    },
-   "700555": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Profesor/a de inglés",
-    "entidad": "Servicio Andaluz de Empleo",
-    "hasta": "2026-12-16",
-    "nivel": "grado",
-    "experiencia": 0.04,
-    "colectivo": "general"
-   },
    "700552": {
     "zona": false,
     "zv": 4,
@@ -1092,6 +1088,16 @@
     "hasta": "2026-12-14",
     "nivel": "eso",
     "experiencia": 0.04,
+    "colectivo": "general"
+   },
+   "699451": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a Nivel II para el Registro de Cáncer de Granada",
+    "entidad": "Escuela Andaluza de Salud Pública, S.A.",
+    "hasta": "2026-12-22",
+    "nivel": "grado",
+    "experiencia": 0.03,
     "colectivo": "general"
    },
    "698389": {
@@ -1112,16 +1118,6 @@
     "hasta": "2026-12-21",
     "nivel": "grado",
     "experiencia": 0.04,
-    "colectivo": "general"
-   },
-   "699451": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico/a Nivel II para el Registro de Cáncer de Granada",
-    "entidad": "Escuela Andaluza de Salud Pública, S.A.",
-    "hasta": "2026-12-22",
-    "nivel": "grado",
-    "experiencia": 0.03,
     "colectivo": "general"
    },
    "694930": {
@@ -1156,30 +1152,6 @@
    }
   },
   "sae": {
-   "01-2026-55291": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.08
-   },
-   "01-2026-55238": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
-   "01-2026-55254": {
-    "nivel": "master",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.09
-   },
-   "01-2026-55302": {
-    "nivel": "grado",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.09
-   },
    "01-2026-52234": {
     "nivel": "no_consta",
     "entidad": "junta",
@@ -1248,10 +1220,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-13"
+  "fecha": "2026-12-14"
  },
  "fap": {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "novedades": [],
   "juzgados": {
    "0ce7309bb0cf": {
@@ -4997,8 +4969,7 @@
     "horas": 90,
     "para": "ocupadas",
     "modalidad": "en línea",
-    "horario": "tarde",
-    "convocado": true
+    "horario": "tarde"
    },
    {
     "id": "2926",
@@ -5009,8 +4980,7 @@
     "horas": 70,
     "para": "ocupadas",
     "modalidad": "en línea",
-    "horario": "tarde",
-    "convocado": true
+    "horario": "tarde"
    },
    {
     "id": "2883",
@@ -5038,20 +5008,30 @@
   "lineaTotal": 89,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-12"
+  "dia": "2026-12-14"
  },
  "polen": {
   "estacion": "Almería",
-  "dia": "2026-12-01",
+  "dia": "2026-12-08",
   "tipos": [
    {
-    "id": 7,
-    "nombre": "Cupresáceas",
-    "valor": 1,
-    "nivel": "bajo"
+    "id": 2,
+    "nombre": "Alternaria (hongo)",
+    "valor": 1
+   },
+   {
+    "id": 3,
+    "nombre": "Artemisa",
+    "valor": 1
    }
   ],
   "semana": [
+   {
+    "id": 22,
+    "nombre": "Urticáceas (parietaria)",
+    "valor": 3,
+    "nivel": "bajo"
+   },
    {
     "id": 2,
     "nombre": "Alternaria (hongo)",
@@ -5065,6 +5045,12 @@
    {
     "id": 7,
     "nombre": "Cupresáceas",
+    "valor": 1,
+    "nivel": "bajo"
+   },
+   {
+    "id": 18,
+    "nombre": "Amarantáceas (salsola)",
     "valor": 1,
     "nivel": "bajo"
    }
@@ -5099,7 +5085,7 @@
      2,
      1,
      1,
-     0
+     1
     ],
     "niveles": [
      "bajo",
@@ -5195,7 +5181,7 @@
      6,
      4,
      4,
-     0
+     1
     ],
     "niveles": null
    },
@@ -5233,7 +5219,7 @@
      0,
      7,
      1,
-     0
+     3
     ],
     "niveles": [
      "bajo",
@@ -5251,7 +5237,7 @@
     ]
    }
   ],
-  "dias": 384,
+  "dias": 390,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -5744,13 +5730,6 @@
     "enlace": "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
     "afecta": "Personas que hayan recibido un mensaje de WhatsApp solicitando su voto en un supuesto concurso de baile y hayan seguido las instrucciones para vincular un dispositivo a su cuenta.",
     "resumen": "Desde INCIBE hemos recibido consultas sobre un nuevo fraude. Mensajes de WhatsApp que solicitan votar por un familiar o conocido en un supuesto concurso de baile. Los mensajes llegan desde cuentas de contactos y contienen un enlace a una página fraudulenta. El objetivo es vincular un dispositivo externo a la cuenta de la víctima y así, escribir a sus contactos sin autorización."
-   },
-   {
-    "titulo": "Los ciberdelincuentes están utilizando cuentas de WhatsApp en iPhone sin actualizar para pedir dinero a sus contactos",
-    "fecha": "2026-10-14",
-    "enlace": "https://www.incibe.es/ciudadania/avisos/los-ciberdelincuentes-estan-utilizando-cuentas-de-whatsapp-en-iphone-sin",
-    "afecta": "Personas que utilizan WhatsApp en un iPhone y cuyos contactos reciben mensajes enviados desde su cuenta que ellas no han escrito.",
-    "resumen": "Desde INCIBE hemos identificado una oleada de consultas de usuarios cuyos contactos están recibiendo mensajes enviados desde sus cuentas de WhatsApp que ellos no han escrito. Los mensajes solicitan dinero para resolver una supuesta urgencia y facilitan una cuenta bancaria para realizar el pago."
    }
   ],
   "fuente": "INCIBE (Instituto Nacional de Ciberseguridad)",
@@ -5759,25 +5738,41 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-14",
   "peliculas": [
    {
-    "titulo": "Noche de paz 2",
+    "titulo": "Charlie, el Superperro",
     "horas": [
-     "16:00",
+     "16:30",
      "18:15",
-     "20:25",
-     "22:35"
+     "20:00"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "Burundanga",
+    "titulo": "Gurú",
+    "horas": [
+     "18:00",
+     "20:20",
+     "22:40"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
     "horas": [
      "16:00",
-     "17:45",
+     "17:30",
+     "19:00",
      "20:45",
-     "22:30"
+     "22:00"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "El gato con sombrero",
+    "horas": [
+     "16:00"
     ],
     "version": "Versión doblada"
    },
@@ -5789,65 +5784,53 @@
     "version": "Versión doblada"
    },
    {
-    "titulo": "Desposados",
+    "titulo": "Ahora los suegros son ellos",
     "horas": [
-     "16:30",
-     "18:15",
-     "20:00",
-     "22:30"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
-    "horas": [
-     "16:00",
-     "17:45",
-     "19:00",
-     "22:00"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "El gato con sombrero",
-    "horas": [
-     "16:10"
+     "16:45"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Hechizo: Bienvenidos a Hexe",
     "horas": [
-     "16:45",
-     "18:10",
-     "20:20"
+     "17:00",
+     "19:15"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Desposados",
+    "horas": [
+     "17:00",
+     "19:00"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "The Holiday (Vacaciones)",
+    "horas": [
+     "19:00",
+     "21:45"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Noche de paz 2",
+    "horas": [
+     "20:30",
+     "22:35"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Burundanga",
+    "horas": [
+     "21:30"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Scrooge y los fantasmas de la Navidad",
-    "horas": [
-     "18:50"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Ahora los suegros son ellos",
-    "horas": [
-     "19:30",
-     "21:40"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Ruega por nosotras",
-    "horas": [
-     "21:00"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "La Bola Negra",
     "horas": [
      "21:45"
     ],
@@ -5859,36 +5842,6 @@
  },
  "espectaculos": {
   "lista": [
-   {
-    "titulo": "Gala de Navidad 2026",
-    "fecha": "2026-12-13",
-    "tipo": "Espectáculo",
-    "hora": "12:00",
-    "lugar": "Sala emma",
-    "municipio": "Almería",
-    "precio": "5 €",
-    "enlace": "https://www.turismodealmeria.org/evento/gala-de-navidad-2026/",
-    "fuente": "Turismo de Almería"
-   },
-   {
-    "titulo": "Navidad El Ejido 2026",
-    "fecha": "2026-12-13",
-    "tipo": "Espectáculo",
-    "hora": "12:00",
-    "municipio": "El Ejido",
-    "enlace": "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-agrupacion-musical-santa-maria-de-la-paz-de-el-ejido-concierto-de-navidad-domingo-13-de-diciembre-teatro-municipal-12-h",
-    "fuente": "Ayuntamiento de El Ejido"
-   },
-   {
-    "titulo": "La noche sosegada. San Juan de la Cruz en música y poesía – 13 de diciembre",
-    "fecha": "2026-12-13",
-    "tipo": "Concierto",
-    "hora": "19:00",
-    "lugar": "Monasterio de la Purísima Concepción",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/la-noche-sosegada-san-juan-de-la-cruz-en-musica-y-poesia-13-de-diciembre/",
-    "fuente": "Turismo de Almería"
-   },
    {
     "titulo": "Coro Gospel Clasijazz: Concierto de Navidad",
     "fecha": "2026-12-15",
@@ -6428,6 +6381,27 @@
     "municipio": "Almería",
     "enlace": "https://www.turismodealmeria.org/evento/clearwater-creedence-revival-ukusa-11-febrero/",
     "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Jethro Tull: The Curiosity Tour",
+    "fecha": "2027-02-12",
+    "tipo": "Concierto",
+    "hora": "20:30",
+    "lugar": "Auditorio Municipal Maestro Padilla",
+    "municipio": "Almería",
+    "precio": "50 €",
+    "enlace": "https://www.turismodealmeria.org/evento/jethro-tull-the-curiosity-tour/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Miguel Campello, Flamencura",
+    "fecha": "2027-02-12",
+    "tipo": "Flamenco",
+    "hora": "21:00",
+    "lugar": "Teatro Auditorio de Roquetas",
+    "municipio": "Roquetas de Mar",
+    "enlace": "https://farocultural.roquetasdemar.es/actividad/1880/info-actividad",
+    "fuente": "Ayuntamiento de Roquetas de Mar"
    }
   ],
   "fuentes": [
@@ -6436,6 +6410,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-13"
+  "dia": "2026-12-14"
  }
 }
