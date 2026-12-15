@@ -75,7 +75,7 @@ html[data-vertical] footer{position:fixed;left:0;right:0;bottom:0;z-index:20;hei
 html[data-vertical] .tabs{flex:1 1 100%;min-width:0;max-width:100%;flex-wrap:nowrap;overflow-x:auto;gap:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
 html[data-vertical] .tabs::-webkit-scrollbar{display:none}
 html[data-vertical] .tab{flex:none;padding:18px 26px 14px;border-radius:999px;background:var(--tile);box-shadow:inset 0 0 0 1px var(--linea);scroll-snap-align:center;font-size:24px}
-html[data-vertical] .tab.on{background:var(--acc);color:var(--bg);box-shadow:none}
+html[data-vertical] .tab.on{background:var(--acc);color:var(--bg);box-shadow:none}html[data-vertical] .tab.on::before{display:none}
 html[data-vertical] .tab i{min-width:0;height:3px;margin-top:6px}html[data-vertical] .tab.on i{background:color-mix(in srgb,var(--bg) 40%,transparent)}html[data-vertical] .tab.on u{background:var(--bg)}
 html[data-vertical] .tab.mas,html[data-vertical] footer .pista{display:none}
 html[data-vertical] .wrap{padding-bottom:140px}
