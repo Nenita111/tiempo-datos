@@ -67,12 +67,15 @@
   let t0 = null, dedos = 0;
   addEventListener("touchstart", e => {
     dedos = Math.max(dedos, e.touches.length);
-    if (e.touches.length === 1) { dedos = 1; const t = e.touches[0]; t0 = {x: t.clientX, y: t.clientY, t: Date.now()}; }
+    if (e.touches.length === 1) { dedos = 1; const t = e.touches[0]; t0 = {x: t.clientX, y: t.clientY, t: Date.now(), el: e.target}; }
   }, {passive: true});
+  // 4.50: lo que se desplaza a los lados con el dedo (las pestañas, una tarjeta más ancha que el móvil) no cambia de pantalla
+  const aLosLados = el => { for (; el && el.nodeType === 1 && el !== document.body; el = el.parentElement)
+    if (el.scrollWidth > el.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return true; return false; };
   addEventListener("touchend", e => {
     if (e.touches.length) return;
     const a = t0; t0 = null;
-    if (!a || dedos > 1 || zoom() > 1.05 || (e.target.closest && e.target.closest("#mv"))) return;   // ampliada: deslizar la mueve
+    if (!a || dedos > 1 || zoom() > 1.05 || (e.target.closest && e.target.closest("#mv")) || aLosLados(a.el)) return;   // ampliada: deslizar la mueve
     const t = e.changedTouches[0], dx = t.clientX - a.x, dy = t.clientY - a.y;
     if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy) && Date.now() - a.t < 900) mover(dx < 0 ? 1 : -1);
   }, {passive: true});
@@ -109,7 +112,8 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
   border-radius:12px;padding:8px 14px;font-size:14px;text-align:center;box-shadow:0 6px 18px -8px rgba(0,0,0,.8)}
 #mv .mv-gira{position:absolute;left:0;right:0;text-align:center;font-size:14px;color:#9fb0c4}
 #mv .mv-gira[hidden],#mv .mv-aviso[hidden]{display:none}
-#mv.salva .mv-b,#mv.salva .mv-c,#mv.salva .mv-gira{display:none!important}html.salva,html.salva *{cursor:none!important}`;
+#mv.salva .mv-b,#mv.salva .mv-c,#mv.salva .mv-gira{display:none!important}#mv.vertical .mv-b{display:none}
+@media (hover:hover) and (pointer:fine){#mv.encima .mv-b{opacity:.18}#mv.encima .mv-b:hover,#mv.encima .mv-b:focus-visible{opacity:1}}#mv.vertical .mv-c{font-size:18px;border-radius:12px;opacity:.8}#mv.vertical.bajada .mv-c{opacity:0;pointer-events:none}html.salva,html.salva *{cursor:none!important}`;
     document.head.appendChild(st);
     mv = document.createElement("div"); mv.id = "mv";
     mv.innerHTML = `<button class="mv-b mv-izq" type="button" aria-label="Pantalla anterior">◀</button>
@@ -127,17 +131,22 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
       try { if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
             else (de.requestFullscreen || de.webkitRequestFullscreen).call(de); } catch (e) {}
     });
+    // 4.50: en vertical, ⛶ solo arriba del todo (al bajar taparía lo de la esquina)
+    addEventListener("scroll", () => mv.classList.toggle("bajada", scrollY > 40), {passive: true});
     if (window.escalar) escalar();
   }
   /* dónde va cada cosa: con hueco a los lados (móvil en horizontal), a los lados; en vertical, debajo de la página; si no, encima */
-  window.colocarMovil = function (w, h, s) {
+  window.colocarMovil = function (w, h, s, W, H, vertical) {
     if (!mv) return;
     tema();
-    const pw = 1920 * s, ph = 1080 * s, x = (w - pw) / 2, y = (h - ph) / 2;
+    const pw = (W || 1920) * s, ph = (H || 1080) * s, x = (w - pw) / 2, y = (h - ph) / 2;
     const pon = (sel, l, t, an, al) => { const e = mv.querySelector(sel); if (e) Object.assign(e.style, {left: l + "px", top: t + "px", width: an + "px", height: al + "px"}); };
     const gira = mv.querySelector(".mv-gira");
-    mv.classList.remove("lado", "abajo", "encima");
-    if (h - ph >= 150) {   // en vertical: debajo
+    mv.classList.remove("lado", "abajo", "encima", "vertical");
+    if (vertical) {   // 4.50: la página, una tarjeta debajo de otra: se cambia con las pestañas de abajo o deslizando; ⛶ arriba a la derecha
+      mv.classList.add("vertical"); gira.hidden = true;
+      pon(".mv-c", w - 52, 10, 42, 38);
+    } else if (h - ph >= 150) {   // en vertical: debajo
       mv.classList.add("abajo");
       const t = y + ph + 14, al = 56, g = 10, b = (w - 24 - g) / 2;
       pon(".mv-izq", 12, t, b, al); pon(".mv-der", w - 12 - b, t, b, al);

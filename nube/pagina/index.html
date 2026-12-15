@@ -50,6 +50,54 @@ body.claro #escena .m1{fill-opacity:.09}body.claro #escena .m2{fill-opacity:.15}
 #mov{position:absolute;inset:0;overflow:hidden}
 html[data-letra] #mov,html[data-letra] .a-est{right:auto;bottom:auto;width:1920px;height:1080px;transform:scale(var(--zi));transform-origin:0 0}
 html[data-letra] #menu .mn{transform:scale(var(--zi))}
+/* 4.50: estrecha o vertical (móvil, tableta en vertical; solo en el móvil y en internet): las tarjetas una debajo de otra, a su alto, y
+   la página se desplaza; el paisaje y el ambiente, quietos detrás. Sin franjas ni nada cortado por abajo: cada tarjeta, lo que ocupe. */
+html[data-vertical]{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto}
+html[data-vertical] body{height:auto;min-height:100vh;overflow:visible;position:relative}
+html[data-vertical] #escena,html[data-vertical] #amb{position:fixed}
+html[data-vertical] .wrap{position:relative;inset:auto;padding:28px 26px 150px;gap:24px}
+html[data-vertical] header{height:auto;flex-wrap:wrap;align-items:center;gap:10px 24px}
+html[data-vertical] .main,html[data-vertical] .col{display:flex;flex-direction:column;gap:24px;flex:none;min-height:auto;height:auto}
+html[data-vertical] .main>*,html[data-vertical] .col>*,html[data-vertical] .tile{flex:none;min-height:auto;max-height:none}
+html[data-vertical] footer{height:auto;flex-wrap:wrap;gap:14px}
+html[data-vertical] header{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+html[data-vertical] .reloj{order:-1;text-align:left;display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+html[data-vertical] .reloj span{margin-top:0}
+html[data-vertical] .lugar{margin-right:0}
+html[data-vertical] .l1{flex-wrap:wrap;gap:6px 20px}
+html[data-vertical] .lugar h1{max-width:100%;white-space:normal;-webkit-hyphens:none;hyphens:none}
+html[data-vertical] .fuente{white-space:normal;text-align:left}
+html[data-vertical] .lugar p{flex-wrap:wrap;gap:8px 14px}
+html[data-vertical] .chips{flex-wrap:wrap;max-width:100%}html[data-vertical] .chip{white-space:normal;max-width:100%}html[data-vertical] .lugar,html[data-vertical] .lugar p{min-width:0;max-width:100%}
+/* las pestañas, una barra abajo que se desplaza a lo ancho y se toca (sin «…»); la que se ve, centrada */
+html[data-vertical] footer{position:fixed;left:0;right:0;bottom:0;z-index:20;height:auto;padding:14px 22px calc(14px + env(safe-area-inset-bottom));
+  background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 -1px 0 var(--linea)}
+html[data-vertical] .tabs{flex:1 1 100%;min-width:0;max-width:100%;flex-wrap:nowrap;overflow-x:auto;gap:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+html[data-vertical] .tabs::-webkit-scrollbar{display:none}
+html[data-vertical] .tab{flex:none;padding:18px 26px 14px;border-radius:999px;background:var(--tile);box-shadow:inset 0 0 0 1px var(--linea);scroll-snap-align:center;font-size:24px}
+html[data-vertical] .tab.on{background:var(--acc);color:var(--bg);box-shadow:none}
+html[data-vertical] .tab i{min-width:0;height:3px;margin-top:6px}html[data-vertical] .tab.on i{background:color-mix(in srgb,var(--bg) 40%,transparent)}html[data-vertical] .tab.on u{background:var(--bg)}
+html[data-vertical] .tab.mas,html[data-vertical] footer .pista{display:none}
+html[data-vertical] .wrap{padding-bottom:140px}
+/* lo que en el móvil no hace falta: los QR (ya se está en el móvil) */
+html[data-vertical] .qr,html[data-vertical] .pieqr{display:none!important}
+/* el gráfico de las 48 horas, a su ancho, desplazándose a lo ancho con el dedo */
+html[data-vertical] .tile{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin}
+html[data-vertical] .barras{height:240px!important;flex:none!important;min-height:0}
+html[data-estrecha] .barras .b:nth-child(even) span{visibility:hidden}   /* en el móvil, la hora de una barra sí y otra no */
+html[data-vertical] .foto{aspect-ratio:11/8}html[data-vertical] .cam{aspect-ratio:4/3;display:flex;flex-direction:column}
+html[data-vertical] .h48 .h48-g{width:1400px}html[data-vertical] .inund-f{display:flex;flex-direction:column}
+/* las listas en columnas, como mucho 2 (en el móvil, 1); lo que en el móvil queda demasiado estrecho, apilado o desplazable */
+html[data-vertical] :is(.cons,.emp) ul.cols3,html[data-vertical] .pr .precios.c3{column-count:2}html[data-vertical] .lonjap.toda .lp{column-count:min(2,var(--cols))}
+html[data-estrecha] :is(.cons,.emp) ul:is(.cols2,.cols3),html[data-estrecha] .pr .precios,html[data-estrecha] .lonjap.toda .lp{column-count:1}
+html[data-estrecha] .semana .dias{min-width:1150px}html[data-estrecha] .boya{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}
+html[data-estrecha] .mr-k{flex-wrap:wrap;white-space:normal}html[data-estrecha] .resp-1{flex-direction:column;align-items:stretch}
+html[data-estrecha] .nat-top{grid-template-columns:minmax(0,1fr)}html[data-estrecha] .mare-c .mare-niv{grid-template-columns:minmax(0,1fr)}
+html[data-estrecha] .inund-l ul{grid-template-columns:repeat(2,minmax(0,1fr))}html[data-estrecha] .pl-fila{flex-direction:column;align-items:stretch}
+html[data-estrecha] .planeta-t.grande .pl-d>div{grid-template-columns:minmax(0,1fr)}html[data-estrecha] .planeta-t.grande .pl-d :is(span,b,p){grid-column:1;grid-row:auto}
+html.movil .tab[data-p]{cursor:pointer}
+/* quien pide menos movimiento en su móvil u ordenador (accesibilidad): el ambiente y las entradas, quietos */
+@media (prefers-reduced-motion:reduce){html.movil #mov *,html.movil #amb *,html.movil #amb *::before,html.movil #amb *::after,html.movil .tile{animation:none!important;transition:none!important}}
 #tecleo{position:absolute;top:34px;left:50%;transform:translateX(-50%);z-index:60;padding:12px 34px;border-radius:22px;background:rgba(15,22,34,.92);color:#fff;font-size:44px;font-weight:800;box-shadow:0 20px 50px -20px #000}
 #mov i{position:absolute;display:block;width:1px;height:1px;transform-origin:0 0;will-change:transform,opacity;animation:var(--an) var(--du,12s) var(--tm,ease-in-out) var(--de,0s) infinite var(--di,normal) both}
 #mov svg{overflow:visible}#mov i.rec{overflow:hidden;animation:none;will-change:auto}
@@ -1348,7 +1396,30 @@ function encogerEnvueltos(raiz) {
   }
 }
 /* ¿queda algún texto de la tarjeta fuera de ella? (las fotos y mapas pueden salirse del marco a propósito: no cuentan) */
+/* 4.50: en vertical cada tarjeta mide lo que su contenido; un gráfico o mapa que en la tele llena el hueco que le dejan (flex: 1) aquí se
+   quedaría sin alto: se le da el suyo, el 45 % de su ancho (entre 200 y 460 px) */
+function alzarGraficos(w) {
+  for (const g of w.querySelectorAll(".tile svg, .tile canvas")) {
+    if (g.closest(".chip,.k,.tab,.qr,.pieqr,.h48-g")) continue;
+    const r = g.getBoundingClientRect(), z = parseFloat(document.body.style.zoom) || 1, an = r.width / z;
+    if (an < 200 || r.height / z >= 60) continue;
+    let a = g.parentElement;
+    while (a && a !== w && !a.classList.contains("tile") && !(parseFloat(getComputedStyle(a).flexGrow) > 0)) a = a.parentElement;
+    if (!a || a === w) continue;
+    if (a.classList.contains("tile")) a = g.parentElement;
+    a.style.minHeight = Math.round(Math.max(200, Math.min(460, an * .45))) + "px";
+  }
+  // los mapas y fotos (.marco) que en la tele llenan su hueco: a todo el ancho, con su proporción (la de la imagen; 4:3 hasta que llegue)
+  for (const m of w.querySelectorAll(".tile .marco")) {
+    if (m.closest(".foto,.cam") || !m.checkVisibility() || m.getBoundingClientRect().height >= 20) continue;
+    m.style.flex = "none"; m.style.width = "100%";
+    if (getComputedStyle(m).aspectRatio !== "auto") continue;
+    const i = m.querySelector("img"), pon = () => { m.style.aspectRatio = i && i.naturalWidth ? `${i.naturalWidth}/${i.naturalHeight}` : "4/3"; };
+    pon(); if (i && !i.naturalWidth) i.addEventListener("load", pon, {once: true});
+  }
+}
 function cortada(t, soloAlto) {   // soloAlto: solo lo que se sale por abajo (lo que se arregla quitando filas)
+  if (esVertical()) soloAlto = true;   // 4.50: en vertical, cada tarjeta a su alto; lo que no cabe a lo ancho se desplaza con el dedo
   if (t.scrollHeight <= t.clientHeight + 2 && (soloAlto || t.scrollWidth <= t.clientWidth + 2)) return false;
   // el texto tiene que quedar dentro del relleno de abajo de la tarjeta (en px de pantalla: la página va escalada a la tele)
   const r = t.getBoundingClientRect(), f = t.offsetHeight ? r.height / t.offsetHeight : 1;
@@ -2067,7 +2138,9 @@ function paginaEsperando() {
 /* 4.49 (4 dic 2026): lo que lleva 2 días o más sin llegar bien (de lo desfasado, lo que se sabe desde cuándo), para «Buenos días»:
    [{n: nombre, t: lo último que llegó bien}], primero lo que ha dejado de llegar hace menos (lo que lleva semanas ya se sabe) */
 const PARADA_H = 48;
-const fuentesParadas = () => Object.entries((E && E.desfasadas) || {}).filter(([, t]) => t > 0 && Date.now() - t >= PARADA_H * 36e5)
+// lo que fuera de su temporada no se publica: no es una fuente parada (el agua de baño, de junio a septiembre; las playas, hasta octubre)
+const FUERA_TEMPORADA = {aguaBano: () => !enBano(), playas: () => !enTemporada()};
+const fuentesParadas = () => Object.entries((E && E.desfasadas) || {}).filter(([k, t]) => t > 0 && Date.now() - t >= PARADA_H * 36e5 && !(FUERA_TEMPORADA[k] && FUERA_TEMPORADA[k]()))
   .map(([k, t]) => ({n: NOMBRE_FUENTE[k] || k, t})).sort((a, b) => b.t - a.t);
 function lineaParadas() {
   const P = fuentesParadas();
@@ -2321,9 +2394,12 @@ function cabecera(p) {
   return `<header><div class="lugar"><div class="l1"><h1>${esc(L.nombre)}</h1><div class="fuente">${esc(textoFuentes(p))}</div></div><p>${esc(L.provincia)} ${chips()}</p></div>
   <div class="reloj"><b id="hora">${dosd(d.getHours())}:${dosd(d.getMinutes())}</b><span>${may(DIAS[d.getDay()])}, ${d.getDate()} de ${MESES[d.getMonth()]}</span></div></header>`;
 }
-const rotando = () => !menu && (salvapantallas || Date.now() - ultimaTecla > 60000);   // 4.3: con el menú de ajustes abierto, quieta
+const rotando = () => !menu && (salvapantallas || Date.now() - ultimaTecla > (esVertical() ? 300000 : 60000));   // 4.3: con el menú de ajustes abierto, quieta
+// 4.50: en vertical (móvil), tras tocar o desplazar, 5 minutos quieta: se lee a su ritmo
+const esVertical = () => document.documentElement.hasAttribute("data-vertical");
 /* 4.9: con muchas pantallas (22 y, con noticias o aviso, 24) las pestañas no cabían con la ayuda del mando: se aprietan lo justo */
 function ajustarPie(w) {
+  if (esVertical()) { const on = w.querySelector(".tabs .on"); if (on) on.scrollIntoView({block: "nearest", inline: "center"}); return; }   // 4.50: se desplazan
   const f = w.querySelector("footer");
   for (const c of ["ap1", "ap2"]) { if (!f || f.scrollWidth <= f.clientWidth + 1) break; f.classList.add(c); }
   // 4.37 (letra mínima de 20 px): si aun así no caben todas, las de alrededor de la que se ve, con «…» a los lados
@@ -2346,7 +2422,7 @@ function ajustarPie(w) {
 }
 function pie(lista) {
   const R = rota(actual), pasado = Math.min(R, Date.now() - paginaDesde) / 1000;
-  const tabs = lista.map((p, i) => `<span class="tab${i === pag ? " on" : ""}${secNueva(p) ? " pnueva" : ""}">${TITULOS[p]}<i>${i !== pag ? "" : rotando()
+  const tabs = lista.map((p, i) => `<span class="tab${i === pag ? " on" : ""}${secNueva(p) ? " pnueva" : ""}" data-p="${p}">${TITULOS[p]}<i>${i !== pag ? "" : rotando()
     ? `<u style="animation-duration:${R / 1000}s;animation-delay:-${pasado.toFixed(1)}s"></u>` : `<u class="lleno"></u>`}</i></span>`).join("");
   return `<footer><nav class="tabs${lista.length >= 15 ? " muchisimas" : lista.length >= 9 ? " muchas" : ""}">${tabs}</nav>${salvapantallas ? "" : `<div class="pista">◀ ▶ pantallas · OK sitio · ≡ ajustes</div>`}</footer>`;
 }
@@ -3832,7 +3908,6 @@ const pNaturaleza = () => `<div class="main" style="grid-template-columns:600px 
    último a 50 km o menos y los días con rayos cerca del último mes (lo que vio la tele: Rayos.conHistoria) y la probabilidad de tormenta de
    AEMET de las próximas 48 horas. La lluvia del radar, con los rayos encima, está en Ahora. Sale solo si hay algo que contar. ---------- */
 const rayoUltimo = () => { const U = (E.rayos || {}).ultimo; return U && U.t && Date.now() - U.t < 7 * 864e5 ? U : null; };
-const tormentaPrevista48 = () => horasAhora().slice(0, 48).filter(h => (h.tormenta || 0) >= 20);
 /* 4.32 (lo pidió Isa el 7 nov 2026: «junta Ahora y Tormentas»): lo que era la pantalla Tormentas va en Ahora. 4.35 (lo pidió Isa el 8 nov
    2026: «pon las próximas 48 horas en Ahora»): la probabilidad de tormenta va en las 48 horas (con su %, 4.34) y los rayos cerca, aparte
    (los de la última media hora, dibujados encima del radar; el último a 50 km o menos y los días con rayos del último mes) */
@@ -3862,7 +3937,10 @@ function tarjeta48(i) {
   const tt = H.map((h, k) => k % 3 ? "" : pos(k, top0 + yT(h.temp) - 24, `${h.temp}°`, "h48-t")).join("");
   const hh = H.map((h, k) => k % 3 ? "" : pos(k, top0 + AL + 4, `${+h.t.slice(11, 13)} h`, "h48-h")).join("");
   const m0 = H.findIndex((h, k) => k && h.t.slice(11, 13) === "00");   // el primer día, rotulado solo si le quedan 6 horas o más (si no, se pisa con el siguiente)
-  const dd = H.map((h, k) => (!k && (m0 < 0 || m0 >= 6)) || (k && h.t.slice(11, 13) === "00") ? `<span class="h48-dia" style="left:${(k ? X(k) - 1.04 : 0).toFixed(2)}%">${diaFecha(h.t.slice(0, 10))}</span>` : "").join("");
+  // 4.50: el día que empieza cerca del final, pegado a la derecha (si no, «jueves 17 dic» se salía de la tarjeta)
+  const dd = H.map((h, k) => { if (!((!k && (m0 < 0 || m0 >= 6)) || (k && h.t.slice(11, 13) === "00"))) return "";
+    const x = k ? X(k) - 1.04 : 0;
+    return `<span class="h48-dia" style="${x > 80 ? "right:0;padding:0 4px 0 0" : `left:${x.toFixed(2)}%`}">${diaFecha(h.t.slice(0, 10))}</span>`; }).join("");
   // el % de la tormenta, encima de su barra, cada vez que cambia (AEMET la da por tramos de 6 horas)
   const pt = H.map((h, k) => { const v = h.tormenta || 0; return v >= 10 && (!k || (H[k - 1].tormenta || 0) !== v) ? pos(k, top0 + AL - v * .46 - 18, `${v} %`, "h48-pt") : ""; }).join("");
   // 4.40: una cifra cada tres horas (lo que suman), encima de la barra más alta del tramo (antes, una por hora: con lluvia seguida se pisaban)
@@ -3877,7 +3955,7 @@ function tarjeta48(i) {
   const rMax = Math.max(0, ...H.map(h => h.racha || 0)), hr = H.find(h => (h.racha || 0) === rMax);
   const leyV = hayV ? `<p class="h48-ley"><i class="vi"></i>viento en km/h (la flecha, hacia dónde sopla)${rMax >= 20 ? ` · racha más fuerte: <b class="vr">${Math.round(rMax)} km/h</b>, ${diaFecha(hr.t.slice(0, 10))} a las ${+hr.t.slice(11, 13)} h` : ""}</p>` : "";
   const ley = hayLl || hayTor ? `<p class="h48-ley">${hayLl ? `<i class="ll"></i>probabilidad de lluvia` : ""}${hayMm ? ` · <b class="mm">l/m²</b> lo que llovería cada 3 horas` : ""}${hayTor ? ` <i class="tor"></i>probabilidad de tormenta` : ""}</p>` : "";
-  return `<div data-f="prevision" class="tile h48" style="--i:${i}"><div class="k">${secNueva("h48")}Próximas ${n} horas<em>${hayTor ? `tormenta: hasta el <b>${maxT} %</b>, ${diaFecha(tm.t.slice(0, 10))} a las ${+tm.t.slice(11, 13)} h` : "AEMET, por horas"}</em></div>
+  return `<div data-f="prevision" class="tile h48 desliza" style="--i:${i}"><div class="k">${secNueva("h48")}Próximas ${n} horas<em>${hayTor ? `tormenta: hasta el <b>${maxT} %</b>, ${diaFecha(tm.t.slice(0, 10))} a las ${+tm.t.slice(11, 13)} h` : "AEMET, por horas"}</em></div>
     <div class="h48-g${hayV ? " con-v" : ""}">${dd}${ic}<svg viewBox="0 0 1000 ${AL}" preserveAspectRatio="none" style="top:${top0}px;height:${AL}px">${dias}
       <path d="${linea} L${(X(n - 1) * 10).toFixed(1)},${AL} L${(X(0) * 10).toFixed(1)},${AL} Z" class="h48-a"/><path d="${linea}" class="h48-l" vector-effect="non-scaling-stroke"/>${barras}</svg>${tt}${pt}${mm}${hh}${vv}</div>${ley}${leyV}</div>`;
 }
@@ -6564,11 +6642,13 @@ function pintar() {
   const w = document.getElementById("wrap");
   w.className = "wrap" + (p !== ultimaPintada ? " nueva" : "");
   if (p !== ultimaPintada) try { if (window.Android && Android.pantalla) Android.pantalla(p); } catch (e) {}   // 4.3: para la medida del PC
+  if (p !== ultimaPintada && esVertical()) scrollTo(0, 0);   // 4.50: otra pantalla, desde arriba
   ultimaPintada = p;
   w.innerHTML = cabecera(p) + cuerpo + pie(lista);
   ajustarPie(w);
   vueltaNueva = false;
   ponerActualizado(w);
+  if (esVertical()) alzarGraficos(w);
   ajustar(w);
   // 4.48: con la letra más grande, si algo no cabe, la misma pantalla (la misma parte de cada lista) otra vez un poco más pequeña, hasta
   // la de siempre: nada cortado
@@ -7000,6 +7080,8 @@ window.app = {
     pag = ((i + delta) % n + n) % n; actual = lista[pag]; paginaDesde = Date.now(); pintar();
   },
   tecla() { ultimaTecla = Date.now(); },
+  // 4.50: a una pantalla por su nombre (la pestaña tocada en el móvil o con el ratón en internet)
+  ir(p) { const L = paginas(); if (!E || !L.includes(p)) return; ultimaTecla = Date.now(); actual = p; pag = L.indexOf(p); paginaDesde = Date.now(); pintar(); },
   // 4.48: los números del mando llevan a la pantalla de ese número (el del menú ≡); dos cifras seguidas, en segundo y medio
   digito(d) {
     if (!E || menu || salvapantallas) return;
@@ -7036,18 +7118,46 @@ setInterval(() => { if (salvapantallas) document.getElementById("wrap").style.tr
 let zPuesta = 1;
 const zLetra = () => !window.MOVIL && !window.NUBE ? LETRAS[AJ.letra] || 1 : 1;
 function ponerLetra(z) { if (z !== zPuesta) { zPuesta = z; escalar(); } }
-function escalar() {
-  const v = window.visualViewport, m = window.MOVIL, de = document.documentElement;
+/* 4.50 (15 dic 2026, lo pidió Isa: «haz que el diseño sea moderno y apto para todo tipo de pantallas y dispositivos»): la forma de la
+   página según la pantalla, solo en el móvil y en internet (la tele, siempre 16:9). Apaisada (ordenador, tableta o móvil en horizontal
+   grande): se dibuja del tamaño de la pantalla, sin franjas: más ancha que 16:9 (hasta 2560 × 1080) o más alta (hasta 1920 × 1440), nunca
+   con menos sitio que en la tele. Estrecha o vertical (móvil, tableta en vertical): las tarjetas una debajo de otra y la página se desplaza
+   («vertical», con zoom, que sí cuenta para el desplazamiento): de 640 a 1200 px de ancho, para que la letra mínima (20 px) no baje de 12. */
+const VERTICAL = {ancho: 900, alto: 520, proporcion: 1.25, min: 640, max: 1200, escala: .62};
+function formaDe(w, h, m) {
+  const vertical = !!m && (w < VERTICAL.ancho || h < VERTICAL.alto || w / h < VERTICAL.proporcion);
+  let Wb = 1920, Hb = 1080;
+  if (vertical) Wb = Math.round(Math.min(VERTICAL.max, Math.max(VERTICAL.min, w / VERTICAL.escala)));
+  else if (m && w / h > 16 / 9) Wb = Math.min(2560, Math.round(1080 * w / h));
+  else if (m) Hb = Math.min(1440, Math.round(1920 * h / w));
+  return {vertical, Wb, Hb};
+}
+let formaPuesta = "";
+function escalar(e) {
+  const v = window.visualViewport, m = window.MOVIL, de = document.documentElement, b = document.body.style;
   // 4.19: en el móvil, el tamaño de la página sin ampliar (al ampliar con dos dedos no se encoge) y centrada; los botones, en movil.js
-  const w = m ? de.clientWidth : v ? v.width : innerWidth, h = m ? de.clientHeight : v ? v.height : innerHeight;
+  const w = m ? de.clientWidth : v ? v.width : innerWidth, h = m ? de.clientHeight || innerHeight : v ? v.height : innerHeight;
+  const F = formaDe(w, h, m), clave = `${F.vertical}${F.Wb}x${F.Hb}`;
   // 4.48: con la letra más grande, la página se dibuja más pequeña (W × H) y se agranda más; el paisaje y el menú, a su tamaño de siempre
-  const z = zPuesta, W = Math.round(1920 / z), H = Math.round(1080 / z), de2 = document.body.style;
-  if (de2.width !== W + "px") { de2.width = W + "px"; de2.height = H + "px"; de.style.setProperty("--zi", (W / 1920).toFixed(4)); de.toggleAttribute("data-letra", z !== 1); }
-  const s = Math.min(w / W, h / H);
-  document.body.style.transform = (m ? `translate(${Math.round((w - W * s) / 2)}px,${Math.round((h - H * s) / 2)}px) ` : "") + `scale(${s})`;
-  if (m && window.colocarMovil) colocarMovil(w, h, s);
+  const z = zPuesta, W = Math.round(F.Wb / z), H = Math.round(F.Hb / z);
+  if (b.width !== W + "px" || clave !== formaPuesta) {
+    b.width = W + "px"; b.height = F.vertical ? "" : H + "px";
+    de.style.setProperty("--zi", (W / F.Wb).toFixed(4)); de.toggleAttribute("data-letra", z !== 1); de.toggleAttribute("data-vertical", F.vertical); de.toggleAttribute("data-estrecha", F.vertical && W < 900);
+  }
+  let s;
+  if (F.vertical) { s = w / W; b.transform = ""; b.zoom = s.toFixed(4); }
+  else { s = Math.min(w / W, h / H); b.zoom = ""; b.transform = (m ? `translate(${Math.round((w - W * s) / 2)}px,${Math.round((h - H * s) / 2)}px) ` : "") + `scale(${s})`; }
+  const cambia = clave !== formaPuesta && formaPuesta !== "";
+  formaPuesta = clave;
+  if (m && window.colocarMovil) colocarMovil(w, h, s, W, H, F.vertical);
+  if (cambia && e && E) pintar();   // al girar el móvil o cambiar el tamaño de la ventana, otra forma: se vuelve a colocar todo
 }
 addEventListener("resize", escalar); escalar();
+if (window.MOVIL) {
+  document.documentElement.classList.add("movil");
+  addEventListener("click", e => { const t = e.target.closest && e.target.closest(".tab[data-p]"); if (t) app.ir(t.dataset.p); });
+  addEventListener("scroll", () => { if (esVertical()) app.tecla(); }, {passive: true});
+}
 try { Android.listo(); } catch (e) {}
 </script>
 </body>

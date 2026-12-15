@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "4.49",
-  "sha256": "978e4b983788b14fdb7f2aecde34c2802689659d4d29fdeb7f3b4263eaf1c195",
-  "bytes": 1476716,
-  "notas": "4.49: la gasolina, también por el otro servidor del Ministerio cuando el de siempre falla; «Buenos días» dice lo que lleva 2 días o más sin llegar; la copia de seguridad se repone sin frenar la pantalla.",
+  "versionCode": 81,
+  "versionName": "4.50",
+  "sha256": "ccae05827f99b4d6cbfa094c4295e6717a66a107ba1010b42bd05edb500f289e",
+  "bytes": 1480416,
+  "notas": "Diseño adaptable a cualquier pantalla en la página de internet y la del móvil (una columna con pestañas abajo en el móvil; sin franjas en ordenadores y panorámicas); el día de la derecha de las 48 horas, dentro de su tarjeta.",
   "apk": "app/Tiempo.apk"
 }
