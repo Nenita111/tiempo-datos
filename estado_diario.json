@@ -237,20 +237,17 @@
   "acuiferos": {
    "desde": "2026-12-07"
   },
-  "fuente afiliados": {
-   "desde": "2026-12-14"
-  },
-  "fuente farmacias": {
-   "desde": "2026-12-14"
-  },
   "fuente gasolina": {
    "desde": "2026-12-02"
   },
-  "fuente iss": {
-   "desde": "2026-12-12"
+  "fuente rayos": {
+   "desde": "2026-12-15"
   },
   "fuente rfep": {
    "desde": "2026-11-27"
+  },
+  "fuente solVideo": {
+   "desde": "2026-12-15"
   },
   "vuelos": {
    "desde": "2026-12-12"
