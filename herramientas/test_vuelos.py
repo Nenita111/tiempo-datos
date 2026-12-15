@@ -47,6 +47,30 @@ class Vuelos(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(vuelos.de_la_sesion(raiz=d), {})
 
+    def test_kiwi_mcp(self):
+        """4.50: el servidor MCP público de Kiwi.com responde con un evento SSE cuyo «data» lleva el JSON del conector como texto."""
+        k = json.load(open(os.path.join(M, "kiwi_LEI_20261029.json"), encoding="utf-8"))
+        pedidas = []
+        def pedir(url, cuerpo=None, **kw):
+            pedidas.append(json.loads(cuerpo))
+            msg = {"jsonrpc": "2.0", "id": 1, "result": {"content": [{"type": "text", "text": json.dumps(k)}]}}
+            return ("event: message\ndata: " + json.dumps(msg) + "\n\n").encode()
+        d = comun.kiwi({"flyFrom": "LEI"}, pedir_=pedir)
+        self.assertEqual(len(d["itineraries"]), len(k["itineraries"]))
+        self.assertEqual(pedidas[0]["params"], {"name": "search-flight", "arguments": {"flyFrom": "LEI"}})
+        err = lambda url, cuerpo=None, **kw: b'data: {"jsonrpc":"2.0","id":1,"error":{"code":-32602,"message":"mal"}}'
+        with self.assertRaises(RuntimeError): comun.kiwi({}, pedir_=err)
+        # las cuatro de siempre, con sus fechas (de hoy + 3 a hoy + 35); la que falla, fuera y dicha
+        vistas = []
+        def buscar(a):
+            vistas.append((a["flyFrom"], a["departureDate"], a["departureDateTo"]))
+            if a["flyFrom"] == "RMU": raise RuntimeError("Kiwi: caído")
+            return k if a["flyFrom"] == "LEI" else {"itineraries": []}
+        r, fallos, texto = vuelos.de_kiwi_mcp(dt.date(2026, 12, 15), buscar)
+        self.assertEqual(vistas[0], ("LEI", "18/12/2026", "19/01/2027")); self.assertEqual([v[0] for v in vistas], ["LEI", "GRX", "AGP", "RMU"])
+        self.assertEqual(len(r["LEI"]), 6); self.assertEqual(r["GRX"], []); self.assertEqual(fallos, ["RMU: Kiwi: caído"])
+        self.assertTrue(texto.startswith("ida y vuelta del 18/12 al 19/01"))
+
 
 if __name__ == "__main__":
     unittest.main()

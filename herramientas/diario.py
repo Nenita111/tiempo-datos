@@ -142,6 +142,21 @@ def main():
         else: pasos["sortea2"] = f"ok: {s2['vistos']} vistos, {len(s2['candidatos'])} candidatos ({s2['juez']})"
     except Exception as e:
         s2 = {"candidatos": []}; pasos["sortea2"] = f"fallo: {e}"[:240]; codigos["sortea2"] = 1
+    # 4.50 (15 dic 2026): los vuelos (y los del puente, una vez a la semana), aquí mismo por el servidor MCP público de Kiwi.com: la tarea a
+    # veces no hacía las búsquedas con el conector (del 1 al 4, del 6 al 10 y desde el 12 dic). Sus «Aviso:» (vuelo barato), al móvil.
+    t0 = toca(comun.leer(extras))
+    for nombre, args in (("vuelos", ["vuelos.py", extras, "--kiwi"]) if t0["vuelos"] else (None, None),
+                         ("puente", ["puente.py", extras, "--kiwi"]) if "puente" in t0 else (None, None)):
+        if not nombre: continue
+        try:
+            r = subprocess.run([sys.executable, "-I", os.path.join(RAIZ, "herramientas", args[0]), *args[1:]], cwd=RAIZ, capture_output=True, text=True, timeout=600)
+            for l in r.stdout.splitlines():
+                if l.startswith("Aviso: "): comun.apuntar_aviso(extras, l[7:])
+            if r.returncode == 0: bien.append(nombre)
+            else: pasos[nombre] = f"código {r.returncode}: " + ((r.stderr or r.stdout).strip().splitlines() or [""])[-1][:200]
+            codigos[nombre] = r.returncode
+        except subprocess.TimeoutExpired:
+            pasos[nombre] = "no acabó en 600 s"; codigos[nombre] = None
     x = comun.leer(extras)
     res = {"bien": len(bien), "pasos": pasos, "sortea2": [{"enlace": c["enlace"], "pueblos": c["pueblos"], "texto": c["texto"][:400]} for c in s2["candidatos"]],
            "agenda_titulares": titulares.get("agenda", []), "sangre_titulares": titulares.get("colectas", []),
