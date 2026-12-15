@@ -7,6 +7,7 @@ Cómo se busca está en CLAUDE.md. Cada búsqueda (una por aeropuerto) se guarda
   python3 vuelos.py extras.json LEI=lei.txt GRX=grx.json AGP=agp.txt RMU=rmu.txt --buscado 2026-10-25 \
       --busqueda "ida y vuelta en noviembre, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)"
   python3 vuelos.py extras.json --sesion --busqueda "…"   # sin ficheros: las respuestas de Kiwi de la sesión de hoy
+  python3 vuelos.py extras.json --kiwi                    # 4.50: las cuatro búsquedas, por el servidor MCP público de Kiwi.com (diario.py)
 
 Con --sesion no hace falta copiar nada: las respuestas del conector de Kiwi quedan en el registro de la sesión de Claude Code
 (~/.claude/projects/**/*.jsonl, o en …/tool-results/ si son grandes) y se toma la última de cada aeropuerto de las últimas 12 horas
@@ -109,6 +110,28 @@ def de_la_sesion(raiz=RAIZ_SESION, horas=12):
     return res
 
 
+def busqueda_de(hoy):
+    """Las fechas de siempre (salida de hoy + 3 a hoy + 35 días) y su texto para la tele."""
+    a, b = hoy + dt.timedelta(days=3), hoy + dt.timedelta(days=35)
+    texto = f"ida y vuelta del {a:%d/%m} al {b:%d/%m}, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)"
+    return a, b, texto
+
+
+def de_kiwi_mcp(hoy, buscar=None):
+    """4.50: las cuatro búsquedas de siempre por el servidor MCP público de Kiwi.com: ({aeropuerto: vuelos}, [fallos], texto)."""
+    a, b, texto = busqueda_de(hoy)
+    res, fallos = {}, []
+    for cod in ORDEN:
+        try:
+            d = (buscar or comun.kiwi)({"flyFrom": cod, "flyTo": "Europe", "departureDate": f"{a:%d/%m/%Y}", "departureDateTo": f"{b:%d/%m/%Y}",
+                                        "nights_in_dst_from": 2, "nights_in_dst_to": 5, "one_for_city": True, "max_sector_stopovers": 0,
+                                        "sort": "price", "locale": "es"})
+            res[cod] = [de_kiwi(i) for i in d.get("itineraries") or [] if i["outbound"]["from"] == cod]
+        except Exception as e:
+            fallos.append(f"{cod}: {e}"[:160])
+    return res, fallos, texto
+
+
 def aeropuertos(busquedas, n=6):
     """[{origen, codigo, vuelos}] de {código: vuelos leídos}: los n más baratos de cada aeropuerto, en el orden de siempre."""
     out = []
@@ -170,10 +193,17 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("extras"); a.add_argument("ficheros", nargs="*", help="CÓDIGO=fichero, p. ej. LEI=lei.txt")
     a.add_argument("--sesion", action="store_true", help="las respuestas de Kiwi del registro de la sesión (las de las últimas 12 h)")
-    a.add_argument("--buscado", default=comun.hoy().isoformat()); a.add_argument("--busqueda", required=True)
+    a.add_argument("--kiwi", action="store_true", help="4.50: las cuatro búsquedas de siempre, por el servidor MCP público de Kiwi.com")
+    a.add_argument("--buscado", default=comun.hoy().isoformat()); a.add_argument("--busqueda")
     o = a.parse_args()
     x = comun.leer(o.extras)
     busquedas = de_la_sesion() if o.sesion else {}
+    if o.kiwi:
+        busquedas, fallos, texto = de_kiwi_mcp(dt.date.fromisoformat(o.buscado))
+        busquedas = {c: v for c, v in busquedas.items() if v}
+        o.busqueda = o.busqueda or texto
+        for f in fallos: print("Sin búsqueda de " + f, file=sys.stderr)
+    if not o.busqueda: sys.exit("Falta --busqueda (o --kiwi)")
     busquedas.update({par.split("=", 1)[0].upper(): leer(par.split("=", 1)[1]) for par in o.ficheros})
     if not busquedas: sys.exit("No hay búsquedas de Kiwi (ni ficheros ni en la sesión): no se toca nada")
     faltan = [c for c in ORDEN if c not in busquedas]

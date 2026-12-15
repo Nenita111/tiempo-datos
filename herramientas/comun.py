@@ -45,6 +45,23 @@ def respuesta(url, ua=UA_APP, cuerpo=None, tipo=None, aceptar=None, timeout=60, 
         dormir(pausa * (n + 1))
 
 
+# 4.50 (15 dic 2026): Kiwi.com por su servidor MCP público (el mismo del conector de Claude; robots.txt: 404). Del 1 al 4, del 6 al 10 y
+# desde el 12 dic la tarea diaria no hizo las búsquedas con el conector: ahora las hace el script. Una petición por búsqueda, sin insistir.
+KIWI_MCP = "https://mcp.kiwi.com/"
+
+
+def kiwi(argumentos, pedir_=None):
+    """La respuesta de «search-flight» de Kiwi.com (dict con «itineraries») para esos argumentos (los mismos que el conector)."""
+    cuerpo = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "search-flight", "arguments": argumentos}}).encode()
+    t = (pedir_ or pedir)(KIWI_MCP, cuerpo=cuerpo, tipo="application/json", aceptar="application/json, text/event-stream", timeout=120, intentos=1)
+    t = t.decode("utf-8", "replace") if isinstance(t, bytes) else t
+    r = ([json.loads(l[5:]) for l in t.splitlines() if l.startswith("data:")] or [json.loads(t)])[-1]
+    if r.get("error"): raise RuntimeError(f"Kiwi: {r['error'].get('message', r['error'])}")
+    d = json.loads("".join(c.get("text", "") for c in r["result"].get("content") or []))
+    if d.get("error"): raise RuntimeError(f"Kiwi: {d['error']}")
+    return d
+
+
 def pedir(url, ua=UA_APP, cuerpo=None, tipo=None, aceptar=None, timeout=60, intentos=3, pausa=3, dormir=time.sleep):
     """Los bytes de la respuesta, con los reintentos de respuesta()."""
     return respuesta(url, ua, cuerpo, tipo, aceptar, timeout, intentos, pausa, dormir)[0]

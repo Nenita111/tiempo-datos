@@ -97,16 +97,30 @@ def del_puente(p, respuestas):
     return {cod: list(de.values()) for cod, de in res.items()}
 
 
+def kiwi_puente(p, buscar=None):
+    """4.50: las cuatro búsquedas del puente (ida y vuelta en sus días, directos) por el servidor MCP público de Kiwi.com; las que fallan, fuera."""
+    v, out = {k: [d.strftime("%d/%m/%Y") for d in f] for k, f in ventana(p).items()}, []
+    for cod in vuelos.ORDEN:
+        try:
+            out.append((buscar or comun.kiwi)({"flyFrom": cod, "flyTo": "Europe", "one_for_city": True, "max_sector_stopovers": 0, "sort": "price",
+                                               "locale": "es", "departureDate": v["ida"][0], "departureDateTo": v["ida"][1],
+                                               "returnDate": v["vuelta"][0], "returnDateTo": v["vuelta"][1]}))
+        except Exception as e:
+            print(f"Sin búsqueda del puente desde {cod}: {e}"[:200], file=sys.stderr)
+    return out
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("extras"); a.add_argument("--sesion", action="store_true", help="apunta los vuelos de Kiwi del registro de la sesión")
+    a.add_argument("--kiwi", action="store_true", help="4.50: busca y apunta los vuelos del puente por el servidor MCP público de Kiwi.com")
     a.add_argument("--buscado", default=None)
     o = a.parse_args()
     x, hoy = comun.leer(o.extras), comun.hoy()
-    if o.sesion:
+    if o.sesion or o.kiwi:
         p = x.get("puente")
         if not p: sys.exit("No hay puente apuntado: no se toca nada")
-        b = del_puente(p, vuelos.respuestas())
+        b = del_puente(p, kiwi_puente(p) if o.kiwi else vuelos.respuestas())
         if not b: sys.exit("No hay vuelos de Kiwi para el puente en la sesión: no se toca nada")
         nuevo = dict(p, buscado=o.buscado or hoy.isoformat(), aeropuertos=vuelos.aeropuertos(b))
         comun.poner(o.extras, x, "puente", nuevo)

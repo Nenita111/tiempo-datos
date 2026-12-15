@@ -23,7 +23,9 @@ Con Jev (sección 7) también deja en extras.json los cortes de los titulares, l
 
 ## 1. Vuelos baratos (Kiwi.com)
 
-Una búsqueda por aeropuerto, todas el mismo día, con el conector de Kiwi.com:
+Desde el 15 dic 2026 las hace `diario.py` (`vuelos.py --kiwi` y, una vez a la semana, `puente.py --kiwi`) por el servidor MCP público de
+Kiwi.com (https://mcp.kiwi.com/, el mismo del conector; una petición por búsqueda, sin insistir): la tarea solo las hace con el conector
+si «toca».vuelos sigue en true después de diario.py (si falló). Con el conector, una búsqueda por aeropuerto, todas el mismo día:
 
 - Aeropuertos: Almería (LEI), Granada (GRX), Málaga (AGP) y Murcia (RMU).
 - `flyTo: "Europe"`, `one_for_city: true`, `max_sector_stopovers: 0` (solo directos),

@@ -68,57 +68,57 @@
    "vuelos": [
     {
      "destino": "Madrid",
-     "ida": "2027-01-11",
-     "vuelta": "2027-01-13",
-     "precio": 61,
+     "ida": "2027-01-14",
+     "vuelta": "2027-01-18",
+     "precio": 66,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/hfzv34xgw4"
+     "enlace": "https://kiwi.com/u/nthh7bhs5f"
     },
     {
      "destino": "Bucarest",
      "ida": "2027-01-13",
      "vuelta": "2027-01-18",
-     "precio": 71,
+     "precio": 76,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/fqubf74vd9"
+     "enlace": "https://kiwi.com/u/k7wf22b4jd"
     },
     {
      "destino": "Sevilla",
-     "ida": "2027-01-03",
-     "vuelta": "2027-01-07",
-     "precio": 116,
+     "ida": "2027-01-08",
+     "vuelta": "2027-01-11",
+     "precio": 117,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/96k6335j74"
-    },
-    {
-     "destino": "Liverpool",
-     "ida": "2026-12-22",
-     "vuelta": "2026-12-26",
-     "precio": 130,
-     "compania": "easyJet",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/wqwtvu3h9c"
+     "enlace": "https://kiwi.com/u/75qf9rws4c"
     },
     {
      "destino": "Barcelona",
      "ida": "2027-01-15",
      "vuelta": "2027-01-20",
-     "precio": 133,
+     "precio": 119,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/43jyq8zdh4"
+     "enlace": "https://kiwi.com/u/937ffhqfxh"
+    },
+    {
+     "destino": "Liverpool",
+     "ida": "2026-12-22",
+     "vuelta": "2026-12-26",
+     "precio": 124,
+     "compania": "easyJet",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/7sdhu94qvy"
     },
     {
      "destino": "Melilla",
-     "ida": "2027-01-13",
-     "vuelta": "2027-01-18",
-     "precio": 140,
+     "ida": "2027-01-12",
+     "vuelta": "2027-01-16",
+     "precio": 141,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/r7pbw7sn3n"
+     "enlace": "https://kiwi.com/u/38w9ps4dhn"
     }
    ]
   },
@@ -127,59 +127,59 @@
    "codigo": "GRX",
    "vuelos": [
     {
-     "destino": "Santander",
-     "ida": "2027-01-11",
-     "vuelta": "2027-01-15",
+     "destino": "Asturias",
+     "ida": "2027-01-18",
+     "vuelta": "2027-01-22",
      "precio": 50,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/d2yhyyjhbs"
+     "enlace": "https://kiwi.com/u/u3jz5u3tqr"
+    },
+    {
+     "destino": "Santander",
+     "ida": "2027-01-08",
+     "vuelta": "2027-01-11",
+     "precio": 50,
+     "compania": "Volotea",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/s66kxwq3vf"
     },
     {
      "destino": "Londres",
      "ida": "2027-01-12",
      "vuelta": "2027-01-16",
-     "precio": 55,
+     "precio": 59,
      "compania": "Wizz Air",
      "escalas": "directo",
      "nota": "Luton",
-     "enlace": "https://kiwi.com/u/h2xncgv738"
+     "enlace": "https://kiwi.com/u/43y8zxn8pr"
     },
     {
      "destino": "Madrid",
-     "ida": "2027-01-14",
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-05",
+     "precio": 61,
+     "compania": "Volotea",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/td7c9qduqh"
+    },
+    {
+     "destino": "Barcelona",
+     "ida": "2027-01-13",
      "vuelta": "2027-01-18",
-     "precio": 56,
-     "compania": "Iberia",
+     "precio": 66,
+     "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/qkcb63wbf2"
+     "enlace": "https://kiwi.com/u/qs87wgstw3"
     },
     {
-     "destino": "Asturias",
-     "ida": "2027-01-11",
-     "vuelta": "2027-01-15",
-     "precio": 57,
-     "compania": "Volotea",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/2jbkc6z6bp"
-    },
-    {
-     "destino": "Oporto",
-     "ida": "2026-12-20",
-     "vuelta": "2026-12-24",
-     "precio": 73,
-     "compania": "Volotea",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/2jxzs65y3g"
-    },
-    {
-     "destino": "Palma de Mallorca",
-     "ida": "2027-01-15",
+     "destino": "Bilbao",
+     "ida": "2027-01-14",
      "vuelta": "2027-01-17",
-     "precio": 77,
-     "compania": "Vueling / Air Europa",
+     "precio": 66,
+     "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/tkuvyz95sz"
+     "enlace": "https://kiwi.com/u/vub4fuxmpk"
     }
    ]
   },
@@ -189,59 +189,58 @@
    "vuelos": [
     {
      "destino": "Bilbao",
-     "ida": "2027-01-12",
-     "vuelta": "2027-01-14",
-     "precio": 32,
+     "ida": "2027-01-14",
+     "vuelta": "2027-01-19",
+     "precio": 29,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/gtzfhktqn7"
+     "enlace": "https://kiwi.com/u/ckcyyf7x2z"
+    },
+    {
+     "destino": "Palma de Mallorca",
+     "ida": "2027-01-01",
+     "vuelta": "2027-01-05",
+     "precio": 39,
+     "compania": "Ryanair / Vueling",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/6rsd8sw2sc"
+    },
+    {
+     "destino": "Santiago de Compostela",
+     "ida": "2027-01-13",
+     "vuelta": "2027-01-18",
+     "precio": 39,
+     "compania": "Vueling / Wizz Air",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/by884kdpgq"
     },
     {
      "destino": "Valencia",
      "ida": "2027-01-14",
      "vuelta": "2027-01-17",
-     "precio": 33,
+     "precio": 41,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/jxq2588wwc"
-    },
-    {
-     "destino": "Palma de Mallorca",
-     "ida": "2027-01-01",
-     "vuelta": "2027-01-03",
-     "precio": 33,
-     "compania": "Ryanair",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/9gp9t96uty"
-    },
-    {
-     "destino": "Santiago de Compostela",
-     "ida": "2027-01-15",
-     "vuelta": "2027-01-20",
-     "precio": 39,
-     "compania": "Wizz Air / Vueling",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/ntq75wjxf2"
+     "enlace": "https://kiwi.com/u/6kj62ucvwy"
     },
     {
      "destino": "Roma",
-     "ida": "2027-01-11",
+     "ida": "2027-01-13",
      "vuelta": "2027-01-16",
-     "precio": 39,
+     "precio": 41,
      "compania": "Wizz Air / Ryanair",
      "escalas": "directo",
      "nota": "Fiumicino",
-     "enlace": "https://kiwi.com/u/83wt4d55zd"
+     "enlace": "https://kiwi.com/u/r625zdr3cm"
     },
     {
-     "destino": "Milán",
-     "ida": "2027-01-14",
-     "vuelta": "2027-01-17",
-     "precio": 44,
-     "compania": "Wizz Air / Ryanair",
+     "destino": "Lisboa",
+     "ida": "2027-01-11",
+     "vuelta": "2027-01-16",
+     "precio": 43,
+     "compania": "Ryanair",
      "escalas": "directo",
-     "nota": "Malpensa",
-     "enlace": "https://kiwi.com/u/bbww5mj3hj"
+     "enlace": "https://kiwi.com/u/2hf2cvh7cd"
     }
    ]
   },
@@ -251,69 +250,69 @@
    "vuelos": [
     {
      "destino": "Barcelona",
-     "ida": "2027-01-15",
-     "vuelta": "2027-01-17",
-     "precio": 50,
+     "ida": "2027-01-18",
+     "vuelta": "2027-01-22",
+     "precio": 52,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/kv5q6dz5ct"
-    },
-    {
-     "destino": "Bilbao",
-     "ida": "2027-01-02",
-     "vuelta": "2027-01-05",
-     "precio": 57,
-     "compania": "Volotea",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/9jwvm89gu5"
+     "enlace": "https://kiwi.com/u/6b4bf32h9w"
     },
     {
      "destino": "Mánchester",
      "ida": "2026-12-29",
      "vuelta": "2027-01-01",
-     "precio": 57,
+     "precio": 56,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/2456y428jq"
+     "enlace": "https://kiwi.com/u/ukw2xmtp6k"
     },
     {
      "destino": "Londres",
      "ida": "2026-12-30",
      "vuelta": "2027-01-01",
-     "precio": 58,
+     "precio": 59,
      "compania": "Ryanair",
      "escalas": "directo",
      "nota": "Stansted",
-     "enlace": "https://kiwi.com/u/326nxmb5vh"
+     "enlace": "https://kiwi.com/u/dpg7wb8s3w"
+    },
+    {
+     "destino": "Bilbao",
+     "ida": "2027-01-02",
+     "vuelta": "2027-01-05",
+     "precio": 63,
+     "compania": "Volotea",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/gpbr3bvh7z"
     },
     {
      "destino": "Birmingham",
      "ida": "2026-12-30",
-     "vuelta": "2027-01-01",
-     "precio": 72,
+     "vuelta": "2027-01-03",
+     "precio": 64,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/xwnsf4yxw7"
+     "enlace": "https://kiwi.com/u/uhxk2wz2rr"
     },
     {
      "destino": "Dublín",
-     "ida": "2026-12-14",
-     "vuelta": "2026-12-17",
-     "precio": 79,
+     "ida": "2027-01-18",
+     "vuelta": "2027-01-23",
+     "precio": 67,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/7nkbhdpyq6"
+     "enlace": "https://kiwi.com/u/h98tkm8hf2"
     }
    ]
   }
  ],
- "vuelosBuscado": "2026-12-11",
- "vuelosBusqueda": "ida y vuelta del 14/12/2026 al 15/01/2027, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
+ "vuelosBuscado": "2026-12-15",
+ "vuelosBusqueda": "ida y vuelta del 18/12 al 19/01, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
  "sorteosBuscado": "2026-12-15",
- "actualizado": "2026-12-15T06:15+01:00",
+ "actualizado": "2026-12-15T09:22+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -5621,7 +5620,7 @@
    }
   ],
   "fuente": "Festivos: calendario laboral de la Junta de Andalucía. Vuelos: Kiwi.com",
-  "buscado": "2026-12-05",
+  "buscado": "2026-12-15",
   "aeropuertos": [
    {
     "origen": "Almería",
@@ -5631,38 +5630,29 @@
       "destino": "Sevilla",
       "ida": "2026-12-24",
       "vuelta": "2026-12-27",
-      "precio": 136,
+      "precio": 174,
       "compania": "Iberia",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/mhykwqussx"
+      "enlace": "https://kiwi.com/u/nwnnhrq4hw"
      },
      {
       "destino": "Melilla",
       "ida": "2026-12-24",
       "vuelta": "2026-12-27",
-      "precio": 225,
+      "precio": 231,
       "compania": "Iberia",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/5cwjj5ntup"
+      "enlace": "https://kiwi.com/u/t8tfyczh6r"
      },
      {
       "destino": "Londres",
       "ida": "2026-12-24",
       "vuelta": "2026-12-26",
-      "precio": 227,
+      "precio": 298,
       "compania": "easyJet",
       "escalas": "directo",
       "nota": "Gatwick",
-      "enlace": "https://kiwi.com/u/bgxdsssx8x"
-     },
-     {
-      "destino": "Barcelona",
-      "ida": "2026-12-25",
-      "vuelta": "2026-12-27",
-      "precio": 242,
-      "compania": "Vueling",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/zjhn8b8c3x"
+      "enlace": "https://kiwi.com/u/6xc76yfktx"
      }
     ]
    },
@@ -5672,57 +5662,57 @@
     "vuelos": [
      {
       "destino": "Madrid",
-      "ida": "2026-12-25",
-      "vuelta": "2026-12-27",
-      "precio": 67,
-      "compania": "Iberia / Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/nv6p599xqm"
-     },
-     {
-      "destino": "Palma de Mallorca",
       "ida": "2026-12-24",
       "vuelta": "2026-12-27",
-      "precio": 122,
-      "compania": "Air Europa / Vueling",
+      "precio": 72,
+      "compania": "Volotea",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/xs38qkupbt"
+      "enlace": "https://kiwi.com/u/y7gpxvs37v"
      },
      {
       "destino": "Barcelona",
       "ida": "2026-12-24",
       "vuelta": "2026-12-26",
-      "precio": 124,
+      "precio": 137,
       "compania": "Vueling",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/w2mngqxxtx"
-     },
-     {
-      "destino": "Nantes",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 157,
-      "compania": "Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/pzx6hnh6xj"
+      "enlace": "https://kiwi.com/u/zmbb9rfjyg"
      },
      {
       "destino": "Oporto",
       "ida": "2026-12-24",
       "vuelta": "2026-12-27",
-      "precio": 215,
+      "precio": 141,
       "compania": "Volotea",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/3ysgh7z6d3"
+      "enlace": "https://kiwi.com/u/rtmgxcvp4j"
      },
      {
-      "destino": "Melilla",
-      "ida": "2026-12-25",
+      "destino": "Nantes",
+      "ida": "2026-12-24",
       "vuelta": "2026-12-27",
-      "precio": 217,
-      "compania": "Iberia",
+      "precio": 147,
+      "compania": "Volotea",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/qk25t3s4cn"
+      "enlace": "https://kiwi.com/u/qxq84vr75v"
+     },
+     {
+      "destino": "Palma de Mallorca",
+      "ida": "2026-12-24",
+      "vuelta": "2026-12-26",
+      "precio": 167,
+      "compania": "Air Europa",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/qrsn4scukk"
+     },
+     {
+      "destino": "Bilbao",
+      "ida": "2026-12-24",
+      "vuelta": "2026-12-27",
+      "precio": 190,
+      "compania": "Vueling",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/bhbgwc7njs"
      }
     ]
    },
@@ -5731,59 +5721,59 @@
     "codigo": "AGP",
     "vuelos": [
      {
-      "destino": "Madrid",
+      "destino": "Palma de Mallorca",
       "ida": "2026-12-24",
       "vuelta": "2026-12-27",
       "precio": 70,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/jg5hd28jhq"
+      "enlace": "https://kiwi.com/u/gbud56bxvy"
      },
      {
-      "destino": "Palma de Mallorca",
+      "destino": "Madrid",
       "ida": "2026-12-24",
       "vuelta": "2026-12-27",
-      "precio": 92,
-      "compania": "Ryanair / Vueling",
+      "precio": 81,
+      "compania": "Volotea / Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/pqw7d94r6d"
+      "enlace": "https://kiwi.com/u/npw3tgwrv4"
      },
      {
       "destino": "Oporto",
       "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 115,
+      "vuelta": "2026-12-26",
+      "precio": 102,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/br57y9svyp"
+      "enlace": "https://kiwi.com/u/dum2rch4hy"
      },
      {
-      "destino": "Mánchester",
+      "destino": "Bilbao",
       "ida": "2026-12-24",
-      "vuelta": "2026-12-26",
-      "precio": 116,
+      "vuelta": "2026-12-27",
+      "precio": 106,
+      "compania": "Vueling",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/vgv9y7v3qm"
+     },
+     {
+      "destino": "Ibiza",
+      "ida": "2026-12-24",
+      "vuelta": "2026-12-27",
+      "precio": 111,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/7fhtxt3rvq"
+      "enlace": "https://kiwi.com/u/bbnjjvxq6h"
      },
      {
       "destino": "Londres",
       "ida": "2026-12-24",
       "vuelta": "2026-12-26",
-      "precio": 126,
+      "precio": 120,
       "compania": "Wizz Air",
       "escalas": "directo",
       "nota": "Gatwick",
-      "enlace": "https://kiwi.com/u/jrkk4prhxc"
-     },
-     {
-      "destino": "Bristol",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-26",
-      "precio": 127,
-      "compania": "Ryanair / easyJet",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/bu6dv9fq9c"
+      "enlace": "https://kiwi.com/u/36ubbts53m"
      }
     ]
    },
@@ -5795,39 +5785,39 @@
       "destino": "Londres",
       "ida": "2026-12-24",
       "vuelta": "2026-12-26",
-      "precio": 163,
+      "precio": 159,
       "compania": "Ryanair / easyJet",
       "escalas": "directo",
       "nota": "ida a Stansted, vuelta desde Gatwick",
-      "enlace": "https://kiwi.com/u/zxyqxjt46s"
+      "enlace": "https://kiwi.com/u/n4vq5u4y2j"
      },
      {
       "destino": "Barcelona",
       "ida": "2026-12-25",
       "vuelta": "2026-12-27",
-      "precio": 194,
+      "precio": 211,
       "compania": "Volotea",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/sztj3p72f7"
+      "enlace": "https://kiwi.com/u/858zpjhxgy"
      },
      {
       "destino": "Birmingham",
       "ida": "2026-12-24",
       "vuelta": "2026-12-27",
-      "precio": 273,
+      "precio": 249,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/5x24zxc6bw"
+      "enlace": "https://kiwi.com/u/gqzhgtckyx"
      },
      {
       "destino": "Tenerife",
       "ida": "2026-12-24",
       "vuelta": "2026-12-27",
-      "precio": 640,
+      "precio": 868,
       "compania": "Binter",
       "escalas": "directo",
       "nota": "Tenerife Norte",
-      "enlace": "https://kiwi.com/u/9wnxjwcv4g"
+      "enlace": "https://kiwi.com/u/xdb9k9943s"
      }
     ]
    }
