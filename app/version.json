@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "4.51",
-  "sha256": "086dff5aceee0bad5ed0bc4c588fa5324554b00e92f5dc1fe97c9e530b4bc10c",
-  "bytes": 1610463,
-  "notas": "Eclipse de 2027 desde Adra, el tiempo en la sede de las regatas, virus del Nilo en temporada, CO₂ en Mi luz; en el móvil: ⚙ tema y pestañas, compartir tarjetas e instalable desde internet.",
+  "versionCode": 83,
+  "versionName": "4.52",
+  "sha256": "8d8ba1bec28c60e79fdbe6c279523d1b141d17435acb610087108adff56fa7e7",
+  "bytes": 1611119,
+  "notas": "Maremoto: la ampliación del Paseo de los Navegantes ya sale (los turnos siguen de una vuelta a otra; en el móvil, siempre a la vista). Enlaces a una pantalla con #nombre.",
   "apk": "app/Tiempo.apk"
 }

@@ -4072,6 +4072,10 @@ function pInundaciones() {
     <div class="inund-l">${zoom}${zoomM}<ul>${C.map((c, k) => `<li data-k="${k}" class="${k ? "" : "on"}"><i style="background:${COLOR_INUND[c.id] || "#4aa3ff"}"></i><span>${esc(c.nombre)}${c.vacia ? "<small>sin zona cartografiada aquí</small>" : ""}</span></li>`).join("")}${leyM}${leyA}</ul></div></div></div>`;
   return `<div class="main" style="grid-template-columns:1fr"><div class="col" style="grid-template-rows:1fr">${tile}</div></div>`;
 }
+/* 15 dic 2026 (Isa: «en maremoto no sale ampliada la zona cercana al Paseo de los Navegantes»): con 5 escenarios, el turno del maremoto
+   llegaba a los 25 s y la pantalla dura 15: en la tele no salía nunca. Los turnos siguen donde se quedaron en la vuelta anterior
+   (turnoInund): en la segunda vuelta, el maremoto. En el móvil (vertical, sin estrecheces), las dos ampliaciones a la vez, siempre */
+let turnoInund = -1, inundDesde = null;
 function animarInundaciones() {
   const C = (E.inundaciones || {}).capas || [], tag = document.getElementById("inundTag");
   // 4.35: después de los escenarios, el turno de los acuíferos (sin las zonas inundables ni la del maremoto)
@@ -4080,9 +4084,9 @@ function animarInundaciones() {
   const nA = document.getElementById("inundA") ? iA + 1 : iA;
   if (!tag || nA < 2) return;
   let k = 0, id = null, fijo = false;
-  const ver = j => { k = j; const ac = j === iA, mar = hayMZ && j === C.length;
+  const ver = j => { k = turnoInund = j; const ac = j === iA, mar = hayMZ && j === C.length;
     const zf = document.getElementById("inundZf"), mf = document.getElementById("mareZf");
-    if (mf) { mf.style.display = mar ? "" : "none"; if (zf) zf.style.display = mar ? "none" : ""; }
+    if (mf) { const las2 = esVertical(); mf.style.display = mar || las2 ? "" : "none"; if (zf) zf.style.display = mar && !las2 ? "none" : ""; }
     C.forEach((c, n) => { ["inund", "inundZ"].forEach(p => { const im = document.getElementById(p + n); if (im) im.style.opacity = n === j ? 1 : 0; }); });
     ["inundA", "inundZA"].forEach(x => { const e = document.getElementById(x); if (e) e.style.opacity = ac ? 1 : 0; });
     document.querySelectorAll(".inund .mar-capa").forEach(e => { e.style.opacity = ac ? 0 : 1; });
@@ -4090,6 +4094,10 @@ function animarInundaciones() {
   document.querySelectorAll(".inund-l li[data-k]").forEach(li => li.addEventListener("click", () => { fijo = true; ver(+li.dataset.k); }));   // móvil y ordenador
   const paso = () => { if (!tag.isConnected) return; if (!fijo) ver((k + 1) % nA); id = setTimeout(paso, 5000); };
   paradas.push(() => clearTimeout(id));
+  // al volver a la pantalla, el turno siguiente al de la vuelta anterior; si solo se vuelve a pintar, el mismo; la primera vez, el primero
+  const nueva = paginaDesde !== inundDesde; inundDesde = paginaDesde;   // otra visita a la pantalla, o la misma pintada otra vez
+  const desde = turnoInund < 0 ? 0 : nueva ? (turnoInund + 1) % nA : turnoInund % nA;
+  if (desde || esVertical()) ver(desde); else turnoInund = 0;
   id = setTimeout(paso, 5000);
 }
 function tarjetaGas() {

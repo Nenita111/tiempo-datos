@@ -36,7 +36,7 @@
         const j = await r.json();
         etag = r.headers.get("ETag");
         aviso(null);
-        if (window.app) app.actualizar(j);
+        if (window.app) { app.actualizar(j); irEnlace(); }
       } else if (r.status === 304) aviso(null);
       else if (r.status === 503) { aviso("La tele está preparando los datos…"); luego = 2000; }
       else { aviso("La tele no da la página: vuelve a abrir el enlace del menú ≡ de la tele"); luego = 30000; }
@@ -51,10 +51,19 @@
       if (!r.ok) throw new Error(r.status);
       const t = await r.text();
       aviso(null);
-      if (t !== ultimo) { ultimo = t; if (window.app) app.actualizar(JSON.parse(t)); }
+      if (t !== ultimo) { ultimo = t; if (window.app) { app.actualizar(JSON.parse(t)); irEnlace(); } }
     } catch (e) { aviso(ultimo ? null : "No se han podido cargar los datos: se vuelve a probar en un momento"); luego = 30000; }
     pedirDatos(luego);
   }
+  // 15 dic 2026: un enlace a una pantalla (…/tiempo-datos/#inundaciones, …/tiempo/#cielo) se abre en ella, la primera vez que llegan los datos
+  let enlaceHecho = false;
+  function irEnlace(otra) {
+    if (enlaceHecho && !otra) return;
+    enlaceHecho = true;
+    const p = decodeURIComponent(location.hash.slice(1)).trim();
+    try { if (p && window.app && paginas().includes(p)) { app.tecla(); app.ir(p); } } catch (e) {}
+  }
+  addEventListener("hashchange", () => irEnlace(true));
   window.Android = {
     mapa: () => sync("mapa.txt"),
     // las de la tele (en internet, las de siempre) y, encima, lo que se elija en este dispositivo con ⚙ (4.51: tema y pestañas)
@@ -250,7 +259,9 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
       const fondo = getComputedStyle(document.body).getPropertyValue("--bg").trim() || "#0f1a2a";
       // la tarjeta entera (también lo que se desplaza a lo ancho), sin el botón ni el sitio de debajo, y sin animaciones
       const an = Math.max(t.scrollWidth, t.clientWidth), al = t.scrollHeight - 48;
+      // una foto que no se puede copiar (de otro sitio, o que no está), en blanco: no impide la imagen de lo demás
       const lienzo = await h.toCanvas(t, {backgroundColor: fondo, pixelRatio: Math.min(2, 1600 / an), width: an, height: al, cacheBust: false,
+        imagePlaceholder: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
         filter: e => !(e.classList && e.classList.contains("compartir")),
         style: {overflow: "visible", width: an + "px", height: al + "px", paddingBottom: "40px", margin: "0", animation: "none", transition: "none", zoom: "1"}});
       const blob = await new Promise(ok => lienzo.toBlob(ok, "image/png"));
