@@ -46,6 +46,8 @@ PASOS = [   # nombre, script, tiempo máximo (s); todos reciben extras.json
     ("cine", "cine.py", 60),
     # 22 nov 2026: conciertos y espectáculos de Motril a Almería capital (Turismo de Almería, Roquetas, El Ejido y Motril; unos 2 minutos)
     ("espectaculos", "espectaculos.py", 300),
+    # 15 dic 2026: el virus del Nilo occidental (niveles de riesgo de la comarca, áreas en alerta e informes de la Junta)
+    ("vectores", "vectores.py", 180),
     # 15 nov 2026: el próximo puente (calendario laboral de la Junta); sus vuelos los busca la tarea una vez a la semana («toca».puente)
     ("puente", "puente.py", 120),
     ("sequia", "sequia.py", 900),

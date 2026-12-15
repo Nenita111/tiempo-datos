@@ -95,5 +95,35 @@ class Avisos(unittest.TestCase):
         self.assertEqual(A.cuando(None, AHORA), "")
 
 
+class ResumenDomingo(unittest.TestCase):
+    """15 dic 2026: el domingo por la tarde, la semana que viene (datos de la página de internet del 15 dic, reales)."""
+    E = {"lugar": {"nombre": "Adra"}, "dias": [
+        {"fecha": "2026-12-20", "max": 18, "min": 11, "desc": "Despejado", "viento": 10, "prob": 0},
+        {"fecha": "2026-12-21", "max": 17, "min": 9, "desc": "Intervalos nubosos", "viento": 10, "prob": 10},
+        {"fecha": "2026-12-22", "max": 19, "min": 12, "desc": "Nuboso con lluvia escasa", "viento": 30, "prob": 95}],
+        "festivos": {"festivos": [{"fecha": "2026-12-25", "nombre": "Natividad del Señor"}, {"fecha": "2027-01-01", "nombre": "Año Nuevo"}]}}
+    X = {"puente": {"desde": "2026-12-25", "hasta": "2026-12-27"}, "sasOfertas": {"lista": [
+        {"titulo": "Provisión temporal de un puesto de Técnico/a de Salud de Sanidad Ambiental", "puesto": "Técnico/a de Salud (Sanidad Ambiental)",
+         "centro": "Distrito Poniente", "plazo": {"hasta": "2026-12-23"}},
+        {"titulo": "Técnico de Función Administrativa", "puesto": "Técnico de Función Administrativa", "centro": "Distrito Almería", "plazo": {"hasta": "2026-12-18"}}]}}
+
+    def test_domingo_tarde(self):
+        r = A.resumen_semana(self.E, self.X, dt.datetime(2026, 12, 20, 17, 7, tzinfo=A.comun.TZ))
+        self.assertEqual(r["clave"], "resumen:2026-12-21")
+        L = r["texto"].split("\n")
+        self.assertEqual(L[0], "🗓️ La semana del lunes 21 dic al domingo 27 dic en Adra (AEMET):")
+        self.assertEqual(L[1], "• lun 21: 17°/9° · intervalos nubosos · 10 % de lluvia · viento 10 km/h · 🛶 para remar")
+        self.assertNotIn("remar", L[2])                                   # 30 km/h y 95 %: no
+        self.assertNotIn("dom 20", r["texto"])                            # el domingo de hoy no es de la semana que viene
+        self.assertIn("• Festivo: viernes 25 dic (Natividad del Señor)", L)
+        self.assertIn("• Puente: del viernes 25 dic al domingo 27 dic", L)
+        self.assertEqual(L[-1], "• SAS, técnico/a de salud: Técnico/a de Salud (Sanidad Ambiental) (Distrito Poniente · hasta el 23 dic)")
+
+    def test_otro_dia_u_hora(self):
+        self.assertIsNone(A.resumen_semana(self.E, self.X, dt.datetime(2026, 12, 20, 14, 7, tzinfo=A.comun.TZ)))   # antes de las 17
+        self.assertIsNone(A.resumen_semana(self.E, self.X, dt.datetime(2026, 12, 19, 20, 7, tzinfo=A.comun.TZ)))   # sábado
+        self.assertIsNone(A.resumen_semana({"dias": []}, self.X, dt.datetime(2026, 12, 20, 20, 7, tzinfo=A.comun.TZ)))   # sin previsión
+
+
 if __name__ == "__main__":
     unittest.main()

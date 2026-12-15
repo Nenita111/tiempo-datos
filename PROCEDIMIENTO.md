@@ -300,6 +300,16 @@ ciudadanía del INCIBE, de su RSS oficial (www.incibe.es/ciudadania/avisos/feed;
 extras.json («estafas») los de los últimos 60 días (título, día, a quién afecta, de qué va y enlace); la tele los enseña en «Alertas y
 productos». Uno recién publicado va además al móvil, una vez.
 
+**Virus del Nilo occidental (15 dic 2026, lo pidió Isa).** `vectores.py` (paso «vectores» de `diario.py`): del programa de vigilancia y
+control de vectores de la Junta (página virus-nilo-occidental.html de la Consejería; robots.txt no la cierra), el nivel de riesgo de la
+comarca (tabla anual «NR AAAA», PDF), el último comunicado (áreas en alerta, casos humanos) y el último informe semanal de mosquitos (lo que
+dice de la provincia o la comarca, tal cual). Guarda en extras.json («vectores»); la tele lo enseña en temporada (junio a octubre) o si hay
+algo en la provincia.
+
+**Resumen del domingo (15 dic 2026, lo pidió Isa).** `avisos_movil.py`, el domingo desde las 17 h y una vez: la semana que viene en pocas
+líneas (`resumen_semana`: la previsión de AEMET de cada día y si se puede remar, festivos, puente y ofertas del SAS de su categoría), de los
+datos de la página de internet (datos.json). Va al móvil con los demás avisos.
+
 **extras.json más corto (15 nov 2026).** Lo que la tele no lee ya no va en él: el estado de los scripts (arriba, `estado_diario.json`) y
 los campos antiguos de vuelos (`vuelos`, `vuelosOrigen`, `vuelosFecha`: `vuelos.py` los quita en su siguiente pasada). Y el enlace de cada
 curso y de cada ayuda (son el de su lista más su número) deja de guardarse cuando la página publicada dice que sabe deducirlo

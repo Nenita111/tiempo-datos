@@ -18,6 +18,8 @@
   - (3.8) Novedades de barco dragón de la Federación Andaluza de Piragüismo (extras.json «fap», fap.py en la tarea diaria): una competición
     nueva, o un cambio de fecha o de sede, una suspensión o un aplazamiento. La primera vez solo se apuntan.
   - (3.8) En las convocatorias del SAS, el último día del plazo de solicitudes si se sabe (sas.py lo calcula con el calendario de la Junta).
+  - (15 dic 2026, lo pidió Isa) El domingo desde las 17 h, una vez: la semana que viene en pocas líneas (resumen_semana: la previsión de AEMET
+    de cada día y si se puede remar, festivos, puente y ofertas del SAS de su categoría), de los datos de la página de internet.
 
   python3 avisos_movil.py --estado avisos_enviados.json [--extras extras.json] [--lugar Adra --ine 04003 --lat 36.7480 --lon -3.0213]
 
@@ -389,6 +391,43 @@ def ofertas(estado, sae, x, ahora, vivas=None, bolsa=()):
     return res
 
 
+# ------------------------------------------------------------------ 15 dic 2026: el resumen del domingo (lo pidió Isa)
+NUBE_DATOS = "https://nenita111.github.io/tiempo-datos/datos.json"      # los datos de la página de internet (los mismos que pinta la tele)
+REMAR = {"viento": 15, "lluvia": 20}                                    # como REMAR de la página
+SU_CATEGORIA = re.compile(r"t[ée]cnic[oa](?:/a)?s? de salud", re.I)       # como suCategoria de la página
+HORA_RESUMEN = 17                                                        # el domingo, desde la pasada de las 17:07 (si falla, la de las 20:07)
+
+
+def remar(d):
+    return d.get("viento") is not None and d["viento"] <= REMAR["viento"] and (d.get("prob") or 0) <= REMAR["lluvia"]
+
+
+def resumen_semana(E, x, ahora):
+    """El domingo por la tarde, la semana que viene (de lunes a domingo) en pocas líneas: cada día con previsión de AEMET (máxima y mínima,
+    probabilidad de lluvia, viento y si se puede remar), los festivos, el próximo puente y las ofertas del SAS de su categoría con plazo
+    abierto. Un aviso {tipo, clave, texto}, o None (otro día, antes de la hora o sin previsión)."""
+    if ahora.weekday() != 6 or ahora.hour < HORA_RESUMEN: return None
+    lunes = ahora.date() + dt.timedelta(days=1); domingo = lunes + dt.timedelta(days=6)
+    de, a = lunes.isoformat(), domingo.isoformat()
+    dias = [d for d in (E.get("dias") or []) if de <= str(d.get("fecha", "")) <= a and d.get("max") is not None]
+    if not dias: return None
+    lin = [f"🗓️ La semana del {fecha_dia(de)} al {fecha_dia(a)} en {(E.get('lugar') or {}).get('nombre', LUGAR)} (AEMET):"]
+    for d in dias:
+        f = dt.date.fromisoformat(d["fecha"])
+        partes = [f"{d['max']}°/{d['min']}°", d.get("desc", "").lower() or None, f"{d.get('prob') or 0} % de lluvia",
+                  f"viento {d['viento']} km/h" if d.get("viento") is not None else None, "🛶 para remar" if remar(d) else None]
+        lin.append(f"• {DIAS[f.weekday()][:3]} {f.day}: " + " · ".join(p for p in partes if p))
+    fest = [f for f in ((E.get("festivos") or {}).get("festivos") or []) if de <= f.get("fecha", "") <= a]
+    if fest: lin.append("• Festivo: " + "; ".join(f"{fecha_dia(f['fecha'])} ({f['nombre']})" for f in fest))
+    pu = x.get("puente") or {}
+    if pu.get("desde") and de <= pu["desde"] <= a: lin.append(f"• Puente: del {fecha_dia(pu['desde'])} al {fecha_dia(pu['hasta'])}")
+    sas = [o for o in ((x.get("sasOfertas") or {}).get("lista") or []) if SU_CATEGORIA.search(o.get("puesto") or o.get("titulo") or "")
+           and ((o.get("plazo") or {}).get("hasta") or "9999") >= ahora.date().isoformat()]
+    if sas: lin.append("• SAS, técnico/a de salud: " + "; ".join(f"{o.get('puesto') or o['titulo']} ({o.get('centro', '')}{hasta((o.get('plazo') or {}).get('hasta'))})"
+                                                              for o in sas[:3]) + (f" y {len(sas) - 3} más" if len(sas) > 3 else ""))
+    return {"tipo": "resumen", "clave": f"resumen:{de}", "texto": "\n".join(lin), "enlace": "https://nenita111.github.io/tiempo-datos/"}
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--estado", required=True); p.add_argument("--extras", default="extras.json")
@@ -447,6 +486,11 @@ def main():
     except Exception as e: fallos.append(f"Bolsa del SAS: {e}"[:160])
     try: n += ofertas(estado, sae, x if isinstance(x, dict) else {}, ahora, vivas, bolsa)
     except Exception as e: fallos.append(f"ofertas de empleo: {e}"[:160])
+    if ahora.weekday() == 6 and ahora.hour >= HORA_RESUMEN and f"resumen:{(ahora.date() + dt.timedelta(days=1)).isoformat()}" not in estado:
+        try:
+            r = resumen_semana(json.loads(pedir(NUBE_DATOS)), x if isinstance(x, dict) else {}, ahora)
+            if r: n.append(r)
+        except Exception as e: fallos.append(f"resumen del domingo: {e}"[:160])
     for a in n: estado[a["clave"]] = ahora.isoformat(timespec="minutes")
     limite = (ahora - dt.timedelta(days=30)).isoformat()
     estado = {k: v for k, v in estado.items() if v >= limite or k in vivas}      # 3.9: lo que sigue ahí no se olvida (no se repite)
