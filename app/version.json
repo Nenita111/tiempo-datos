@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "4.50",
-  "sha256": "ccae05827f99b4d6cbfa094c4295e6717a66a107ba1010b42bd05edb500f289e",
-  "bytes": 1480416,
-  "notas": "Diseño adaptable a cualquier pantalla en la página de internet y la del móvil (una columna con pestañas abajo en el móvil; sin franjas en ordenadores y panorámicas); el día de la derecha de las 48 horas, dentro de su tarjeta.",
+  "versionCode": 82,
+  "versionName": "4.51",
+  "sha256": "086dff5aceee0bad5ed0bc4c588fa5324554b00e92f5dc1fe97c9e530b4bc10c",
+  "bytes": 1610463,
+  "notas": "Eclipse de 2027 desde Adra, el tiempo en la sede de las regatas, virus del Nilo en temporada, CO₂ en Mi luz; en el móvil: ⚙ tema y pestañas, compartir tarjetas e instalable desde internet.",
   "apk": "app/Tiempo.apk"
 }

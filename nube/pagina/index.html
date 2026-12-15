@@ -96,6 +96,9 @@ html[data-estrecha] .nat-top{grid-template-columns:minmax(0,1fr)}html[data-estre
 html[data-estrecha] .inund-l ul{grid-template-columns:repeat(2,minmax(0,1fr))}html[data-estrecha] .pl-fila{flex-direction:column;align-items:stretch}
 html[data-estrecha] .planeta-t.grande .pl-d>div{grid-template-columns:minmax(0,1fr)}html[data-estrecha] .planeta-t.grande .pl-d :is(span,b,p){grid-column:1;grid-row:auto}
 html.movil .tab[data-p]{cursor:pointer}
+html.movil[data-vertical] .tile{padding-bottom:88px}
+.compartir{position:absolute;left:16px;bottom:12px;width:64px;height:64px;border:0;border-radius:20px;background:var(--tile2);color:var(--tx2);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5;box-shadow:inset 0 0 0 1px var(--linea)}
+.compartir svg{width:34px;height:34px}.compartir:active{background:var(--acc);color:var(--bg)}
 /* quien pide menos movimiento en su móvil u ordenador (accesibilidad): el ambiente y las entradas, quietos */
 @media (prefers-reduced-motion:reduce){html.movil #mov *,html.movil #amb *,html.movil #amb *::before,html.movil #amb *::after,html.movil .tile{animation:none!important;transition:none!important}}
 #tecleo{position:absolute;top:34px;left:50%;transform:translateX(-50%);z-index:60;padding:12px 34px;border-radius:22px;background:rgba(15,22,34,.92);color:#fff;font-size:44px;font-weight:800;box-shadow:0 20px 50px -20px #000}
@@ -296,6 +299,9 @@ footer{height:46px;flex:none;display:flex;justify-content:space-between;align-it
 .ventanas small{display:block;font-size:20px;color:var(--mu);font-weight:600;white-space:nowrap}
 .cielo .ya{gap:30px;align-items:center}.cielo h2{font-size:38px;font-weight:700}.cielo p{font-size:22px;color:var(--tx2);margin-top:6px;line-height:1.45;font-weight:500}
 .cielo .lst{margin-top:18px}
+.eclipse .ec{display:flex;align-items:center;gap:22px;margin-top:6px}.eclipse .ec-d{width:104px;height:104px;flex:none}
+.eclipse .ec-n{flex:none;text-align:center;min-width:96px}.eclipse .ec-n b{display:block;font-size:56px;line-height:1;font-weight:800;color:var(--acc)}.eclipse .ec-n small{font-size:20px;color:var(--mu);font-weight:700}
+.eclipse .ec-l{list-style:none;display:grid;gap:4px;font-size:21px;color:var(--tx2);font-weight:600}.eclipse .ec-l b{color:var(--tx)}.eclipse .nota{margin-top:10px}
 .marea{margin-top:12px}.mr-k{display:flex;align-items:baseline;gap:14px;white-space:nowrap}
 .mr-k b{font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);font-weight:800}
 .mr-k span{margin-left:auto;font-size:21px;font-weight:700;color:var(--tx);overflow:hidden;text-overflow:ellipsis}
@@ -383,7 +389,7 @@ footer{height:46px;flex:none;display:flex;justify-content:space-between;align-it
 .tramo b{font-weight:800}.tramo span{float:right;margin-left:16px;font-size:20px;line-height:29px;color:var(--mu);font-weight:700}
 .dia-l{font-size:20px;color:var(--mu);margin-top:16px;font-weight:600}.dia-l b{color:var(--tx);font-weight:800;margin-right:10px}
 .ley-tr{font-size:20px;color:var(--mu);font-weight:600;margin-top:2px;display:flex;align-items:center;gap:6px}.ley-tr i{display:inline-block;width:18px;height:6px;border-radius:3px;margin-left:10px}
-.luz.dos .barras{min-height:150px}.luz.dos .barras.manana .b{opacity:.92}
+.luz.dos .barras{min-height:150px}.consumo-d.con-co2 .barras{min-height:120px}.luz.dos .barras.manana .b{opacity:.92}
 /* 4.42: Mi luz (el consumo de casa que mide el contador, de Datadis) */
 .p-consumo .main{grid-template-columns:1000px 1fr}.consumo-d .falta b{color:var(--tx);font-size:56px}
 .cons-t{flex-wrap:wrap;gap:6px 30px;margin-top:8px;font-size:22px}.cons-t span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}.cons-t i{margin-left:0;width:20px;height:8px}.cons-t b{color:var(--tx);font-weight:800}
@@ -674,6 +680,8 @@ i.eds{display:inline-block;font-style:normal;font-size:20px;font-weight:800;colo
 .rg-dist,.rg-t b.rg-dist,.rg-rt b.rg-dist{display:inline-block;font-size:20px;line-height:1.3;font-weight:800;color:var(--tx);background:var(--tile2);border:1px solid var(--linea);padding:1px 10px;border-radius:999px;margin-right:8px;white-space:nowrap}
 .rg-t .rg-sede{display:flex;gap:6px;align-items:flex-start;font-size:20px;color:var(--mu);margin-top:6px}.rg-sede svg{flex:none;width:15px;height:20px;margin-top:2px;fill:var(--acc)}
 .rg-l li span{color:var(--tx2)}
+.sedes .sd-t{margin-top:6px;font-size:22px;line-height:1.3}.sedes .sd-t b{display:block;color:var(--tx);font-weight:800}.sedes .sd-t small{font-size:20px;color:var(--mu);font-weight:700}
+.sd-l li{align-items:center}.sd-l li i{min-width:150px}.sd-l li span{flex:1}.sd-l li span b{color:var(--tx);font-size:22px}.sd-l li small{display:block;font-size:20px}.sd-l .rema{font-size:20px;line-height:1.1;color:var(--c1);text-align:center}
 /* 4.41: los campeonatos de barco dragón que vienen */
 .rg-camp{margin-top:12px;padding-top:10px;border-top:1px solid var(--linea)}.rg-ct{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:20px;font-weight:800;color:var(--mu);text-align:left}
 .rg-camp .rg-l{margin-top:6px;gap:6px}.rg-camp .rg-l li:first-child{border-top:0;padding-top:0}.rg-camp .rg-l b{display:block;color:var(--tx);font-weight:800;line-height:1.25}
@@ -780,7 +788,7 @@ footer.ap1 .tabs .tab.on{margin:0 6px}footer.ap1 .tabs .tab.on::before{left:-8px
 /* 4.39: las tres listas de Alertas, juntas en una a tres columnas (.juntas): cada fila con su raya debajo y su tipo (.tp) */
 .cons ul:is(.cols1,.cols2,.cols3){display:block;column-count:3;column-gap:44px;column-rule:1px solid var(--linea)}.cons ul.cols2{column-count:2}.cons ul.cols1{column-count:1}
 .cons ul:is(.cols1,.cols2,.cols3) li{break-inside:avoid;border-top:0;border-bottom:1px solid var(--linea);padding:0 0 12px;margin:0 0 12px;gap:14px}.cons ul:is(.cols1,.cols2,.cols3) li:first-child{padding-top:0}
-.cons .tp{font-style:normal;font-weight:800;font-size:20px;border-radius:8px;padding:0 9px;margin-right:8px;white-space:nowrap}.tp-a{background:rgba(232,90,60,.18);color:var(--mal)}.tp-m{background:rgba(70,140,230,.2);color:var(--acc)}.tp-p{background:rgba(245,180,40,.24);color:var(--tx)}.tp-e{background:rgba(150,95,225,.22);color:var(--tx)}
+.cons .tp{font-style:normal;font-weight:800;font-size:20px;border-radius:8px;padding:0 9px;margin-right:8px;white-space:nowrap}.tp-a{background:rgba(232,90,60,.18);color:var(--mal)}.tp-m{background:rgba(70,140,230,.2);color:var(--acc)}.tp-p{background:rgba(245,180,40,.24);color:var(--tx)}.tp-e{background:rgba(150,95,225,.22);color:var(--tx)}.tp-v{background:rgba(120,170,60,.2);color:#5d8a1c}body:not(.claro) .tp-v{color:#a8d86a}
 .cons .md-t .pp-m{display:block;margin-top:4px}.cons.juntas .pp-m :is(.tp,.al-tipo,.pa){display:inline-block;margin-bottom:4px;line-height:1.3}.cons.juntas .pp-foto{width:84px;height:84px}.cons.juntas svg.nq{width:76px;height:76px}.cons.juntas .k em{white-space:normal;text-align:right}
 /* cada fila: a la izquierda la foto (o el día) y debajo su QR; a la derecha, el texto a todo lo ancho que queda (menos líneas: caben más filas) */
 .cons.juntas ul li{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;row-gap:6px;align-items:start}
@@ -1418,6 +1426,11 @@ function alzarGraficos(w) {
     pon(); if (i && !i.naturalWidth) i.addEventListener("load", pon, {once: true});
   }
 }
+/* 4.51 (lo pidió Isa: «botón de compartir en cada tarjeta»): en el móvil, abajo a la izquierda de cada tarjeta (movil.js la hace imagen) */
+const ICONO_COMPARTIR = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+function botonesCompartir(w) {
+  for (const t of w.querySelectorAll(".tile")) if (!t.querySelector(":scope > .compartir")) t.insertAdjacentHTML("beforeend", `<button class="compartir" type="button" aria-label="Compartir esta tarjeta como imagen">${ICONO_COMPARTIR}</button>`);
+}
 function cortada(t, soloAlto) {   // soloAlto: solo lo que se sale por abajo (lo que se arregla quitando filas)
   if (esVertical()) soloAlto = true;   // 4.50: en vertical, cada tarjeta a su alto; lo que no cabe a lo ancho se desplaza con el dedo
   if (t.scrollHeight <= t.clientHeight + 2 && (soloAlto || t.scrollWidth <= t.clientWidth + 2)) return false;
@@ -1820,7 +1833,7 @@ function tipoCielo(cod, desc) {
 const icono = (cod, desc, s) => `<svg class="wi" viewBox="0 0 64 64" width="${s}" height="${s}" aria-hidden="true">${ICONOS[tipoCielo(cod, desc)]}</svg>`;
 
 /* ---------- tema: el salvapantallas siempre oscuro; la app, clara entre la salida y la puesta del sol ---------- */
-const temaClaro = () => !salvapantallas && esDeDia();
+const temaClaro = () => AJ.tema === "claro" || (AJ.tema !== "oscuro" && !salvapantallas && esDeDia());   // 4.51: o el que se elija en el móvil (⚙)
 function esDeDia(f = new Date(), margen = 0) {   // margen: minutos que siguen contando como día tras la puesta
   const iso = isoDe(f);
   const s = (E && E.soles || []).find(x => x.fecha === iso);
@@ -1999,14 +2012,14 @@ function qrSvg(url, cls, maxN) {
 const FUENTES_PAGINA = {ahora: ["prevision", "avisos", "radar", "satelite", "comarca", "fuegos", "rayos"], resumen: ["prevision", "avisos", "x"], noche: ["prevision", "avisos"], semana: ["prevision", "incendio"], get inundaciones() { return ["inundaciones", "maremotos"].concat(hayAcuiferos() ? ["x"] : []); }, maremotos: ["maremotos"], acuiferos: ["x"], get clima() { return ["climaRia", "clima", "lluvia", "prevision"].concat(hayCalor() ? ["islasCalor"] : []); }, naturaleza: ["naturaleza"],
   get aire() { return ["aire", "radiacion", "radsol", "prevision"].concat(polen() ? ["x"] : [], olasVigentes() ? ["olas"] : []); },
   agua: ["lluvia", "saih", "sequia", "agua"], get mar() { return ["boya", "playas", "oleaje", "maritima", "mareas"].concat(enBano() ? ["aguaBano"] : []); }, cielo: ["sol", "solVideo", "iss", "luna", "aviones"],
-  espacio: ["mtg", "espacio", "vista", "calar", "sonda"], planeta: ["planeta", "tierra", "polvo"], casa: ["luz", "gasolina", "renovable", "tele", "internet"], consumo: ["datadis"], suministros: ["datadis"],
-  alertas: ["alimentarias", "medicamentos", "productos", "x"], productos: ["productos"], hoy: ["efemerides", "futbol", "farmacias"], dragon: ["regatas", "rfep", "x"], carretera: ["camara", "ruta", "camaras", "trafico", "autobus", "vuelos", "aviones"], trenes: ["trenes"],
+  espacio: ["mtg", "espacio", "vista", "calar", "sonda"], planeta: ["planeta", "tierra", "polvo"], casa: ["luz", "gasolina", "renovable", "tele", "internet"], consumo: ["datadis", "co2"], suministros: ["datadis"],
+  alertas: ["alimentarias", "medicamentos", "productos", "x"], productos: ["productos"], hoy: ["efemerides", "futbol", "farmacias"], dragon: ["regatas", "rfep", "sedes", "x"], carretera: ["camara", "ruta", "camaras", "trafico", "autobus", "vuelos", "aviones"], trenes: ["trenes"],
   sismos: ["terremotos", "sismosMundo"], mundo: ["sismosMundo"], campo: ["campo"], pescado: ["lonja"], empleo: ["sae", "ofertasEmpleo"], sas: ["boja", "boe", "bolsaSas", "x"], economia: ["paro", "afiliados", "euribor", "ipc", "festivos"],
   noticias: ["noticias", "cortesAgua", "sangre"], planes: ["x"], espectaculos: ["x"], ayudas: ["x"], cursos: ["x"]};
 const NOMBRE_FUENTE = {islasCalor: "temperatura de la superficie (Landsat)", maremotos: "riesgo de maremoto", inundaciones: "zonas inundables", naturaleza: "biodiversidad (GBIF)", clima: "clima (AEMET)", climaRia: "lo normal en el pueblo (IFAPA)", radsol: "radiación solar (AEMET)", polvo: "polvo del Sáhara", autobus: "autobús", prevision: "previsión", avisos: "avisos", radar: "radar", satelite: "satélite", comarca: "comarca",   incendio: "riesgo de incendio", boya: "boya", playas: "playas", oleaje: "oleaje", maritima: "parte marítimo", mareas: "mareas", aguaBano: "agua de baño", fuegos: "fuegos (NASA)",   espacio: "foto de satélite", vista: "imagen semanal del satélite", sol: "el Sol", planeta: "el planeta", calar: "Calar Alto", luz: "luz", aire: "aire", gasolina: "carburantes",
   renovable: "renovables", alimentarias: "alertas AESAN", efemerides: "efemérides", terremotos: "terremotos", futbol: "UD Almería",
   farmacias: "farmacias", campo: "precios del campo", lonja: "lonja", trafico: "tráfico", noticias: "noticias",
-  ofertasEmpleo: "ofertas de empleo", sae: "ofertas del SAE", boja: "BOJA", boe: "BOE", iss: "Estación Espacial", lluvia: "lluvia medida", regatas: "regatas",
+  ofertasEmpleo: "ofertas de empleo", sae: "ofertas del SAE", boja: "BOJA", boe: "BOE", iss: "Estación Espacial", lluvia: "lluvia medida", regatas: "regatas", sedes: "tiempo en las sedes", co2: "CO₂ (REE)",
   sismosMundo: "terremotos del mundo", paro: "paro (SEPE)", afiliados: "afiliados", euribor: "euríbor", festivos: "festivos", rayos: "rayos (EUMETSAT)",
   vuelos: "vuelos baratos", aviones: "aviones", sonda: "globo sonda", tele: "uso de la tele", internet: "internet", medicamentos: "medicamentos (AEMPS)",
   productos: "productos (Safety Gate)", agua: "agua del grifo (SINAC)",
@@ -2218,7 +2231,7 @@ function leerAjustes() {
   try { a = JSON.parse(s || "{}") || {}; } catch (e) {}
   const de = x => Array.isArray(x) ? x.filter((p, i) => ORDEN_BASE.includes(p) && x.indexOf(p) === i) : [];
   return {orden: a.ordenV === ORDEN_V ? de(a.orden) : [], ocultas: de(a.ocultas), seg: a.seg && typeof a.seg === "object" ? a.seg : {}, ordenV: ORDEN_V,
-    letra: LETRAS[a.letra] ? a.letra : 0, voz: VOZ_HORAS.includes(a.voz) ? a.voz : null};
+    letra: LETRAS[a.letra] ? a.letra : 0, voz: VOZ_HORAS.includes(a.voz) ? a.voz : null, tema: ["claro", "oscuro"].includes(a.tema) ? a.tema : null};   // 4.51: el tema, a mano (móvil e internet)
 }
 /* 4.48: el tamaño de la letra (la página se dibuja más pequeña y se agranda: lo que no cabe, por turnos) y la hora de «Buenos días» en voz */
 var LETRAS = [1, 1.1, 1.2], LETRA_NOMBRE = ["normal", "más grande", "aún más grande"], VOZ_HORAS = [null, "7:00", "7:30", "8:00", "8:30", "9:00", "9:30", "10:00"];
@@ -2359,6 +2372,7 @@ function chips() {
   // 4.14 (el 1 nov Isa no veía el aviso de la 4.13): la versión nueva, justo tras los avisos (antes iba detrás y, con 3 chips como mucho, no salía)
   const nv = E.actualizacion; if (nv && nv.lista) c.push(`<span class="chip nueva-v">Versión ${esc(nv.version || "nueva")} lista: abre la app para instalarla</span>`);
   const lf = chipLluviaFuerte(); if (lf) c.push(lf);   // 4.8: lluvia fuerte medida ahora cerca (SAIH)
+  const vn = chipVectores(); if (vn) c.push(vn);   // 4.51: área en alerta por el virus del Nilo en la comarca
   const sg = chipSangre(); if (sg) c.push(sg);   // la colecta de sangre de mañana u hoy, antes que lo que lleva rato sin actualizarse
   const caidas = fuentesCaidas(actual);
   if (caidas.length) c.push(`<span class="chip viejo">${textoCaidas(caidas)}</span>`);
@@ -2865,9 +2879,44 @@ function tarjetaCielo() {
   // la próxima lluvia de estrellas o eclipse, del calendario oficial (IGN y OAN, extras.json «cielo»)
   const ev = eventosCielo().find(e => e.tipo === "meteoros" || e.tipo === "eclipse");
   const evento = ev && [ev.tipo === "meteoros" ? `${ev.titulo.replace(/^Máximo de las /, "")} (estrellas fugaces)` : ev.titulo, new Date(ev.fecha + "T12:00")];
+  // 4.51: el próximo eclipse de Sol tal como se verá en el pueblo (IGN), con su cuenta atrás, si aún no tiene su tarjeta
+  const ec = eclipseProximo(), lec = ec && !eclipseEnTarjeta() && (!ev || ev.fecha !== ec.fecha)
+    ? `<li>Eclipse ${ec.osc >= 1 ? "total" : "parcial"} de Sol en ${esc(E.lugar.nombre)}, en ${diasHasta(ec.fecha)} días<b>${fechaLarga(new Date(ec.fecha + "T12:00"))}</b></li>` : "";
   return `<div data-f="prevision" class="tile cielo" style="--i:1"><div class="k">La Luna</div><div class="ya">${lunaReal(L, 168)}<div><h2>${L.fase}</h2>
     <p>Iluminada al ${(L.ilum * 100).toFixed(0)} %${sol ? `<br>Sol: ${esc(sol.orto)} – ${esc(sol.ocaso)}` : ""}${uv != null ? ` · UV ${uv}` : ""}</p></div></div>
-    <ul class="lst"><li>${prox[0]}<b>${fechaLarga(prox[1])}</b></li><li>${otra[0]}<b>${fechaLarga(otra[1])}</b></li>${evento ? `<li>${esc(evento[0])}<b>${fechaLarga(evento[1])}</b></li>` : ""}</ul></div>`;
+    <ul class="lst"><li>${prox[0]}<b>${fechaLarga(prox[1])}</b></li><li>${otra[0]}<b>${fechaLarga(otra[1])}</b></li>${evento ? `<li>${esc(evento[0])}<b>${fechaLarga(evento[1])}</b></li>` : ""}${lec}</ul></div>`;
+}
+/* 4.51 (15 dic 2026, lo pidió Isa: «eclipse total del 2 de agosto de 2027: cuenta atrás y cómo se verá desde Adra»): los eclipses de Sol
+   que vienen, tal como se verán desde el pueblo, del visor de eclipses del IGN (Observatorio Astronómico Nacional: sus capas de 10 bandas,
+   10bandasAAAA_3857_COG.tiff, leídas en las coordenadas de Adra: oscurecimiento, contactos en UTC y el Sol en el máximo). Son datos fijos
+   (astronómicos): van aquí. «osc»: la parte del Sol tapada (1, total); tIni/tFin: la totalidad; ocaso: si se pone el Sol antes de acabar */
+const ECLIPSES = [
+  {fecha: "2027-08-02", tipo: "total", osc: 1, ini: "2027-08-02T07:43:09Z", max: "2027-08-02T08:50:49Z", fin: "2027-08-02T10:04:59Z",
+   tIni: "2027-08-02T08:50:00Z", tFin: "2027-08-02T08:51:38Z", alt: 41, az: 98,
+   url: "https://astronomia.ign.es/es/web/guest/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027"},
+  {fecha: "2028-01-26", tipo: "anular", osc: .827, ini: "2028-01-26T15:37:32Z", max: "2028-01-26T16:57:13Z", fin: "2028-01-26T18:07:41Z",
+   ocaso: "2028-01-26T17:30:31Z", alt: 5, az: 242,
+   url: "https://astronomia.ign.es/es/web/guest/eclipses-de-sol-y-luna/eclipse-anular-sol-de-26-de-enero-2028"}];
+const eclipseProximo = () => ECLIPSES.find(e => Date.parse(e.ocaso && e.ocaso < e.fin ? e.ocaso : e.fin) > Date.now() && diasHasta(e.fecha) <= 730) || null;
+// la tarjeta, los 60 días de antes (el calendario del cielo se queda con su sitio el resto del tiempo); antes, una línea en «La Luna»
+const ECLIPSE_TARJETA = 60;
+const eclipseEnTarjeta = () => { const e = eclipseProximo(); return e && diasHasta(e.fecha) <= ECLIPSE_TARJETA ? e : null; };
+const RUMBO_NOMBRE = ["norte", "nordeste", "este", "sudeste", "sur", "suroeste", "oeste", "noroeste"];
+function tarjetaEclipse() {
+  const e = eclipseEnTarjeta();
+  if (!e) return "";
+  const n = diasHasta(e.fecha), total = e.osc >= 1, hs = t => horaMin(Math.round(Date.parse(t) / 6e4) * 6e4);   // al minuto más cercano
+  const dur = e.tIni ? Math.round((Date.parse(e.tFin) - Date.parse(e.tIni)) / 1000) : 0;
+  const hS = t => { const d = new Date(Date.parse(t)); return `${d.getHours()}:${dosd(d.getMinutes())}:${dosd(d.getSeconds())}`; };
+  // el dibujo: el Sol y la Luna en el máximo (la Luna tapa la parte del Sol que dice el IGN; total, entero y con su corona)
+  const dx = total ? 0 : (1 - e.osc) * 58, dib = `<svg class="ec-d" viewBox="0 0 120 120" aria-hidden="true">${total ? `<circle cx="60" cy="60" r="50" fill="none" stroke="#ffd65a" stroke-width="7" opacity=".55"/>` : ""}
+    <circle cx="60" cy="60" r="40" fill="url(#gSolD)"/><circle cx="${(60 + dx).toFixed(1)}" cy="${(60 - dx * .35).toFixed(1)}" r="41" fill="#1b2430"/></svg>`;
+  const L = [`Empieza <b>${hs(e.ini)}</b>`, total ? `Total de <b>${hS(e.tIni)}</b> a <b>${hS(e.tFin)}</b> (${Math.floor(dur / 60)} min ${dur % 60} s)` : `Máximo <b>${hs(e.max)}</b>: tapado el <b>${Math.round(e.osc * 100)} %</b> del Sol`,
+    e.ocaso && e.ocaso < e.fin ? `El Sol se pone eclipsado, a las <b>${hs(e.ocaso)}</b>` : `Acaba <b>${hs(e.fin)}</b>`,
+    `El Sol, a ${e.alt}° de altura, hacia el ${RUMBO_NOMBRE[Math.round(e.az / 45) % 8]}`];
+  return `<div data-f="x" class="tile eclipse" style="--i:2"><div class="k">Eclipse ${total ? "total" : e.tipo === "anular" ? "anular (parcial en Adra)" : "parcial"} de Sol · ${conAnio(e.fecha)}<em>en Adra, según el IGN</em></div>
+    <div class="ec">${dib}<div class="ec-n"><b class="num">${n > 0 ? n : "hoy"}</b><small>${n === 1 ? "día" : n > 0 ? "días" : ""}</small></div><ul class="ec-l">${L.map(x => `<li>${x}</li>`).join("")}</ul></div>
+    <p class="nota">Al Sol solo con gafas homologadas de eclipse${total ? " (sin ellas, solo durante la totalidad)" : ""}. Horas oficiales, del visor de eclipses del Instituto Geográfico Nacional.</p>${qrPie(e.url, "El eclipse en la web del IGN (Observatorio Astronómico Nacional)", 52)}</div>`;
 }
 /* costas y provincias (mapa.txt, en la app): se leen una sola vez */
 function cargarMapa() {
@@ -3000,9 +3049,11 @@ function animarOlas() {
 // 4.18 (eficiente): sin aviones cerca, sin su columna (el radar vacío no dice nada); el calendario del cielo se queda con el sitio
 const pCielo = () => !E.aviones || !E.aviones.length   // 4.23: sin datos al día de los aviones, tampoco su columna
   ? `<div class="main" style="grid-template-columns:620px minmax(0,1fr)"><div class="col" style="grid-template-rows:auto 1fr">${tarjetaCielo()}${tarjetaSol()}</div>
-  <div class="col" style="grid-template-rows:1fr">${tarjetaCieloAdra()}</div></div>`
+  ${colCalendarioCielo()}</div>`
   : `<div class="main"><div class="col" style="grid-template-rows:auto 1fr">${tarjetaCielo()}${tarjetaSol()}</div>
-  <div class="col" style="grid-template-rows:1fr">${tarjetaCieloAdra()}</div><div class="col" style="grid-template-rows:1fr">${tarjetaAviones(4, true)}</div></div>`;
+  ${colCalendarioCielo()}<div class="col" style="grid-template-rows:1fr">${tarjetaAviones(4, true)}</div></div>`;
+// 4.51: el próximo eclipse de Sol (si lo hay en los dos años que vienen), encima del calendario del cielo
+const colCalendarioCielo = () => (ec => `<div class="col" style="grid-template-rows:${ec ? "auto " : ""}1fr">${ec}${tarjetaCieloAdra()}</div>`)(tarjetaEclipse());
 
 /* ---------- espacio: la comarca desde el espacio (MTG, las últimas 3 horas; si no, la foto diaria de NASA Worldview) y, en el mismo marco,
    el pueblo desde el satélite (4.9, 316: una imagen sin apenas nubes por semana de las 8 últimas; Vista.kt, HLS de la NASA). 4.13 (lo pidió
@@ -3453,12 +3504,26 @@ function tarjetaRegatas(pag = false) {   // 21 nov 2026: «pag», en su pestaña
 }
 /* 21 nov 2026 (lo pidió Isa: «pon en otra pestaña el dragon boat»): el barco dragón, en su pantalla (era una columna de Hoy): las regatas de
    las federaciones y el resultado del club a la izquierda; los campeonatos internacionales que vienen, a la derecha, más a la vez */
-const hayDragon = () => { try { const R = regatasProximas(); return !!(R.length || resultadoRegata() || novedadFap(R) || noticiaRfep() || campeonatosDragon().length); } catch (e) { return false; } };
+const hayDragon = () => { try { const R = regatasProximas(); return !!(R.length || resultadoRegata() || novedadFap(R) || noticiaRfep() || campeonatosDragon().length || sedesVivas().length); } catch (e) { return false; } };
+/* 4.51 (15 dic 2026, lo pidió Isa: «el tiempo en la sede de cada campeonato de barco dragón»): la previsión de AEMET del municipio de la
+   sede de cada regata o campeonato en España de los próximos días (E.sedes, de la app: Sedes.kt), día a día y si se puede remar */
+const sedesVivas = () => { const hoy = isoDe(new Date());
+  return ((E.sedes || {}).sedes || []).map(s => ({...s, dias: (s.dias || []).filter(d => d.fecha >= hoy && d.max != null)})).filter(s => s.dias.length); };
+function tarjetaSedes() {
+  const S = sedesVivas();
+  if (!S.length) return "";
+  const t = turnoFijo("sedes", S, 1), s = t.items[0];
+  const fila = d => `<li><i>${esc(diaFecha(d.fecha))}</i><span><b>${d.max}° / ${d.min}°</b> ${esc((d.desc || "").toLowerCase())}<small>${d.prob ?? 0} % de lluvia${d.viento != null ? ` · viento ${d.viento} km/h${d.dir ? " " + esc(d.dir) : ""}` : ""}</small></span>${remar(d) ? `<b class="rema">Para<br>remar</b>` : ""}</li>`;
+  return `<div data-f="sedes" class="tile regatas sedes" style="--i:3"><div class="k">El tiempo en la sede<em>AEMET</em>${t.marca}</div>
+    <p class="sd-t"><b>${esc(tituloRegata(s.titulo))}</b><small>${esc(s.municipio)} (${esc(s.provincia)}) · ${esc(diasRegata(s))}</small></p>
+    <ul class="rg-l sd-l">${s.dias.map(fila).join("")}</ul>
+    <p class="nota">Predicción de AEMET para el municipio de la sede («para remar»: viento de ${REMAR.viento} km/h o menos y lluvia del ${REMAR.lluvia} % o menos).</p></div>`;
+}
 function pDragon() {
   const rg = tarjetaRegatas(true), C = campeonatosDragon();
   const ca = C.length ? `<div data-f="x" class="tile regatas" style="--i:2"><div class="k">Campeonatos internacionales<em>IDBF y Paddle Europe</em></div>${bloqueCampeonatos(6)}
     ${qrPie(C[0].enlace, "Campeonatos de la Federación Internacional de Barco Dragón")}</div>` : "";
-  const cs = [rg, ca].filter(Boolean);
+  const cs = [rg, ca, tarjetaSedes()].filter(Boolean);
   if (!cs.length) return `<div class="main">${vacia("Sin regatas ni campeonatos de barco dragón por venir.")}</div>`;
   return `<div class="main" style="grid-template-columns:repeat(${cs.length},minmax(0,1fr))">${cs.map(c => `<div class="col" style="grid-template-rows:1fr">${c}</div>`).join("")}</div>`;
 }
@@ -4165,6 +4230,20 @@ const kwLuz = v => coma(v, 3).replace(/0+$/, "").replace(/,$/, "");
 const PIN = `<svg viewBox="0 0 12 16"><path d="M6 0a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6zm0 8.5A2.5 2.5 0 1 1 6 3.5a2.5 2.5 0 0 1 0 5z"/></svg>`;
 const lineaDir = s => `<p class="cons-dir">${PIN}<span>${esc(dirLuz(s))}</span>${s.cupsFin ? `<small>CUPS ···${esc(s.cupsFin)}</small>` : ""}</p>`;
 const conAnio = f => diaFecha(f) + (String(f).slice(0, 4) !== String(new Date().getFullYear()) ? " " + String(f).slice(0, 4) : "");
+/* 4.51 (15 dic 2026, lo pidió Isa: «el CO₂ de tu consumo hora a hora»): con lo que emite el sistema eléctrico por kWh (E.co2, de Red
+   Eléctrica: Renovable.co2, en la tele): hora a hora si REE lo da así (cada hora, su consumo por lo que emitía la red a esa hora); si no,
+   el consumo del día por lo de ese día. Y la hora de ese día con la red más limpia. Nada se estima: sin el dato del día, no sale */
+function lineaCo2(d) {
+  const C = E.co2 || {}, H = (C.horas || {})[d.f], g = (C.dias || {})[d.f];
+  let kg = null, limpia = null;
+  if (H && d.h) {
+    const pares = d.h.map((v, k) => [v, H[k], k]).filter(([v, x]) => v != null && x != null);
+    if (pares.length >= 20) { kg = pares.reduce((a, [v, x]) => a + v * x, 0) / 1000; limpia = pares.reduce((a, b) => b[1] < a[1] ? b : a); }
+  }
+  if (kg == null && g != null) kg = d.kwh * g / 1000;
+  if (kg == null) return "";
+  return `<p class="lav co2">CO₂: <b>${coma(kg, 1)} kg</b>${g != null ? ` · la red, ${g} g/kWh de media` : ""}${limpia ? ` · la hora más limpia, de ${dosd(limpia[2])} a ${dosd(limpia[2] + 1)} h (${limpia[1]} g)` : ""} · REE</p>`;
+}
 function tarjetaConsumoDia(s, marca = "") {
   const D = diasLuz(s).filter(d => diaEntero(d) && d.h), d = D[D.length - 1];   // el último día entero, con sus horas
   if (!d) return "";
@@ -4174,12 +4253,13 @@ function tarjetaConsumoDia(s, marca = "") {
   const barras = H.map((v, k) => `<div class="b" style="height:${v == null ? 0 : (3 + v / max * 97).toFixed(0)}%;background:${TRAMOS[tramoLuz(cuando(k))][1]}"><span>${dosd(k)}</span></div>`).join("");
   const ant = diasLuz(s).filter(x => diaEntero(x) && x.f < d.f).pop(), dif = ant ? d.kwh - ant.kwh : 0;
   const partes = ["punta", "llano", "valle"].filter(x => T[x] > 0).map(x => `<span><i style="background:${TRAMOS[x][1]}"></i>${x} <b>${coma(T[x], 1)} kWh</b> · ${Math.round(T[x] / d.kwh * 100)} %</span>`).join("");
-  return `<div data-f="datadis" class="tile luz consumo-d" style="--i:1"><div class="k">Consumo · ${diaFecha(d.f)}<em>el último día que publica Datadis</em>${marca}</div>${lineaDir(s)}
+  const co2 = lineaCo2(d);
+  return `<div data-f="datadis" class="tile luz consumo-d${co2 ? " con-co2" : ""}" style="--i:1"><div class="k">Consumo · ${diaFecha(d.f)}<em>el último día que publica Datadis</em>${marca}</div>${lineaDir(s)}
     <div class="cuenta"><div><small>En todo el día</small><h2 class="num">${coma(d.kwh, 1)} kWh</h2></div>
       <div class="falta"><b class="num">${dosd(pico)}–${dosd(pico + 1)} h</b><small>la hora de más consumo: ${coma(H[pico], 2)} kWh</small></div></div>
     ${ant ? `<p class="lav">El día anterior con datos (${diaFecha(ant.f)}): <b>${coma(ant.kwh, 1)} kWh</b>${Math.abs(dif) >= .05 ? ` · este, ${coma(Math.abs(dif), 1)} kWh ${dif > 0 ? "más" : "menos"}` : ""}</p>` : ""}
     <div class="barras">${barras}</div>
-    <p class="ley-tr cons-t">${partes}</p>${d.est ? `<p class="nota">${d.est === 1 ? "Una de las horas es estimada" : `${d.est} de las horas son estimadas`} por la distribuidora (no leída del contador).</p>` : ""}</div>`;
+    <p class="ley-tr cons-t">${partes}</p>${co2}${d.est ? `<p class="nota">${d.est === 1 ? "Una de las horas es estimada" : `${d.est} de las horas son estimadas`} por la distribuidora (no leída del contador).</p>` : ""}</div>`;
 }
 function tarjetaConsumoMes(s) {
   const D = diasLuz(s).filter(diaEntero);
@@ -4367,7 +4447,40 @@ const filaEstafa = (a, tipo = "") => {
       <div class="md-t"><b>${esc(a.titulo)}${marcaNuevo(k, a.fecha)}</b>${a.afecta ? `<span class="md-def">${esc(a.afecta)}</span>` : ""}${tipo ? `<span class="pp-m">${tipo}</span>` : ""}</div>
       <div class="md-c">${qrSvg(a.enlace, "qr nq", 64)}</div></li>`;
   };
-const hayAlertas = () => alertasAlimentarias().length > 0 || medicamentosRecientes().length > 0 || estafasRecientes().length > 0;
+/* 4.51 (15 dic 2026, lo pidió Isa: «fiebre del Nilo occidental y mosquitos: el nivel de riesgo de Adra y la comarca, en temporada»): del
+   programa de vigilancia de vectores de la Junta (extras.vectores, de tiempo-datos: vectores.py): el nivel de riesgo de Adra y de la comarca,
+   las áreas en alerta de la provincia, los casos del año y lo que dice el último informe de la provincia o la comarca. Sale en temporada (de
+   junio a octubre, mientras el comunicado o el informe sean de las 3 últimas semanas) o, en cualquier época, si hay algo en la provincia */
+const ALTO_NR = {Bajo: 0, Medio: 1, Alto: 2};
+function vectoresVivo() {
+  const V = (E.extras || {}).vectores, hoy = isoDe(new Date());
+  if (!V || !V.nr || !V.nr[E.lugar.nombre]) return null;
+  const c = V.comunicado || {}, inf = V.informe || {}, reciente = [c.fecha, inf.fecha].some(f => f && diasHasta(f) >= -21);
+  const alertas = (c.alertas || []).filter(a => a.provincia === "Almería" && a.hasta >= hoy && reciente);
+  const frases = reciente ? [...(inf.frases || []), ...(c.frases || [])] : [];
+  const mes = new Date().getMonth() + 1, temporada = mes >= 6 && mes <= 10 && reciente;
+  const pueblo = ALTO_NR[V.nr[E.lugar.nombre]] || 0;
+  if (!temporada && !alertas.length && !frases.length && !pueblo) return null;
+  return {V, c, inf, alertas, frases, cerca: alertas.filter(a => a.municipio in V.nr)};
+}
+function filaVectores(x, tipo) {
+  const {V, c, inf, alertas, frases} = x, f = c.fecha && (!inf.fecha || c.fecha >= inf.fecha) ? c.fecha : inf.fecha || isoDe(new Date()), d = new Date(f + "T12:00");
+  const otros = Object.entries(V.nr).filter(([n, nv]) => n !== E.lugar.nombre && nv !== "Bajo"), lista = L => L.length > 1 ? L.slice(0, -1).join(", ") + " y " + L[L.length - 1] : L[0];
+  const nivel = Object.entries(ALTO_NR).find(([, v]) => v === Math.max(...otros.map(([, nv]) => ALTO_NR[nv]))) || [];
+  const com = otros.length ? `En la comarca, riesgo ${nivel[0] ? nivel[0].toLowerCase() : ""} en ${lista(otros.map(([n]) => n))}; el resto, bajo.` : "En la comarca, todos con riesgo bajo.";
+  const al = alertas.length ? `Área en alerta en la provincia: ${alertas.map(a => `${a.municipio}${a.zona ? ` (${a.zona})` : ""}, hasta el ${fechaCorta(a.hasta)}`).join("; ")}.` : "Ninguna área en alerta en la provincia.";
+  const ca = c.casos && c.casos.andalucia != null ? ` Casos en personas este año: ${c.casos.andalucia} en Andalucía, ${c.casos.almeria || 0} en la provincia.` : "";
+  return `<li><div class="md-dia"><b>${d.getDate()}</b><span>${MES3[d.getMonth()]}</span></div>
+    <div class="md-t"><b>Virus del Nilo occidental: riesgo ${String(V.nr[E.lugar.nombre]).toLowerCase()} en ${esc(E.lugar.nombre)} (Junta, ${V.nrAnio})</b>
+    <span class="md-def">${esc(com)} ${esc(al)}${esc(ca)}${frases.length ? ` ${esc(frases[0])}` : ""}</span>${tipo}</div>
+    <div class="md-c">${qrSvg(inf.url || V.url, "qr nq", 64)}</div></li>`;
+}
+function chipVectores() {
+  const x = vectoresVivo(); if (!x || !x.cerca.length) return "";
+  const a = x.cerca[0];
+  return `<span class="chip av1">🦟 Virus del Nilo: área en alerta en ${esc(a.municipio)} hasta el ${fechaCorta(a.hasta)}</span>`;
+}
+const hayAlertas = () => alertasAlimentarias().length > 0 || medicamentosRecientes().length > 0 || estafasRecientes().length > 0 || !!vectoresVivo();
 /* 4.39 (lo pidió Isa el 10 nov 2026: «junta las secciones si con ello puedes mostrar una mayor cantidad de información (por ejemplo en
    alertas y productos…)»): las alertas alimentarias, los medicamentos retirados y los productos peligrosos, en una sola tarjeta y una sola
    lista a tres columnas (cada fila dice de qué es): el sitio que le sobraba a una columna lo aprovechan las demás. Primero los alimentos
@@ -4377,21 +4490,22 @@ function tarjetaAlertasJunta() {
   const A = primeroNuevo("alimentarias", alertasAlimentarias()), M = E.medicamentos ? primeroNuevo("medicamentos", medicamentosRecientes()) : [];
   // 21 nov 2026 (lo pidió Isa: «muestra mejor la información, si fuera necesario aumenta el número de pestañas»): los productos, en su pestaña
   const P = [];
-  const S = primeroNuevo("estafas", estafasRecientes());
-  if (!A.length && !M.length && !P.length && !S.length) return "";
+  const S = primeroNuevo("estafas", estafasRecientes()), VN = vectoresVivo();
+  if (!A.length && !M.length && !P.length && !S.length && !VN) return "";
   const TOPE = 6, na = A.length + M.length <= TOPE ? A.length : Math.max(3, TOPE - M.length), nm = A.length + M.length <= TOPE ? M.length : Math.max(3, TOPE - A.length);
   const ta = turnoFijo("alertasA", A, na || 1), tm = turnoFijo("alertasM", M, nm || 1);
   const ts = turnoFijo("alertasE", S, 1);       // las estafas, una por vuelta (van rotando): así no quitan el sitio a los productos
-  const L = [...ta.items.map(x => ["a", x]), ...tm.items.map(x => ["m", x]), ...ts.items.map(x => ["e", x]), ...P.map(x => ["p", x])];
+  const L = [...(VN ? [["v", VN]] : []), ...ta.items.map(x => ["a", x]), ...tm.items.map(x => ["m", x]), ...ts.items.map(x => ["e", x]), ...P.map(x => ["p", x])];
   turnos.siguiente.alertas = turnos.desde.alertas = 0;
   const t = enTurno("alertas", L, 24), cols = Math.min(3, L.length), n = (k, uno, varios) => `${k} ${k === 1 ? uno : varios}`, rota = (k, q) => k > q ? `; ${q} por vuelta` : "";
-  const T = {a: `<em class="tp tp-a">Alimento</em>`, m: `<em class="tp tp-m">Medicamento</em>`, p: `<em class="tp tp-p">Producto</em>`, e: `<em class="tp tp-e">Estafa</em>`};
+  const T = {a: `<em class="tp tp-a">Alimento</em>`, m: `<em class="tp tp-m">Medicamento</em>`, p: `<em class="tp tp-p">Producto</em>`, e: `<em class="tp tp-e">Estafa</em>`, v: `<em class="tp tp-v">Mosquitos</em>`};
   const cuenta = [A.length && `${n(A.length, "alimento", "alimentos")} (AESAN${rota(A.length, na)})`, M.length ? `${n(M.length, "medicamento", "medicamentos")} del último mes (AEMPS${rota(M.length, nm)})` : E.medicamentos && "ningún medicamento retirado en el último mes (AEMPS)",
     S.length && `${n(S.length, "estafa", "estafas")} en circulación (INCIBE${rota(S.length, 1)})`,
+    VN && "virus del Nilo (Junta)",
     P.length ? `${n(P.length, "producto avisado", "productos avisados")} por España (Safety Gate)` : ""].filter(Boolean).join(" · ");
   const sinFoto = E.productos && E.productos.fotosSin ? ` Sin foto ${E.productos.fotosSin}: Safety Gate no la dio (${esc(E.productos.fotosFallo || "sin respuesta")}).` : "";
-  return `<div data-f="${[A.length && "alimentarias", E.medicamentos && "medicamentos", S.length && "x"].filter(Boolean).join(" ")}" class="tile cons juntas colsT" style="--i:1"><div class="k">Alertas: alimentos, medicamentos y estafas<em>${cuenta}</em></div>
-    <ul class="cols${cols}" ${t.attr}>${t.items.map(([k, x]) => k === "a" ? filaAlim(x, T.a) : k === "m" ? filaMed(x, T.m) : k === "e" ? filaEstafa(x, T.e) : filaProd(x, T.p)).join("")}</ul>
+  return `<div data-f="${[A.length && "alimentarias", E.medicamentos && "medicamentos", (S.length || VN) && "x"].filter(Boolean).join(" ")}" class="tile cons juntas colsT" style="--i:1"><div class="k">Alertas: alimentos, medicamentos y estafas<em>${cuenta}</em></div>
+    <ul class="cols${cols}" ${t.attr}>${t.items.map(([k, x]) => k === "a" ? filaAlim(x, T.a) : k === "m" ? filaMed(x, T.m) : k === "e" ? filaEstafa(x, T.e) : k === "v" ? filaVectores(x, T.v) : filaProd(x, T.p)).join("")}</ul>
     <p class="nota">Alimentos: si lo tienes en casa, no lo consumas. Medicamentos: mira el lote en la caja y, ante la duda, pregunta en tu farmacia (clase 1, el riesgo más alto). ${S.length ? " Estafas: no abras el enlace del mensaje ni des tus datos." : ""} En cada QR, su ficha oficial.${sinFoto}<span class="sitio-act"></span></p></div>`;
 }
 function pAlertas() {
@@ -6648,7 +6762,7 @@ function pintar() {
   ajustarPie(w);
   vueltaNueva = false;
   ponerActualizado(w);
-  if (esVertical()) alzarGraficos(w);
+  if (esVertical()) { alzarGraficos(w); if (window.compartirTarjeta) botonesCompartir(w); }
   ajustar(w);
   // 4.48: con la letra más grande, si algo no cabe, la misma pantalla (la misma parte de cada lista) otra vez un poco más pequeña, hasta
   // la de siempre: nada cortado
@@ -7155,7 +7269,8 @@ function escalar(e) {
 addEventListener("resize", escalar); escalar();
 if (window.MOVIL) {
   document.documentElement.classList.add("movil");
-  addEventListener("click", e => { const t = e.target.closest && e.target.closest(".tab[data-p]"); if (t) app.ir(t.dataset.p); });
+  addEventListener("click", e => { const t = e.target.closest && e.target.closest(".tab[data-p]"); if (t) app.ir(t.dataset.p);
+    const c = e.target.closest && e.target.closest(".compartir"); if (c && window.compartirTarjeta) window.compartirTarjeta(c.closest(".tile")); });
   addEventListener("scroll", () => { if (esVertical()) app.tecla(); }, {passive: true});
 }
 try { Android.listo(); } catch (e) {}
