@@ -21,6 +21,8 @@
   const sync = u => { try { const x = new XMLHttpRequest(); x.open("GET", u, false); x.send(); return x.status === 200 ? x.responseText : ""; } catch (e) { return ""; } };
   const zoom = () => (window.visualViewport ? visualViewport.scale : 1);
   let etag = null, espera = null, mv = null, ultimo = "";
+  const PROPIOS = "tiempo.movil.ajustes";
+  const propios = () => { try { return JSON.parse(localStorage.getItem(PROPIOS) || "null"); } catch (e) { return null; } };
   try { localStorage.removeItem("tiempo.municipio"); } catch (e) {}   // lo que se eligió con el selector de 4.21
 
   /* ---------- los datos, del servidor de la tele ---------- */
@@ -55,7 +57,9 @@
   }
   window.Android = {
     mapa: () => sync("mapa.txt"),
-    ajustes: () => (NUBE ? "" : sync("ajustes.json")) || "{}",   // las de la tele (aquí no se cambian); en internet, las de siempre
+    // las de la tele (en internet, las de siempre) y, encima, lo que se elija en este dispositivo con ⚙ (4.51: tema y pestañas)
+    ajustes: () => { const base = (NUBE ? "" : sync("ajustes.json")) || "{}", p = propios(); if (!p) return base;
+      try { return JSON.stringify(Object.assign(JSON.parse(base), p)); } catch (e) { return base; } },
     guardarAjustes() {}, menu() {}, pantalla() {}, cambiarSitio() {},
     listo() { pedirDatos(0); },
   };
@@ -113,12 +117,25 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
 #mv .mv-gira{position:absolute;left:0;right:0;text-align:center;font-size:14px;color:#9fb0c4}
 #mv .mv-gira[hidden],#mv .mv-aviso[hidden]{display:none}
 #mv.salva .mv-b,#mv.salva .mv-c,#mv.salva .mv-gira{display:none!important}#mv.vertical .mv-b{display:none}
-@media (hover:hover) and (pointer:fine){#mv.encima .mv-b{opacity:.18}#mv.encima .mv-b:hover,#mv.encima .mv-b:focus-visible{opacity:1}}#mv.vertical .mv-c{font-size:18px;border-radius:12px;opacity:.8}#mv.vertical.bajada .mv-c{opacity:0;pointer-events:none}html.salva,html.salva *{cursor:none!important}`;
+@media (hover:hover) and (pointer:fine){#mv.encima .mv-b{opacity:.18}#mv.encima .mv-b:hover,#mv.encima .mv-b:focus-visible{opacity:1}}#mv.vertical .mv-c{font-size:18px;border-radius:12px;opacity:.8}#mv.vertical.bajada .mv-c,#mv.vertical.bajada .mv-a{opacity:0;pointer-events:none}html.salva,html.salva *{cursor:none!important}
+#mv.salva .mv-a{display:none!important}#mv.zoom .mv-a{opacity:0;pointer-events:none}#mv .mv-a{font-size:20px}#mv.vertical .mv-a{border-radius:12px;opacity:.8}
+#mv .mv-aj{position:fixed;inset:0;background:rgba(5,9,16,.6);display:flex;align-items:center;justify-content:center;padding:16px;pointer-events:auto}
+#mv .mv-aj[hidden]{display:none}#mv .mv-aj-c{width:min(460px,100%);max-height:calc(100% - 16px);overflow:auto;background:#141e2c;border-radius:18px;padding:18px 18px 14px;
+  box-shadow:0 20px 50px -20px #000,inset 0 0 0 1px rgba(255,255,255,.1)}
+#mv .mv-aj h2{font-size:19px;margin:0 0 2px}#mv .mv-aj h3{font-size:15px;margin:16px 0 8px;color:#9fb0c4;text-transform:uppercase;letter-spacing:.08em}
+#mv .mv-aj p{margin:0;color:#9fb0c4;font-size:14px;font-weight:500}#mv .mv-aj button{position:static;pointer-events:auto}
+#mv .mv-aj-t{display:flex;gap:8px}#mv .mv-aj-t button{flex:1;height:42px;border-radius:12px}#mv .mv-aj-t button[aria-pressed="true"]{background:#e8a33d;color:#141e2c}
+#mv .mv-aj-l{list-style:none;margin:0;padding:0;display:grid;gap:6px}#mv .mv-aj-l li{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:12px;background:rgba(255,255,255,.05)}
+#mv .mv-aj-l li.no{opacity:.55}#mv .mv-aj-l label{flex:1;display:flex;align-items:center;gap:10px;font-size:16px;min-height:34px}#mv .mv-aj-l input{width:22px;height:22px;accent-color:#e8a33d}
+#mv .mv-aj-l small{color:#9fb0c4;font-weight:500}#mv .mv-aj-l li button{width:38px;height:34px;border-radius:10px;font-size:15px}
+#mv .mv-aj-b{display:flex;gap:10px;margin-top:16px}#mv .mv-aj-b button{flex:1;height:44px;border-radius:12px}#mv .mv-aj-b .si{background:#e8a33d;color:#141e2c}`;
     document.head.appendChild(st);
     mv = document.createElement("div"); mv.id = "mv";
     mv.innerHTML = `<button class="mv-b mv-izq" type="button" aria-label="Pantalla anterior">◀</button>
       <button class="mv-b mv-der" type="button" aria-label="Pantalla siguiente">▶</button>
       <button class="mv-c" type="button" aria-label="Pantalla completa">⛶</button>
+      <button class="mv-a" type="button" aria-label="Ajustes de este dispositivo: tema y pestañas">⚙</button>
+      <div class="mv-aj" hidden role="dialog" aria-modal="true" aria-label="Ajustes de este dispositivo"><div class="mv-aj-c"></div></div>
       <div class="mv-gira" hidden>Gira el móvil para verla más grande · con dos dedos se amplía</div>
       <div class="mv-aviso">${NUBE ? "Cargando…" : "Conectando con la tele…"}</div>`;
     document.documentElement.appendChild(mv);   // fuera del body (que va escalado): los botones, a su tamaño
@@ -131,6 +148,9 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
       try { if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
             else (de.requestFullscreen || de.webkitRequestFullscreen).call(de); } catch (e) {}
     });
+    mv.querySelector(".mv-a").addEventListener("click", () => ajustes(true));
+    mv.querySelector(".mv-aj").addEventListener("click", e => { if (e.target.classList.contains("mv-aj")) ajustes(false); });
+    if (NUBE && !SALVA) instalable();
     // 4.50: en vertical, ⛶ solo arriba del todo (al bajar taparía lo de la esquina)
     addEventListener("scroll", () => mv.classList.toggle("bajada", scrollY > 40), {passive: true});
     if (window.escalar) escalar();
@@ -145,24 +165,104 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
     mv.classList.remove("lado", "abajo", "encima", "vertical");
     if (vertical) {   // 4.50: la página, una tarjeta debajo de otra: se cambia con las pestañas de abajo o deslizando; ⛶ arriba a la derecha
       mv.classList.add("vertical"); gira.hidden = true;
-      pon(".mv-c", w - 52, 10, 42, 38);
+      pon(".mv-c", w - 52, 10, 42, 38); pon(".mv-a", w - (mv.querySelector(".mv-c") ? 100 : 52), 10, 42, 38);
     } else if (h - ph >= 150) {   // en vertical: debajo
       mv.classList.add("abajo");
       const t = y + ph + 14, al = 56, g = 10, b = (w - 24 - g) / 2;
       pon(".mv-izq", 12, t, b, al); pon(".mv-der", w - 12 - b, t, b, al);
-      pon(".mv-c", w / 2 - 28, t + al + 12, 56, 44);
+      pon(".mv-c", w / 2 - 28, t + al + 12, 56, 44); pon(".mv-a", w / 2 + 36, t + al + 12, 56, 44);
       gira.hidden = false; gira.style.top = (t + al + (mv.querySelector(".mv-c") ? 68 : 14)) + "px";
     } else if (x >= 52) {   // en horizontal, con hueco a los lados
       mv.classList.add("lado");
       const an = Math.min(x - 10, 84);
       pon(".mv-izq", (x - an) / 2, h / 2 - 60, an, 120); pon(".mv-der", w - x + (x - an) / 2, h / 2 - 60, an, 120);
-      pon(".mv-c", w - x + (x - an) / 2, 12, an, 52);
+      pon(".mv-c", w - x + (x - an) / 2, 12, an, 52); pon(".mv-a", w - x + (x - an) / 2, 72, an, 52);
       gira.hidden = true;
     } else {   // sin hueco: encima, en los bordes
       mv.classList.add("encima");
       pon(".mv-izq", 6, h / 2 - 50, 48, 100); pon(".mv-der", w - 54, h / 2 - 50, 48, 100);
-      pon(".mv-c", w - 54, h - 52, 48, 44);
+      pon(".mv-c", w - 54, h - 52, 48, 44); pon(".mv-a", w - 54, h - 104, 48, 44);
       gira.hidden = true;
+    }
+  };
+
+  /* ---------- 4.51 (15 dic 2026, lo pidió Isa: «tema claro u oscuro a mano y elegir qué pestañas salen y en qué orden; cada móvil lo
+     recuerda»): ⚙ abre los ajustes de este dispositivo; se guardan en su navegador (PROPIOS), encima de los de la tele, y no la cambian ---------- */
+  function guardarPropios() {
+    try { localStorage.setItem(PROPIOS, JSON.stringify({orden: AJ.orden, ocultas: AJ.ocultas, ordenV: AJ.ordenV, tema: AJ.tema})); } catch (e) {}
+    if (window.pintar && typeof E !== "undefined" && E) pintar();
+  }
+  function ajustes(abrir) {
+    const caja = mv.querySelector(".mv-aj");
+    if (!abrir) { caja.hidden = true; return; }
+    if (!window.app || typeof AJ === "undefined") return;
+    app.tecla();
+    const hay = (() => { try { return paginasHay(); } catch (e) { return []; } })(), orden = ordenPantallas();
+    const tema = [[null, "Automático"], ["claro", "Claro"], ["oscuro", "Oscuro"]].map(([v, n]) => `<button type="button" data-tema="${v || ""}" aria-pressed="${AJ.tema === v}">${n}</button>`).join("");
+    const filas = orden.filter(p => TITULOS[p]).map((p, i) => `<li class="${hay.includes(p) ? "" : "no"}"><label><input type="checkbox" data-p="${p}"${AJ.ocultas.includes(p) ? "" : " checked"}>
+      <span>${TITULOS[p]}${hay.includes(p) ? "" : " <small>(ahora sin datos)</small>"}</span></label>
+      <button type="button" data-sube="${i}" aria-label="Subir ${TITULOS[p]}"${i ? "" : " disabled"}>▲</button><button type="button" data-baja="${i}" aria-label="Bajar ${TITULOS[p]}">▼</button></li>`).join("");
+    caja.firstElementChild.innerHTML = `<h2>Ajustes de este dispositivo</h2><p>Se guardan solo aquí: la tele no cambia.</p>
+      <h3>Tema</h3><div class="mv-aj-t">${tema}</div><h3>Pestañas y su orden</h3><ul class="mv-aj-l">${filas}</ul>
+      <div class="mv-aj-b"><button type="button" class="vuelve">Como la tele</button><button type="button" class="si">Listo</button></div>`;
+    caja.hidden = false;
+    const c = caja.firstElementChild;
+    c.querySelectorAll("[data-tema]").forEach(b => b.onclick = () => { AJ.tema = b.dataset.tema || null; guardarPropios(); ajustes(true); });
+    c.querySelectorAll("input[data-p]").forEach(x => x.onchange = () => {
+      AJ.ocultas = x.checked ? AJ.ocultas.filter(p => p !== x.dataset.p) : AJ.ocultas.concat(x.dataset.p); guardarPropios(); });
+    const mueve = (i, d) => { const o = ordenPantallas().filter(p => TITULOS[p]), j = i + d; if (j < 0 || j >= o.length) return;
+      [o[i], o[j]] = [o[j], o[i]]; AJ.orden = o; AJ.ordenV = ORDEN_V; guardarPropios(); ajustes(true); };
+    c.querySelectorAll("[data-sube]").forEach(b => b.onclick = () => mueve(+b.dataset.sube, -1));
+    c.querySelectorAll("[data-baja]").forEach(b => b.onclick = () => mueve(+b.dataset.baja, 1));
+    c.querySelector(".vuelve").onclick = () => { try { localStorage.removeItem(PROPIOS); } catch (e) {} AJ = leerAjustes(); if (window.pintar) pintar(); ajustes(true); };
+    c.querySelector(".si").onclick = () => ajustes(false);
+  }
+
+  /* ---------- 4.51 (lo pidió Isa: «instalarla como una app: con su icono, a pantalla completa y con los últimos datos aunque no haya
+     conexión»): en internet (https), el manifiesto, el icono y el service worker (sw.js: la página y el último datos.json, sin conexión).
+     La de la tele (http en casa) no puede: los navegadores solo lo dejan con https ---------- */
+  function instalable() {
+    const pon = (tag, at) => { const e = document.createElement(tag); Object.entries(at).forEach(([k, v]) => e.setAttribute(k, v)); document.head.appendChild(e); };
+    pon("link", {rel: "manifest", href: "manifest.webmanifest"});
+    pon("link", {rel: "apple-touch-icon", href: "icono-192.png"});
+    pon("meta", {name: "theme-color", content: "#0f1a2a"});
+    pon("meta", {name: "apple-mobile-web-app-capable", content: "yes"});
+    if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+
+  /* ---------- 4.51 (lo pidió Isa: «botón de compartir en cada tarjeta: la manda como imagen por WhatsApp o por correo»): la tarjeta, como
+     imagen (html-to-image, de cdnjs: lo dibuja el propio navegador, solo al usarlo); se comparte con lo que tenga el móvil o, si no se puede, se descarga ---------- */
+  let h2i = null;
+  const cargarH2i = () => h2i || (h2i = new Promise((ok, mal) => {
+    const sc = document.createElement("script");
+    sc.src = "https://cdnjs.cloudflare.com/ajax/libs/html-to-image/1.11.11/html-to-image.min.js";
+    sc.onload = () => ok(window.htmlToImage); sc.onerror = () => { h2i = null; mal(new Error("sin conexión")); };
+    document.head.appendChild(sc);
+  }));
+  const tituloDe = t => { const k = t.querySelector(".k"); return (k ? [...k.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(" ") : "").replace(/\s+/g, " ").trim() || "Tiempo y Radar"; };
+  window.compartirTarjeta = async function (t) {
+    if (!t) return;
+    if (window.app) app.tecla();
+    const titulo = tituloDe(t), lugar = (typeof E !== "undefined" && E && E.lugar && E.lugar.nombre) || "";
+    try {
+      aviso("Preparando la imagen…");
+      const h = await cargarH2i();
+      const fondo = getComputedStyle(document.body).getPropertyValue("--bg").trim() || "#0f1a2a";
+      // la tarjeta entera (también lo que se desplaza a lo ancho), sin el botón ni el sitio de debajo, y sin animaciones
+      const an = Math.max(t.scrollWidth, t.clientWidth), al = t.scrollHeight - 48;
+      const lienzo = await h.toCanvas(t, {backgroundColor: fondo, pixelRatio: Math.min(2, 1600 / an), width: an, height: al, cacheBust: false,
+        filter: e => !(e.classList && e.classList.contains("compartir")),
+        style: {overflow: "visible", width: an + "px", height: al + "px", paddingBottom: "40px", margin: "0", animation: "none", transition: "none", zoom: "1"}});
+      const blob = await new Promise(ok => lienzo.toBlob(ok, "image/png"));
+      const nombre = `${lugar} ${titulo}`.trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\w]+/g, "-").replace(/^-|-$/g, "").toLowerCase().slice(0, 60) + ".png";
+      const f = new File([blob], nombre, {type: "image/png"});
+      aviso(null);
+      if (navigator.canShare && navigator.canShare({files: [f]})) await navigator.share({files: [f], title: titulo, text: `${titulo}${lugar ? " · " + lugar : ""}${NUBE ? " · " + location.href.split(/[?#]/)[0] : ""}`});
+      else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nombre; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000); }
+      window.ultimaCompartida = {nombre, ancho: lienzo.width, alto: lienzo.height};   // para las pruebas
+    } catch (e) {
+      if (e && e.name === "AbortError") { aviso(null); return; }
+      aviso("No se ha podido preparar la imagen" + (e && e.message === "sin conexión" ? " (sin conexión)" : "")); setTimeout(() => aviso(null), 3000);
     }
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", crear); else crear();
