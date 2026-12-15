@@ -312,18 +312,11 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
- "sorteosBuscado": "2026-12-14",
- "actualizado": "2026-12-14T06:24+01:00",
+ "sorteosBuscado": "2026-12-15",
+ "actualizado": "2026-12-15T06:15+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
-   {
-    "fecha": "2026-12-14",
-    "tipo": "meteoros",
-    "titulo": "Máximo de las Gemínidas",
-    "detalle": "Hasta 150 meteoros por hora en condiciones ideales · visibles del 4 dic al 20 dic · fecha aproximada (OAN)",
-    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
-   },
    {
     "fecha": "2026-12-21",
     "hora": "21:50",
@@ -812,19 +805,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-14",
-  "nombre": "Potaje de acelgas",
+  "fecha": "2026-12-15",
+  "nombre": "Sopa de ajo",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
    "wind": "light wind",
-   "sky": "Despejado"
+   "sky": "Nubes altas"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-08",
-    "nombre": "Crema de calabaza"
-   },
    {
     "fecha": "2026-12-09",
     "nombre": "Olla de trigo"
@@ -848,12 +837,46 @@
    {
     "fecha": "2026-12-14",
     "nombre": "Potaje de acelgas"
+   },
+   {
+    "fecha": "2026-12-15",
+    "nombre": "Sopa de ajo"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/240/26": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/240/27": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/240/28": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/240/29": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/240/30": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/240/31": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
    "https://www.juntadeandalucia.es/boja/2026/238/25": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -1040,26 +1063,6 @@
    }
   },
   "ofertas": {
-   "700555": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Profesor/a de inglés",
-    "entidad": "Servicio Andaluz de Empleo",
-    "hasta": "2026-12-16",
-    "nivel": "grado",
-    "experiencia": 0.04,
-    "colectivo": "general"
-   },
-   "700561": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
-    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2027-01-07",
-    "nivel": "grado",
-    "experiencia": 0.95,
-    "colectivo": "general"
-   },
    "700474": {
     "zona": false,
     "zv": 4,
@@ -1080,13 +1083,33 @@
     "experiencia": 0.06,
     "colectivo": "general"
    },
-   "700552": {
+   "700555": {
     "zona": false,
     "zv": 4,
-    "puesto": "Auxiliar Medio Natural Biodiversidad",
-    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
-    "hasta": "2026-12-14",
-    "nivel": "eso",
+    "puesto": "Profesor/a de inglés",
+    "entidad": "Servicio Andaluz de Empleo",
+    "hasta": "2026-12-16",
+    "nivel": "grado",
+    "experiencia": 0.04,
+    "colectivo": "general"
+   },
+   "700561": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.95,
+    "colectivo": "general"
+   },
+   "698386": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Jefatura de Sección de Parque Público de Vivienda en la Dirección Provincial de Málaga",
+    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
+    "hasta": "2026-12-21",
+    "nivel": "grado",
     "experiencia": 0.04,
     "colectivo": "general"
    },
@@ -1104,16 +1127,6 @@
     "zona": false,
     "zv": 4,
     "puesto": "Jefatura de Equipo de Supervisión Técnica de Gerencia en Servicios Centrales",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2026-12-21",
-    "nivel": "grado",
-    "experiencia": 0.04,
-    "colectivo": "general"
-   },
-   "698386": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Jefatura de Sección de Parque Público de Vivienda en la Dirección Provincial de Málaga",
     "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
     "hasta": "2026-12-21",
     "nivel": "grado",
@@ -1152,30 +1165,6 @@
    }
   },
   "sae": {
-   "01-2026-52234": {
-    "nivel": "no_consta",
-    "entidad": "junta",
-    "colectivo": "general",
-    "experiencia": 0.09
-   },
-   "01-2026-54559": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "programa_empleo",
-    "experiencia": 0.09
-   },
-   "01-2026-54773": {
-    "nivel": "no_consta",
-    "entidad": "junta",
-    "colectivo": "general",
-    "experiencia": 0.09
-   },
-   "01-2026-55133": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
    "01-2026-55359": {
     "nivel": "grado",
     "entidad": "otra",
@@ -1212,6 +1201,12 @@
     "colectivo": "general",
     "experiencia": 0.13
    },
+   "01-2026-55629": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.07
+   },
    "01-2026-55111": {
     "nivel": "no_consta",
     "entidad": "otra",
@@ -1220,10 +1215,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-14"
+  "fecha": "2026-12-15"
  },
  "fap": {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "novedades": [],
   "juzgados": {
    "0ce7309bb0cf": {
@@ -4122,32 +4117,6 @@
     "km": 50
    },
    {
-    "id": "409",
-    "codigo": "COMT09",
-    "nombre": "Psicología aplicada a las ventas",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-15",
-    "horas": 40,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "tarde",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
-    "id": "408",
-    "codigo": "COMT09",
-    "nombre": "Psicología aplicada a las ventas",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-15",
-    "horas": 40,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
     "id": "548",
     "codigo": "ADGD359PO",
     "nombre": "Lean manufacturing",
@@ -4222,19 +4191,6 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "día completo",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
-    "id": "407",
-    "codigo": "INAD0001",
-    "nombre": "Manipulación en crudo y conservación de alimentos",
-    "fin": "2026-12-18",
-    "inicio": "2027-01-18",
-    "horas": 125,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
     "municipio": "Almería",
     "km": 50
    },
@@ -4473,6 +4429,45 @@
     "km": 50
    },
    {
+    "id": "409",
+    "codigo": "COMT09",
+    "nombre": "Psicología aplicada a las ventas",
+    "fin": "2027-01-15",
+    "inicio": "2027-02-16",
+    "horas": 40,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "tarde",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "408",
+    "codigo": "COMT09",
+    "nombre": "Psicología aplicada a las ventas",
+    "fin": "2027-01-15",
+    "inicio": "2027-02-16",
+    "horas": 40,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "407",
+    "codigo": "INAD0001",
+    "nombre": "Manipulación en crudo y conservación de alimentos",
+    "fin": "2027-01-18",
+    "inicio": "2027-02-18",
+    "horas": 125,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
     "id": "539",
     "codigo": "COML008PO",
     "nombre": "Gestión básica del almacén",
@@ -4564,61 +4559,6 @@
    }
   ],
   "linea": [
-   {
-    "id": "2936",
-    "codigo": "MF0950",
-    "nombre": "Construcción de páginas WEB",
-    "fin": "2026-12-14",
-    "inicio": "2027-01-11",
-    "horas": 210,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2818",
-    "codigo": "MF0973",
-    "nombre": "Grabación de datos",
-    "fin": "2026-12-14",
-    "inicio": "2027-01-12",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "día completo"
-   },
-   {
-    "id": "2865",
-    "codigo": "MF0249",
-    "nombre": "Higiene y atención sanitaria domiciliaria",
-    "fin": "2026-12-14",
-    "inicio": "2027-01-12",
-    "horas": 170,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2376",
-    "codigo": "MF0972",
-    "nombre": "Limpieza, tratamiento y mantenimiento de suelos, paredes y techos en edificios y locales",
-    "fin": "2026-12-14",
-    "inicio": "2027-01-11",
-    "horas": 30,
-    "para": "desempleadas",
-    "modalidad": "en línea",
-    "horario": "mañana"
-   },
-   {
-    "id": "2372",
-    "codigo": "MF0240",
-    "nombre": "Operaciones auxiliares a la venta.",
-    "fin": "2026-12-14",
-    "inicio": "2027-01-11",
-    "horas": 140,
-    "para": "desempleadas",
-    "modalidad": "en línea",
-    "horario": "mañana"
-   },
    {
     "id": "2898",
     "codigo": "MF0979",
@@ -4734,7 +4674,7 @@
     "codigo": "MF0981",
     "nombre": "Registros contables",
     "fin": "2026-12-17",
-    "inicio": "2026-12-18",
+    "inicio": "2026-12-29",
     "horas": 120,
     "para": "ocupadas",
     "modalidad": "en línea",
@@ -4796,7 +4736,7 @@
     "horario": "día completo"
    },
    {
-    "id": "87",
+    "id": "76",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4807,7 +4747,7 @@
     "horario": "día completo"
    },
    {
-    "id": "76",
+    "id": "87",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4950,12 +4890,34 @@
     "horario": "tarde"
    },
    {
+    "id": "2923",
+    "codigo": "MF0531",
+    "nombre": "Instalación de jardines y zonas verdes",
+    "fin": "2026-12-23",
+    "inicio": "2027-01-28",
+    "horas": 150,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
     "id": "2829",
     "codigo": "MF1328",
     "nombre": "Manipulación y movimientos con transpalés y carretillas de mano",
     "fin": "2026-12-23",
     "inicio": "2027-03-12",
     "horas": 50,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
+    "id": "2924",
+    "codigo": "MF0532",
+    "nombre": "Mantenimiento y mejora de jardines y zonas verdes",
+    "fin": "2026-12-23",
+    "inicio": "2027-01-28",
+    "horas": 120,
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "tarde"
@@ -5003,12 +4965,45 @@
     "para": "desempleadas",
     "modalidad": "en línea",
     "horario": "tarde"
+   },
+   {
+    "id": "2378",
+    "codigo": "MF1088",
+    "nombre": "Técnicas y procedimientos de limpieza con utilización de maquinaria",
+    "fin": "2026-12-28",
+    "inicio": "2027-01-25",
+    "horas": 60,
+    "para": "desempleadas",
+    "modalidad": "en línea",
+    "horario": "mañana"
+   },
+   {
+    "id": "2882",
+    "codigo": "MF1001",
+    "nombre": "Gestión de la fuerza de ventas y equipos de comerciales",
+    "fin": "2026-12-30",
+    "inicio": "2027-01-19",
+    "horas": 90,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
+    "id": "2881",
+    "codigo": "MF1000",
+    "nombre": "Organización comercial",
+    "fin": "2026-12-30",
+    "inicio": "2027-01-19",
+    "horas": 120,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
    }
   ],
-  "lineaTotal": 89,
+  "lineaTotal": 88,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-14"
+  "dia": "2026-12-15"
  },
  "polen": {
   "estacion": "Almería",
@@ -5237,7 +5232,7 @@
     ]
    }
   ],
-  "dias": 390,
+  "dias": 389,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -5250,6 +5245,16 @@
     "hora": "00:00",
     "municipio": "Almería",
     "enlace": "https://www.turismodealmeria.org/evento/navidad-en-familia-visitas-teatralizadas-talleres-y-quedada-de-elfos/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
+    "titulo": "Cine palestino en la Villaespesa: «El maestro», de Farah Nabulsi",
+    "inicio": "2026-12-16",
+    "hora": "18:00",
+    "lugar": "Biblioteca Pública Francisco Villaespesa",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/cine-palestino-en-la-villaespesa-el-maestro-de-farah-nabulsi/",
     "fuente": "Turismo de Almería",
     "gratis": true
    },
@@ -5274,6 +5279,47 @@
     "gratis": true
    },
    {
+    "titulo": "Sweet & Salted Market: tartas de queso y croquetas en el Parque Nicolás Salmerón",
+    "inicio": "2026-12-18",
+    "fin": "2027-01-05",
+    "hora": "00:00",
+    "lugar": "Parque Nicolás Salmerón",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/sweet-salted-market-tartas-de-queso-y-croquetas-en-el-parque-nicolas-salmeron/",
+    "fuente": "Turismo de Almería",
+    "aireLibre": true
+   },
+   {
+    "titulo": "El Fotógrafo de la Navidad en el Mirador de la Rambla – Navidad en Familia",
+    "inicio": "2026-12-19",
+    "hora": "12:00",
+    "lugar": "Mirador de la Rambla",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/el-fotografo-de-la-navidad-en-el-mirador-de-la-rambla-navidad-en-familia/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
+    "titulo": "Taller familiar «La Navidad de Siempre» en la Plaza Careaga – Navidad en Familia",
+    "inicio": "2026-12-20",
+    "hora": "12:00",
+    "lugar": "Plaza Careaga, Almería",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/taller-familiar-la-navidad-de-siempre-en-la-plaza-careaga-navidad-en-familia/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
+    "titulo": "Visita teatralizada «La Navidad de Siempre» – Navidad en Familia",
+    "inicio": "2026-12-20",
+    "hora": "19:00",
+    "lugar": "Plaza de la Constitución (Plaza Vieja)",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/visita-teatralizada-la-navidad-de-siempre-navidad-en-familia/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
     "titulo": "Sendero Urbano en Malaga Iluminada",
     "inicio": "2026-12-20",
     "lugar": "salida desde Cruz Roja Adra",
@@ -5286,6 +5332,57 @@
     "detalle": "10 km · Todo el día · dificultad baja · desde 12 años",
     "senderismo": true,
     "inscripcion": "inscripción: 677 942 005 (Juventud)"
+   },
+   {
+    "titulo": "Filmoteca de Andalucía en la Villaespesa: «Her»",
+    "inicio": "2026-12-21",
+    "hora": "19:00",
+    "lugar": "Biblioteca Pública Francisco Villaespesa",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/filmoteca-de-andalucia-en-la-villaespesa-her/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
+    "titulo": "Taller familiar «Gincana Navideña» en la Plaza de la Constitución – Navidad en Familia",
+    "inicio": "2026-12-27",
+    "hora": "12:00",
+    "lugar": "Plaza de la Constitución (Plaza Vieja)",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/taller-familiar-gincana-navidena-en-la-plaza-de-la-constitucion-navidad-en-familia/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
+    "titulo": "El Fotógrafo de la Navidad en la Puerta de Purchena – Navidad en Familia",
+    "inicio": "2027-01-02",
+    "hora": "12:00",
+    "lugar": "Puerta de Purchena",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/el-fotografo-de-la-navidad-en-la-puerta-de-purchena-navidad-en-familia/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
+   },
+   {
+    "titulo": "Taller familiar «Photocall Navideño» en el Paseo de la Fama – Navidad en Familia",
+    "inicio": "2027-01-03",
+    "hora": "12:00",
+    "lugar": "Paseo de la Fama",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/taller-familiar-photocall-navideno-en-el-paseo-de-la-fama-navidad-en-familia/",
+    "fuente": "Turismo de Almería",
+    "gratis": true,
+    "aireLibre": true
+   },
+   {
+    "titulo": "Visita teatralizada «Emisarios de los Reyes Magos» – Navidad en Familia",
+    "inicio": "2027-01-03",
+    "hora": "19:00",
+    "lugar": "Alcazaba de Almería",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/visita-teatralizada-emisarios-de-los-reyes-magos-navidad-en-familia/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
    },
    {
     "titulo": "Scape Room Parque Geominero del Cerro del Toro, Motril",
@@ -5323,6 +5420,20 @@
     "detalle": "12 km · 4 h · dificultad baja · desnivel 176 m · desde 12 años",
     "senderismo": true,
     "inscripcion": "inscripción: 677 942 005 (Juventud)"
+   },
+   {
+    "titulo": "Fin de Semana en la Estaciónde Esquí de Sierra Nevada",
+    "inicio": "2027-01-29",
+    "lugar": "",
+    "enlace": "https://www.adra.es/documents/20122/1266013/Adra+en+la+senda+2026-2027.pdf/10bb8dd4-e94a-10ee-06aa-d364c7e1f254?t=1791286633887",
+    "fuente": "Ayuntamiento de Adra (Adra en la Senda)",
+    "aireLibre": true,
+    "programa": "Adra en la Senda",
+    "fin": "2027-01-31",
+    "hora": "salida a las 16:00",
+    "precio": "por confirmar",
+    "detalle": "desde 6 años",
+    "inscripcion": "inscripción: 677 942 005 (Juventud)"
    }
   ],
   "fuentes": [
@@ -5330,7 +5441,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-13"
+  "dia": "2026-12-15"
  },
  "sasOfertas": {
   "lista": [
@@ -5738,8 +5849,16 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "peliculas": [
+   {
+    "titulo": "Dune: Parte tres",
+    "horas": [
+     "19:00",
+     "19:15"
+    ],
+    "version": "Versión doblada"
+   },
    {
     "titulo": "Charlie, el Superperro",
     "horas": [
@@ -5753,8 +5872,7 @@
     "titulo": "Gurú",
     "horas": [
      "18:00",
-     "20:20",
-     "22:40"
+     "20:20"
     ],
     "version": "Versión doblada"
    },
@@ -5762,10 +5880,7 @@
     "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
     "horas": [
      "16:00",
-     "17:30",
-     "19:00",
-     "20:45",
-     "22:00"
+     "17:30"
     ],
     "version": "Versión doblada"
    },
@@ -5805,36 +5920,6 @@
      "19:00"
     ],
     "version": "Versión doblada"
-   },
-   {
-    "titulo": "The Holiday (Vacaciones)",
-    "horas": [
-     "19:00",
-     "21:45"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Noche de paz 2",
-    "horas": [
-     "20:30",
-     "22:35"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Burundanga",
-    "horas": [
-     "21:30"
-    ],
-    "version": "Versión doblada"
-   },
-   {
-    "titulo": "Scrooge y los fantasmas de la Navidad",
-    "horas": [
-     "21:45"
-    ],
-    "version": "Versión doblada"
    }
   ],
   "fuente": "Sensacine",
@@ -5872,6 +5957,15 @@
     "fuente": "Motril Turismo"
    },
    {
+    "titulo": "III Navituba Almería",
+    "fecha": "2026-12-17",
+    "tipo": "Espectáculo",
+    "lugar": "Rambla Federico García Lorca (Frente al I.E.S. Celia Viñas)",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/iii-navituba-almeria/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "Navidad 2026",
     "fecha": "2026-12-17",
     "tipo": "Espectáculo",
@@ -5899,14 +5993,15 @@
     "fuente": "Ayuntamiento de Roquetas de Mar"
    },
    {
-    "titulo": "Línea 16",
+    "titulo": "Concierto melaza en navidad",
     "fecha": "2026-12-18",
-    "tipo": "Espectáculo",
+    "tipo": "Concierto",
     "hora": "20:00",
-    "lugar": "Escuela de Teatro y Cine ARTENVACÍO",
-    "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/linea-16/",
-    "fuente": "Turismo de Almería"
+    "lugar": "Teatro Calderón de la Barca",
+    "municipio": "Motril",
+    "precio": "8.00€",
+    "enlace": "https://motrilturismo.com/es/agenda/concierto-melaza-navidad",
+    "fuente": "Motril Turismo"
    },
    {
     "titulo": "Víctor Manuel: Solo a solas conmigo",
@@ -5917,6 +6012,16 @@
     "municipio": "Almería",
     "precio": "60 €",
     "enlace": "https://www.turismodealmeria.org/evento/victor-manuel-solo-a-solas-conmigo/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Línea 16",
+    "fecha": "2026-12-18",
+    "tipo": "Espectáculo",
+    "hora": "21:00",
+    "lugar": "Escuela de Teatro y Cine ARTENVACÍO",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/linea-16/",
     "fuente": "Turismo de Almería"
    },
    {
@@ -5958,6 +6063,27 @@
     "fuente": "Ayuntamiento de El Ejido"
    },
    {
+    "titulo": "OCAL: Concierto Extraordinario de Navidad «De Cisnes y Soldaditos»",
+    "fecha": "2026-12-19",
+    "tipo": "Concierto",
+    "hora": "19:00",
+    "lugar": "Auditorio Municipal Maestro Padilla",
+    "municipio": "Almería",
+    "precio": "12 €",
+    "enlace": "https://www.turismodealmeria.org/evento/ocal-concierto-extraordinario-de-navidad-de-cisnes-y-soldaditos/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Zambomba Flamenca en La Canastera Tablao Flamenco",
+    "fecha": "2026-12-19",
+    "tipo": "Flamenco",
+    "hora": "20:30",
+    "lugar": "La Canastera - Tablao flamenco",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/zambomba-flamenca-en-la-canastera-tablao-flamenco/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "El Banco con Orgullo",
     "fecha": "2026-12-20",
     "tipo": "Espectáculo",
@@ -5976,6 +6102,16 @@
     "municipio": "El Ejido",
     "enlace": "https://cultura.elejido.es/?ai1ec_event=toni-bright-magia-de-la-mente-creer-es-poder-domingo-20-de-diciembre-auditorio-1830-h",
     "fuente": "Ayuntamiento de El Ejido"
+   },
+   {
+    "titulo": "«El banco con orgullo», teatro de improvisación en la Sala EMMA",
+    "fecha": "2026-12-20",
+    "tipo": "Teatro",
+    "hora": "19:00",
+    "lugar": "Sala emma",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/el-banco-con-orgullo-teatro-de-improvisacion-en-la-sala-emma/",
+    "fuente": "Turismo de Almería"
    },
    {
     "titulo": "Concierto Especial de Navidad «Raíz», de la Agrupación Musical San Indalecio",
@@ -6006,6 +6142,17 @@
     "lugar": "Puerta de Purchena",
     "municipio": "Almería",
     "enlace": "https://www.turismodealmeria.org/evento/quedada-de-elfos-fiesta-del-elfo-en-la-puerta-de-purchena/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Concierto «Del Andarax al Danubio», a beneficio de ARGAR",
+    "fecha": "2026-12-23",
+    "tipo": "Concierto",
+    "hora": "20:00",
+    "lugar": "Auditorio Municipal Maestro Padilla",
+    "municipio": "Almería",
+    "precio": "5 €",
+    "enlace": "https://www.turismodealmeria.org/evento/concierto-del-andarax-al-danubio-a-beneficio-de-argar/",
     "fuente": "Turismo de Almería"
    },
    {
@@ -6055,6 +6202,26 @@
     "municipio": "Roquetas de Mar",
     "enlace": "https://farocultural.roquetasdemar.es/actividad/1805/info-actividad",
     "fuente": "Ayuntamiento de Roquetas de Mar"
+   },
+   {
+    "titulo": "El Circo del Aire en Navidad",
+    "fecha": "2026-12-26",
+    "tipo": "Teatro",
+    "hora": "19:00",
+    "lugar": "Teatro Apolo",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/el-circo-del-aire-en-navidad/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Especial Noche de Flamenco y Villancicos en La Canastera",
+    "fecha": "2026-12-26",
+    "tipo": "Flamenco",
+    "hora": "19:00",
+    "lugar": "La Canastera - Tablao flamenco",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/especial-noche-de-flamenco-y-villancicos-en-la-canastera/",
+    "fuente": "Turismo de Almería"
    },
    {
     "titulo": "Diego El Cigala: Aurora",
@@ -6257,6 +6424,16 @@
     "fuente": "Turismo de Almería"
    },
    {
+    "titulo": "Juanjo García: «¿Seguro que es esta la vida que quieres?» – El Despertador",
+    "fecha": "2027-01-22",
+    "tipo": "Espectáculo",
+    "hora": "18:30",
+    "lugar": "Sala emma",
+    "municipio": "Almería",
+    "enlace": "https://www.turismodealmeria.org/evento/juanjo-garcia-seguro-que-es-esta-la-vida-que-quieres-el-despertador/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "Festival de tributos XXL: Grunge is not dead",
     "fecha": "2027-01-23",
     "tipo": "Concierto",
@@ -6363,6 +6540,17 @@
     "fuente": "Turismo de Almería"
    },
    {
+    "titulo": "«A Galletazos», de Ismael Galletero",
+    "fecha": "2027-02-05",
+    "tipo": "Espectáculo",
+    "hora": "20:30",
+    "lugar": "Sala emma",
+    "municipio": "Almería",
+    "precio": "12 €",
+    "enlace": "https://www.turismodealmeria.org/evento/a-galletazos-de-ismael-galletero/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "We Love Queen",
     "fecha": "2027-02-06",
     "tipo": "Concierto",
@@ -6410,6 +6598,6 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-14"
+  "dia": "2026-12-15"
  }
 }
