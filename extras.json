@@ -68,57 +68,57 @@
    "vuelos": [
     {
      "destino": "Madrid",
-     "ida": "2027-01-14",
-     "vuelta": "2027-01-18",
-     "precio": 66,
+     "ida": "2027-01-11",
+     "vuelta": "2027-01-14",
+     "precio": 57,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/nthh7bhs5f"
+     "enlace": "https://kiwi.com/u/kwqv9rwv8p"
     },
     {
      "destino": "Bucarest",
      "ida": "2027-01-13",
      "vuelta": "2027-01-18",
-     "precio": 76,
+     "precio": 65,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/k7wf22b4jd"
-    },
-    {
-     "destino": "Sevilla",
-     "ida": "2027-01-08",
-     "vuelta": "2027-01-11",
-     "precio": 117,
-     "compania": "Iberia",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/75qf9rws4c"
+     "enlace": "https://kiwi.com/u/cv7nv8ssb2"
     },
     {
      "destino": "Barcelona",
      "ida": "2027-01-15",
      "vuelta": "2027-01-20",
-     "precio": 119,
+     "precio": 108,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/937ffhqfxh"
+     "enlace": "https://kiwi.com/u/8rk6hg4zs6"
+    },
+    {
+     "destino": "Sevilla",
+     "ida": "2027-01-11",
+     "vuelta": "2027-01-15",
+     "precio": 117,
+     "compania": "Iberia",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/pcp73yjztd"
     },
     {
      "destino": "Liverpool",
      "ida": "2026-12-22",
      "vuelta": "2026-12-26",
-     "precio": 124,
+     "precio": 131,
      "compania": "easyJet",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/7sdhu94qvy"
+     "enlace": "https://kiwi.com/u/cun9dq2tbk"
     },
     {
      "destino": "Melilla",
-     "ida": "2027-01-12",
-     "vuelta": "2027-01-16",
+     "ida": "2027-01-13",
+     "vuelta": "2027-01-18",
      "precio": 141,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/38w9ps4dhn"
+     "enlace": "https://kiwi.com/u/9p2ckuxsuv"
     }
    ]
   },
@@ -127,59 +127,60 @@
    "codigo": "GRX",
    "vuelos": [
     {
-     "destino": "Asturias",
-     "ida": "2027-01-18",
-     "vuelta": "2027-01-22",
-     "precio": 50,
-     "compania": "Volotea",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/u3jz5u3tqr"
-    },
-    {
      "destino": "Santander",
-     "ida": "2027-01-08",
-     "vuelta": "2027-01-11",
+     "ida": "2027-01-11",
+     "vuelta": "2027-01-15",
      "precio": 50,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/s66kxwq3vf"
+     "enlace": "https://kiwi.com/u/k2hv47kdss"
     },
     {
      "destino": "Londres",
      "ida": "2027-01-12",
      "vuelta": "2027-01-16",
-     "precio": 59,
+     "precio": 51,
      "compania": "Wizz Air",
      "escalas": "directo",
      "nota": "Luton",
-     "enlace": "https://kiwi.com/u/43y8zxn8pr"
+     "enlace": "https://kiwi.com/u/7gcwpvfhs9"
     },
     {
      "destino": "Madrid",
      "ida": "2026-12-31",
-     "vuelta": "2027-01-05",
-     "precio": 61,
-     "compania": "Volotea",
+     "vuelta": "2027-01-04",
+     "precio": 54,
+     "compania": "Iberia / Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/td7c9qduqh"
+     "enlace": "https://kiwi.com/u/vd29n6jc7u"
     },
     {
-     "destino": "Barcelona",
-     "ida": "2027-01-13",
-     "vuelta": "2027-01-18",
-     "precio": 66,
-     "compania": "Vueling",
+     "destino": "Asturias",
+     "ida": "2027-01-18",
+     "vuelta": "2027-01-22",
+     "precio": 54,
+     "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/qs87wgstw3"
+     "enlace": "https://kiwi.com/u/ujqhc5ktju"
     },
     {
      "destino": "Bilbao",
      "ida": "2027-01-14",
      "vuelta": "2027-01-17",
-     "precio": 66,
+     "precio": 68,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/vub4fuxmpk"
+     "enlace": "https://kiwi.com/u/9sfnkwy3f5"
+    },
+    {
+     "destino": "Tenerife",
+     "ida": "2027-01-19",
+     "vuelta": "2027-01-21",
+     "precio": 68,
+     "compania": "Vueling",
+     "escalas": "directo",
+     "nota": "Tenerife Norte",
+     "enlace": "https://kiwi.com/u/bmwcp9qbj9"
     }
    ]
   },
@@ -189,30 +190,40 @@
    "vuelos": [
     {
      "destino": "Bilbao",
-     "ida": "2027-01-14",
+     "ida": "2027-01-16",
      "vuelta": "2027-01-19",
-     "precio": 29,
+     "precio": 25,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/ckcyyf7x2z"
+     "enlace": "https://kiwi.com/u/g64cjpj69f"
     },
     {
      "destino": "Palma de Mallorca",
      "ida": "2027-01-01",
-     "vuelta": "2027-01-05",
-     "precio": 39,
-     "compania": "Ryanair / Vueling",
+     "vuelta": "2027-01-06",
+     "precio": 32,
+     "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/6rsd8sw2sc"
+     "enlace": "https://kiwi.com/u/j6ru973upm"
     },
     {
      "destino": "Santiago de Compostela",
      "ida": "2027-01-13",
-     "vuelta": "2027-01-18",
-     "precio": 39,
+     "vuelta": "2027-01-17",
+     "precio": 36,
      "compania": "Vueling / Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/by884kdpgq"
+     "enlace": "https://kiwi.com/u/w7tw59577z"
+    },
+    {
+     "destino": "Roma",
+     "ida": "2027-01-13",
+     "vuelta": "2027-01-16",
+     "precio": 39,
+     "compania": "Wizz Air / Ryanair",
+     "escalas": "directo",
+     "nota": "Fiumicino",
+     "enlace": "https://kiwi.com/u/t4c6f59qvc"
     },
     {
      "destino": "Valencia",
@@ -221,26 +232,17 @@
      "precio": 41,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/6kj62ucvwy"
+     "enlace": "https://kiwi.com/u/33cwy6zd38"
     },
     {
-     "destino": "Roma",
-     "ida": "2027-01-13",
+     "destino": "Milán",
+     "ida": "2027-01-14",
      "vuelta": "2027-01-16",
-     "precio": 41,
+     "precio": 42,
      "compania": "Wizz Air / Ryanair",
      "escalas": "directo",
-     "nota": "Fiumicino",
-     "enlace": "https://kiwi.com/u/r625zdr3cm"
-    },
-    {
-     "destino": "Lisboa",
-     "ida": "2027-01-11",
-     "vuelta": "2027-01-16",
-     "precio": 43,
-     "compania": "Ryanair",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/2hf2cvh7cd"
+     "nota": "Malpensa",
+     "enlace": "https://kiwi.com/u/vgvru7rbdt"
     }
    ]
   },
@@ -252,10 +254,10 @@
      "destino": "Barcelona",
      "ida": "2027-01-18",
      "vuelta": "2027-01-22",
-     "precio": 52,
+     "precio": 45,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/6b4bf32h9w"
+     "enlace": "https://kiwi.com/u/93wtpcxcmy"
     },
     {
      "destino": "Mánchester",
@@ -264,17 +266,7 @@
      "precio": 56,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/ukw2xmtp6k"
-    },
-    {
-     "destino": "Londres",
-     "ida": "2026-12-30",
-     "vuelta": "2027-01-01",
-     "precio": 59,
-     "compania": "Ryanair",
-     "escalas": "directo",
-     "nota": "Stansted",
-     "enlace": "https://kiwi.com/u/dpg7wb8s3w"
+     "enlace": "https://kiwi.com/u/hm5yrj5wyk"
     },
     {
      "destino": "Bilbao",
@@ -283,7 +275,17 @@
      "precio": 63,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/gpbr3bvh7z"
+     "enlace": "https://kiwi.com/u/wgb85zf7bz"
+    },
+    {
+     "destino": "Londres",
+     "ida": "2026-12-29",
+     "vuelta": "2027-01-01",
+     "precio": 64,
+     "compania": "Ryanair",
+     "escalas": "directo",
+     "nota": "Stansted",
+     "enlace": "https://kiwi.com/u/dt8dyf9fd4"
     },
     {
      "destino": "Birmingham",
@@ -292,27 +294,27 @@
      "precio": 64,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/uhxk2wz2rr"
+     "enlace": "https://kiwi.com/u/jbpt6tmr54"
     },
     {
      "destino": "Dublín",
      "ida": "2027-01-18",
      "vuelta": "2027-01-23",
-     "precio": 67,
+     "precio": 69,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/h98tkm8hf2"
+     "enlace": "https://kiwi.com/u/r7vvhyhrtd"
     }
    ]
   }
  ],
- "vuelosBuscado": "2026-12-15",
- "vuelosBusqueda": "ida y vuelta del 18/12 al 19/01, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
+ "vuelosBuscado": "2026-12-16",
+ "vuelosBusqueda": "ida y vuelta del 19/12 al 20/01, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
  "sorteosBuscado": "2026-12-15",
- "actualizado": "2026-12-15T09:22+01:00",
+ "actualizado": "2026-12-16T06:15+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -804,19 +806,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-15",
-  "nombre": "Sopa de ajo",
+  "fecha": "2026-12-16",
+  "nombre": "Crema de calabaza",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
    "wind": "light wind",
-   "sky": "Nubes altas"
+   "sky": "Poco nuboso"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-09",
-    "nombre": "Olla de trigo"
-   },
    {
     "fecha": "2026-12-10",
     "nombre": "Gurullos con conejo"
@@ -840,12 +838,71 @@
    {
     "fecha": "2026-12-15",
     "nombre": "Sopa de ajo"
+   },
+   {
+    "fecha": "2026-12-16",
+    "nombre": "Crema de calabaza"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/241/29": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/241/30": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/241/31": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/241/32": {
+    "tipo": "convocatoria",
+    "provincia": "almeria",
+    "zona": "almeria",
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-31"
+    }
+   },
+   "https://www.juntadeandalucia.es/boja/2026/241/33": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/241/34": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/241/35": {
+    "tipo": "convocatoria",
+    "provincia": "almeria",
+    "zona": "almeria",
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2026-12-31"
+    }
+   },
+   "https://www.juntadeandalucia.es/boja/2026/241/36": {
+    "tipo": "convocatoria",
+    "provincia": "otra",
+    "zona": "otra"
+   },
+   "https://www.juntadeandalucia.es/boja/2026/241/37": {
+    "tipo": "lista_definitiva",
+    "provincia": "andalucia",
+    "zona": "andalucia"
+   },
    "https://www.juntadeandalucia.es/boja/2026/240/26": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -935,64 +992,22 @@
     "tipo": "convocatoria",
     "provincia": "otra",
     "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/236/21": {
-    "tipo": "convocatoria",
-    "provincia": "almeria",
-    "zona": "almeria",
-    "plazo": {
-     "n": 10,
-     "unidad": "habiles",
-     "hasta": "2026-12-23"
-    }
-   },
-   "https://www.juntadeandalucia.es/boja/2026/236/22": {
-    "tipo": "convocatoria",
-    "provincia": "almeria",
-    "zona": "almeria",
-    "plazo": {
-     "n": 10,
-     "unidad": "habiles",
-     "hasta": "2026-12-23"
-    }
-   },
-   "https://www.juntadeandalucia.es/boja/2026/236/23": {
-    "tipo": "convocatoria",
-    "provincia": "almeria",
-    "zona": "almeria",
-    "plazo": {
-     "n": 10,
-     "unidad": "habiles",
-     "hasta": "2026-12-23"
-    }
-   },
-   "https://www.juntadeandalucia.es/boja/2026/236/24": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
    }
   },
   "avisar": [
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2026/241/35",
+    "fecha": "2026-12-16",
+    "boletin": "BOJA",
+    "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio de Supervisor/a de Enfermería en el Hospital Universitario Poniente de Almería",
+    "hasta": "2026-12-31"
+   },
    {
     "url": "https://www.juntadeandalucia.es/boja/2026/238/34",
     "fecha": "2026-12-11",
     "boletin": "BOJA",
     "resumen": "Convoca mediante el sistema de concurso de méritos la cobertura del puesto de cargo intermedio, próximo a quedar vacante, de Jefe/a de Servicio Facultativo de Medicina Interna en el Hospital Universitario Torrecárdenas de Almería",
     "hasta": "2026-12-28"
-   },
-   {
-    "url": "https://www.juntadeandalucia.es/boja/2026/236/21",
-    "fecha": "2026-12-09",
-    "boletin": "BOJA",
-    "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio de Jefe/a de Servicio de Gestión y Servicios en el Área de Gestión Sanitaria Norte de Almería",
-    "hasta": "2026-12-23"
-   },
-   {
-    "url": "https://www.juntadeandalucia.es/boja/2026/236/22",
-    "fecha": "2026-12-09",
-    "boletin": "BOJA",
-    "resumen": "Convoca, mediante el sistema de concurso de méritos, la cobertura del puesto de cargo intermedio de Jefe/a de Servicio de Gestión y Servicios en el Área de Gestión Sanitaria Norte de Almería",
-    "hasta": "2026-12-23"
    }
   ]
  },
@@ -1062,14 +1077,34 @@
    }
   },
   "ofertas": {
-   "700474": {
+   "701197": {
     "zona": false,
     "zv": 4,
-    "puesto": "Técnico/a Pipelines y Bioinformática -2490",
+    "puesto": "Gestor/a de Proyectos del Plan de Diseño y Traslación de Terapias Avanzadas - 2478",
     "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2027-01-07",
+    "hasta": "2026-12-29",
     "nivel": "grado",
-    "experiencia": 0.96,
+    "experiencia": 0.95,
+    "colectivo": "general"
+   },
+   "701188": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Auxiliar Medio Natural Biodiversidad",
+    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+    "hasta": "2026-12-20",
+    "nivel": "eso",
+    "experiencia": 0.74,
+    "colectivo": "general"
+   },
+   "701137": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Director/a de la Plataforma de Medicina Computacional - 2492",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2027-01-31",
+    "nivel": "grado",
+    "experiencia": 0.98,
     "colectivo": "general"
    },
    "700504": {
@@ -1082,6 +1117,16 @@
     "experiencia": 0.06,
     "colectivo": "general"
    },
+   "700561": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.95,
+    "colectivo": "general"
+   },
    "700555": {
     "zona": false,
     "zv": 4,
@@ -1092,14 +1137,14 @@
     "experiencia": 0.04,
     "colectivo": "general"
    },
-   "700561": {
+   "700474": {
     "zona": false,
     "zv": 4,
-    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
+    "puesto": "Técnico/a Pipelines y Bioinformática -2490",
     "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
     "hasta": "2027-01-07",
     "nivel": "grado",
-    "experiencia": 0.95,
+    "experiencia": 0.96,
     "colectivo": "general"
    },
    "698386": {
@@ -1211,13 +1256,55 @@
     "entidad": "otra",
     "colectivo": "programa_empleo",
     "experiencia": 0.06
+   },
+   "01-2026-55591": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.09
+   },
+   "01-2026-55659": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.08
+   },
+   "01-2026-55666": {
+    "nivel": "no_consta",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.07
+   },
+   "01-2026-55671": {
+    "nivel": "grado",
+    "entidad": "junta",
+    "colectivo": "general",
+    "experiencia": 0.07
+   },
+   "01-2026-55673": {
+    "nivel": "grado",
+    "entidad": "junta",
+    "colectivo": "general",
+    "experiencia": 0.06
+   },
+   "01-2026-55816": {
+    "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.06
+   },
+   "01-2026-55453": {
+    "nivel": "fp_superior",
+    "entidad": "ayuntamiento",
+    "colectivo": "general",
+    "experiencia": 0.06
    }
   },
   "agenda": {},
-  "fecha": "2026-12-15"
+  "fecha": "2026-12-16"
  },
  "fap": {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "novedades": [],
   "juzgados": {
    "0ce7309bb0cf": {
@@ -3877,6 +3964,19 @@
     "registrada": "2026-01-26"
    },
    {
+    "num": "948714",
+    "titulo": "Convivencia y Participación por la que se efectúa la convocatoria pública de la Beca Andalucía Segunda Oportunidad curso 2026-27",
+    "ambito": "Junta de Andalucía",
+    "organo": "Consejería de Educación",
+    "estado": "abierta",
+    "plazo": "Un mes, a partir día siguiente publicación extracto en BOJA",
+    "importe": 500000,
+    "para": [
+     "personas"
+    ],
+    "registrada": "2026-12-15"
+   },
+   {
     "num": "942485",
     "titulo": "Convocatoria Becas de formación en el área de documentación del Instituto Andaluz de la Mujer, para el año 2027",
     "ambito": "Junta de Andalucía",
@@ -3964,6 +4064,20 @@
     ],
     "boletin": "https://juntadeandalucia.es/boja/2026/78/3",
     "registrada": "2026-04-17"
+   },
+   {
+    "num": "948859",
+    "titulo": "Esolución de 15 de diciembre de 2026 Ayudas Indiv.Transporte escolar 26-27",
+    "ambito": "Junta de Andalucía",
+    "organo": "Consejería de Educación",
+    "estado": "abierta",
+    "plazo": "Un mes a partir del día siguiente de la publicación extracto en BOJA.",
+    "importe": 4037500,
+    "para": [
+     "personas"
+    ],
+    "registrada": "2026-12-15",
+    "lineas": 2
    },
    {
     "num": "935159",
@@ -4085,36 +4199,10 @@
   ],
   "fuente": "Base de Datos Nacional de Subvenciones (BDNS)",
   "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-  "dia": "2026-12-12"
+  "dia": "2026-12-16"
  },
  "cursos": {
   "presenciales": [
-   {
-    "id": "755",
-    "codigo": "ADGD180PO",
-    "nombre": "Mejora de procesos: lean y VSM",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-20",
-    "horas": 12,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "tarde",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
-    "id": "541",
-    "codigo": "COMM0013",
-    "nombre": "Negociación y cierre eficaz de ventas",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-15",
-    "horas": 20,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "tarde",
-    "municipio": "Almería",
-    "km": 50
-   },
    {
     "id": "548",
     "codigo": "ADGD359PO",
@@ -4311,6 +4399,19 @@
     "km": 50
    },
    {
+    "id": "399",
+    "codigo": "INAD0002",
+    "nombre": "Manipulación de alimentos de alto riesgo",
+    "fin": "2027-01-07",
+    "inicio": "2027-02-08",
+    "horas": 25,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "mañana",
+    "municipio": "El Ejido",
+    "km": 19
+   },
+   {
     "id": "290",
     "codigo": "AGAU0004",
     "nombre": "Manipulación y aplicacion de productos fitosanitarios. nivel avanzado",
@@ -4428,19 +4529,6 @@
     "km": 50
    },
    {
-    "id": "409",
-    "codigo": "COMT09",
-    "nombre": "Psicología aplicada a las ventas",
-    "fin": "2027-01-15",
-    "inicio": "2027-02-16",
-    "horas": 40,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "tarde",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
     "id": "408",
     "codigo": "COMT09",
     "nombre": "Psicología aplicada a las ventas",
@@ -4450,6 +4538,19 @@
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "mañana",
+    "municipio": "Almería",
+    "km": 50
+   },
+   {
+    "id": "409",
+    "codigo": "COMT09",
+    "nombre": "Psicología aplicada a las ventas",
+    "fin": "2027-01-15",
+    "inicio": "2027-02-16",
+    "horas": 40,
+    "para": "desempleadas",
+    "modalidad": "presencial",
+    "horario": "tarde",
     "municipio": "Almería",
     "km": 50
    },
@@ -4559,45 +4660,23 @@
   ],
   "linea": [
    {
-    "id": "2898",
-    "codigo": "MF0979",
-    "nombre": "Gestión operativa de tesorería",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-29",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2892",
-    "codigo": "MF1002",
-    "nombre": "Inglés profesional para actividades comerciales",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-13",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2961",
-    "codigo": "MF0975",
-    "nombre": "Técnicas de recepción y comunicación",
-    "fin": "2026-12-15",
-    "inicio": "2027-01-11",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
     "id": "103",
     "codigo": "ADGN12",
     "nombre": "Fiscalidad cooperativa avanzada",
     "fin": "2026-12-16",
     "inicio": "2027-01-11",
     "horas": 40,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
+    "id": "80",
+    "codigo": "ADGD305PO",
+    "nombre": "Gestión de cooperativas de trabajo",
+    "fin": "2026-12-16",
+    "inicio": "2027-01-19",
+    "horas": 64,
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "día completo"
@@ -4658,6 +4737,17 @@
     "horario": "mañana"
    },
    {
+    "id": "79",
+    "codigo": "COMM0012",
+    "nombre": "Marketing para empresas de economía social",
+    "fin": "2026-12-17",
+    "inicio": "2027-01-20",
+    "horas": 40,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
     "id": "2919",
     "codigo": "MF0239",
     "nombre": "Operaciones de venta",
@@ -4673,7 +4763,7 @@
     "codigo": "MF0981",
     "nombre": "Registros contables",
     "fin": "2026-12-17",
-    "inicio": "2026-12-29",
+    "inicio": "2026-12-23",
     "horas": 120,
     "para": "ocupadas",
     "modalidad": "en línea",
@@ -4735,7 +4825,7 @@
     "horario": "día completo"
    },
    {
-    "id": "76",
+    "id": "87",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4746,7 +4836,7 @@
     "horario": "día completo"
    },
    {
-    "id": "87",
+    "id": "76",
     "codigo": "SSCE0137",
     "nombre": "Metodologías activas para la formación permanente en las cooperativas",
     "fin": "2026-12-18",
@@ -4997,12 +5087,23 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "tarde"
+   },
+   {
+    "id": "456720",
+    "codigo": "IFCD99",
+    "nombre": "Programación en inteligencia artificial y BIG data aplicables en entornos 5G",
+    "fin": "2026-12-30",
+    "inicio": "2027-02-16",
+    "horas": 150,
+    "para": "desempleadas",
+    "modalidad": "en línea",
+    "municipio": "Córdoba"
    }
   ],
   "lineaTotal": 88,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-15"
+  "dia": "2026-12-16"
  },
  "polen": {
   "estacion": "Almería",
@@ -5231,7 +5332,7 @@
     ]
    }
   ],
-  "dias": 389,
+  "dias": 388,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -5839,16 +5940,8 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "peliculas": [
-   {
-    "titulo": "Dune: Parte tres",
-    "horas": [
-     "19:00",
-     "19:15"
-    ],
-    "version": "Versión doblada"
-   },
    {
     "titulo": "Charlie, el Superperro",
     "horas": [
@@ -5867,10 +5960,19 @@
     "version": "Versión doblada"
    },
    {
+    "titulo": "The Holiday (Vacaciones)",
+    "horas": [
+     "19:00"
+    ],
+    "version": "Versión doblada"
+   },
+   {
     "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
     "horas": [
      "16:00",
-     "17:30"
+     "17:30",
+     "19:00",
+     "20:45"
     ],
     "version": "Versión doblada"
    },
@@ -5910,6 +6012,20 @@
      "19:00"
     ],
     "version": "Versión doblada"
+   },
+   {
+    "titulo": "Noche de paz 2",
+    "horas": [
+     "20:30"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Burundanga",
+    "horas": [
+     "21:30"
+    ],
+    "version": "Versión doblada"
    }
   ],
   "fuente": "Sensacine",
@@ -5917,17 +6033,6 @@
  },
  "espectaculos": {
   "lista": [
-   {
-    "titulo": "Coro Gospel Clasijazz: Concierto de Navidad",
-    "fecha": "2026-12-15",
-    "tipo": "Concierto",
-    "hora": "20:30",
-    "lugar": "Auditorio Municipal Maestro Padilla",
-    "municipio": "Almería",
-    "precio": "10 €",
-    "enlace": "https://www.turismodealmeria.org/evento/coro-gospel-clasijazz-concierto-de-navidad/",
-    "fuente": "Turismo de Almería"
-   },
    {
     "titulo": "Navidad 2026",
     "fecha": "2026-12-16",
@@ -6588,6 +6693,39 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-15"
+  "dia": "2026-12-16"
+ },
+ "vectores": {
+  "nr": {
+   "Adra": "Bajo",
+   "Berja": "Bajo",
+   "Dalías": "Bajo",
+   "El Ejido": "Bajo",
+   "Balanegra": "Bajo",
+   "La Mojonera": "Medio",
+   "Vícar": "Bajo",
+   "Roquetas de Mar": "Medio",
+   "Albuñol": "Bajo"
+  },
+  "nrUrl": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/02/NR%202026_final_publicacion%28F%29.pdf",
+  "nrAnio": 2026,
+  "url": "https://www.juntadeandalucia.es/organismos/presidenciasanidadyemergencias/areas/sanidad/entornos-saludables/salud-ambiental/paginas/virus-nilo-occidental.html",
+  "fuente": "Junta de Andalucía · Programa de vigilancia y control de vectores del virus del Nilo occidental",
+  "comunicado": {
+   "fecha": "2026-11-03",
+   "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/11/comunicado%20VIRUS%20DEL%20NILO_20261103_diario_final_0.pdf",
+   "alertas": [],
+   "casos": {
+    "andalucia": 79,
+    "almeria": 0
+   },
+   "ultimo": true,
+   "frases": []
+  },
+  "informe": {
+   "fecha": "2026-12-01",
+   "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/%5Bdate%3Acustom%3AY%5D/%5Bdate%3Acustom%3Am%5D/Informe%20semanal%20de%2001_12_26_0.pdf",
+   "frases": []
+  }
  }
 }
