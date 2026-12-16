@@ -237,20 +237,23 @@
   "acuiferos": {
    "desde": "2026-12-07"
   },
+  "estafas": {
+   "desde": "2026-12-16"
+  },
   "fuente gasolina": {
    "desde": "2026-12-02"
   },
-  "fuente rayos": {
-   "desde": "2026-12-15"
+  "fuente iss": {
+   "desde": "2026-12-16"
+  },
+  "fuente radiacion": {
+   "desde": "2026-12-16"
   },
   "fuente rfep": {
    "desde": "2026-11-27"
   },
   "fuente solVideo": {
    "desde": "2026-12-15"
-  },
-  "vuelos": {
-   "desde": "2026-12-12"
   }
  },
  "fechasEjido": {
@@ -272,7 +275,6 @@
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-el-coro-cristo-de-la-luz-de-dalias-canta-a-la-navidad-miercoles-23-de-diciembre-20-h-pza-parroco-jose-jimenez": "2026-12-23",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03",
-  "https://cultura.elejido.es/?ai1ec_event=otono-cultural-2026-el-ejido-ciclo-de-cine-mediterraneo-love-me-tender-martes-15-de-diciembre-2030h": "2026-12-15",
   "https://cultura.elejido.es/?ai1ec_event=toni-bright-magia-de-la-mente-creer-es-poder-domingo-20-de-diciembre-auditorio-1830-h": "2026-12-20"
  },
  "sendaAdra": {
@@ -563,6 +565,10 @@
    [
     "2026-12-15",
     29
+   ],
+   [
+    "2026-12-16",
+    25
    ]
   ],
   "GRX": [
@@ -604,6 +610,10 @@
    ],
    [
     "2026-12-15",
+    50
+   ],
+   [
+    "2026-12-16",
     50
    ]
   ],
@@ -647,6 +657,10 @@
    [
     "2026-12-15",
     66
+   ],
+   [
+    "2026-12-16",
+    57
    ]
   ],
   "RMU": [
@@ -689,6 +703,10 @@
    [
     "2026-12-15",
     52
+   ],
+   [
+    "2026-12-16",
+    45
    ]
   ]
  }
