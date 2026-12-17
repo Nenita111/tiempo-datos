@@ -243,17 +243,14 @@
   "fuente gasolina": {
    "desde": "2026-12-02"
   },
-  "fuente iss": {
-   "desde": "2026-12-16"
+  "fuente luna": {
+   "desde": "2026-12-17"
   },
   "fuente radiacion": {
    "desde": "2026-12-16"
   },
   "fuente rfep": {
    "desde": "2026-11-27"
-  },
-  "fuente solVideo": {
-   "desde": "2026-12-15"
   }
  },
  "fechasEjido": {
@@ -267,12 +264,12 @@
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-concierto-navidad-de-la-osm-plaza-parroco-jose-jimenez-miercoles-30-de-diciembre-20-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-cuentacuentos-navideno-nunca-dejes-que-un-unicornio-se-encuentre-a-un-reno-sabado-19-de-diciembre-1030-h": "2026-12-19",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-banda-sinfonica-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1200-h": "2026-12-26",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-conservatorio-profesional-de-musica-de-el-ejido-concierto-de-navidad-jueves-17-de-diciembre-1800-h": "2026-12-16",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-conservatorio-profesional-de-musica-de-el-ejido-concierto-de-navidad-jueves-17-de-diciembre-1800-h-2": "2026-12-17",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-d-t-trumpet-jazz-swing-clasicos-y-villancicos-martes-29-de-diciembre-1900-h": "2026-12-29",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-rondalla-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1700-h": "2026-12-26",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-concierto-de-navidad-coral-lola-callejon-sabado-19-de-diciembre-iglesia-san-isidro-labrador": "2026-12-19",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-el-coro-cristo-de-la-luz-de-dalias-canta-a-la-navidad-miercoles-23-de-diciembre-20-h-pza-parroco-jose-jimenez": "2026-12-23",
+  "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-cabalgata-de-reyes-2027": "2027-01-05",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03",
   "https://cultura.elejido.es/?ai1ec_event=toni-bright-magia-de-la-mente-creer-es-poder-domingo-20-de-diciembre-auditorio-1830-h": "2026-12-20"
@@ -569,6 +566,10 @@
    [
     "2026-12-16",
     25
+   ],
+   [
+    "2026-12-17",
+    27
    ]
   ],
   "GRX": [
@@ -615,6 +616,10 @@
    [
     "2026-12-16",
     50
+   ],
+   [
+    "2026-12-17",
+    51
    ]
   ],
   "LEI": [
@@ -661,6 +666,10 @@
    [
     "2026-12-16",
     57
+   ],
+   [
+    "2026-12-17",
+    56
    ]
   ],
   "RMU": [
@@ -707,6 +716,10 @@
    [
     "2026-12-16",
     45
+   ],
+   [
+    "2026-12-17",
+    46
    ]
   ]
  }
