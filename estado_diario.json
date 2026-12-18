@@ -237,11 +237,17 @@
   "acuiferos": {
    "desde": "2026-12-07"
   },
+  "cine": {
+   "desde": "2026-12-18"
+  },
   "estafas": {
    "desde": "2026-12-16"
   },
   "fuente gasolina": {
    "desde": "2026-12-02"
+  },
+  "fuente iss": {
+   "desde": "2026-12-18"
   },
   "fuente luna": {
    "desde": "2026-12-17"
@@ -264,7 +270,6 @@
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-concierto-navidad-de-la-osm-plaza-parroco-jose-jimenez-miercoles-30-de-diciembre-20-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-cuentacuentos-navideno-nunca-dejes-que-un-unicornio-se-encuentre-a-un-reno-sabado-19-de-diciembre-1030-h": "2026-12-19",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-banda-sinfonica-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1200-h": "2026-12-26",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-conservatorio-profesional-de-musica-de-el-ejido-concierto-de-navidad-jueves-17-de-diciembre-1800-h-2": "2026-12-17",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-d-t-trumpet-jazz-swing-clasicos-y-villancicos-martes-29-de-diciembre-1900-h": "2026-12-29",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-rondalla-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1700-h": "2026-12-26",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-concierto-de-navidad-coral-lola-callejon-sabado-19-de-diciembre-iglesia-san-isidro-labrador": "2026-12-19",
@@ -570,6 +575,10 @@
    [
     "2026-12-17",
     27
+   ],
+   [
+    "2026-12-18",
+    29
    ]
   ],
   "GRX": [
@@ -619,6 +628,10 @@
    ],
    [
     "2026-12-17",
+    51
+   ],
+   [
+    "2026-12-18",
     51
    ]
   ],
@@ -670,6 +683,10 @@
    [
     "2026-12-17",
     56
+   ],
+   [
+    "2026-12-18",
+    58
    ]
   ],
   "RMU": [
@@ -720,6 +737,10 @@
    [
     "2026-12-17",
     46
+   ],
+   [
+    "2026-12-18",
+    51
    ]
   ]
  }
