@@ -235,17 +235,14 @@
   "vale": "2026-11-23"
  },
  "fallos": {
-  "cine": {
-   "desde": "2026-12-20"
-  },
   "estafas": {
    "desde": "2026-12-16"
   },
-  "fuente farmacias": {
-   "desde": "2026-12-20"
-  },
   "fuente gasolina": {
    "desde": "2026-12-02"
+  },
+  "fuente iss": {
+   "desde": "2026-12-21"
   },
   "fuente luna": {
    "desde": "2026-12-17"
@@ -255,12 +252,6 @@
   },
   "fuente rfep": {
    "desde": "2026-11-27"
-  },
-  "fuente sae": {
-   "desde": "2026-12-20"
-  },
-  "fuente trenes": {
-   "desde": "2026-12-20"
   }
  },
  "fechasEjido": {
@@ -276,8 +267,7 @@
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-el-coro-cristo-de-la-luz-de-dalias-canta-a-la-navidad-miercoles-23-de-diciembre-20-h-pza-parroco-jose-jimenez": "2026-12-23",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-cabalgata-de-reyes-2027": "2027-01-05",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
-  "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03",
-  "https://cultura.elejido.es/?ai1ec_event=toni-bright-magia-de-la-mente-creer-es-poder-domingo-20-de-diciembre-auditorio-1830-h": "2026-12-20"
+  "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03"
  },
  "sendaAdra": {
   "pdf": "https://www.adra.es/documents/20122/1266013/Adra+en+la+senda+2026-2027.pdf/10bb8dd4-e94a-10ee-06aa-d364c7e1f254?t=1791286633887",
@@ -524,7 +514,7 @@
     "titulo": "Camino de Santiago (Francés)"
    }
   ],
-  "visto": "2026-12-14"
+  "visto": "2026-12-21"
  },
  "vuelosMin": {
   "AGP": [
@@ -587,6 +577,10 @@
    [
     "2026-12-20",
     28
+   ],
+   [
+    "2026-12-21",
+    33
    ]
   ],
   "GRX": [
@@ -649,6 +643,10 @@
    [
     "2026-12-20",
     52
+   ],
+   [
+    "2026-12-21",
+    49
    ]
   ],
   "LEI": [
@@ -710,6 +708,10 @@
    ],
    [
     "2026-12-20",
+    65
+   ],
+   [
+    "2026-12-21",
     65
    ]
   ],
@@ -773,6 +775,10 @@
    [
     "2026-12-20",
     52
+   ],
+   [
+    "2026-12-21",
+    51
    ]
   ]
  }
