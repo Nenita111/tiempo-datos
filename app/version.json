@@ -1,8 +1,8 @@
 {
-  "versionCode": 85,
-  "versionName": "4.54",
-  "sha256": "0163a91ede7b776631aaae75bd9a33bb32923ab34106615810b421192e6d0f29",
-  "bytes": 1623103,
-  "notas": "Gasolina del geoportal oficial del Ministerio cuando su otro servicio no responde; estafas del INCIBE bajadas por la tele; página de internet al día con tu código de GitHub; en el menú, por qué falla cada fuente.",
+  "versionCode": 86,
+  "versionName": "4.55",
+  "sha256": "9e30ca6642a784bff57e267aed51054de00c94b9416fdc980e95f190dcb8661b",
+  "bytes": 1627083,
+  "notas": "Los aviones de encima: sin agotar las consultas de OpenSky y, cuando no da más, con la red abierta adsb.lol; en Cielo, una línea dice por qué no sale su columna.",
   "apk": "app/Tiempo.apk"
 }
