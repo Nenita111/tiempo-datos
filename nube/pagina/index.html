@@ -79,8 +79,11 @@ html[data-vertical] .tab.on{background:var(--acc);color:var(--bg);box-shadow:non
 html[data-vertical] .tab i{min-width:0;height:3px;margin-top:6px}html[data-vertical] .tab.on i{background:color-mix(in srgb,var(--bg) 40%,transparent)}html[data-vertical] .tab.on u{background:var(--bg)}
 html[data-vertical] .tab.mas,html[data-vertical] footer .pista{display:none}
 html[data-vertical] .wrap{padding-bottom:140px}
-/* lo que en el móvil no hace falta: los QR (ya se está en el móvil) */
-html[data-vertical] .qr,html[data-vertical] .pieqr{display:none!important}
+/* 4.57: los QR salen también en el móvil (al tocarlos se abre su enlace); el del pie, no (la barra de pestañas) */
+html[data-vertical] footer .qr,html[data-vertical] footer .pieqr{display:none!important}svg.qr a{cursor:pointer}
+html[data-vertical] .nl-qr{position:static;order:9;flex-direction:row;align-self:flex-start;gap:16px;margin:0 34px 4px}html[data-vertical] .nl-qr svg.qr{width:112px;height:112px}
+html[data-vertical] :is(.planes,.ay) i.et{display:inline-block}   /* dos etiquetas seguidas pueden partir de línea entre ellas (con el QR al lado, no cabían) */
+html[data-estrecha] .cons ul.g2{grid-template-columns:minmax(0,1fr)}html[data-estrecha] .cons ul.g2 li:nth-child(2){border-top:1px solid var(--linea);padding-top:10px}
 /* el gráfico de las 48 horas, a su ancho, desplazándose a lo ancho con el dedo */
 html[data-vertical] .tile{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin}
 html[data-vertical] .barras{height:240px!important;flex:none!important;min-height:0}
@@ -2043,7 +2046,12 @@ function qrSvg(url, cls, maxN) {
     } catch (e) { q = null; }
     QRS.set(url, q);
   }
-  return q && q.n <= maxN ? `<svg class="${cls}" viewBox="0 0 ${q.n} ${q.n}" shape-rendering="crispEdges"><rect width="${q.n}" height="${q.n}" fill="#fff"/><path d="${q.d}" fill="#000"/></svg>` : "";
+  if (!q || q.n > maxN) return "";
+  const dib = `<rect width="${q.n}" height="${q.n}" fill="#fff"/><path d="${q.d}" fill="#000"/>`;
+  // 4.57 (lo pidió Isa el 22 dic 2026: «añade a la página de internet los QR y que abra el enlace al pinchar»): fuera de la tele (internet
+  // y el móvil de casa), el QR es también el enlace: al pincharlo se abre en otra pestaña. En la tele, solo el dibujo (no hay con qué pinchar)
+  return `<svg class="${cls}" viewBox="0 0 ${q.n} ${q.n}" shape-rendering="crispEdges">${window.MOVIL
+    ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir el enlace"><title>Abrir el enlace</title>${dib}</a>` : dib}</svg>`;
 }
 
 /* ---------- fuentes que llevan horas fallando: se dice en la cabecera de su pantalla, en gris, para no enseñar datos viejos como si fueran de hoy ---------- */
@@ -5951,7 +5959,7 @@ function pNoticias() {
   const otros = n => n.medios > 1 ? ` · y ${n.medios - 1} ${n.medios === 2 ? "medio" : "medios"} más` : "";
   const foto = (n, c) => n.imagen ? `<div class="${c}"><img src="${esc(n.imagen)}" alt="" onerror="this.parentNode.remove()"></div>` : "";
   const qrL = qrSvg(lider.enlace, "qr", 70);
-  const grande = `<div data-f="noticias" class="tile not-l${lider.imagen ? "" : " sin-foto"}" style="--i:1">${qrL ? `<div class="nl-qr">${qrL}<span>Léela en el móvil</span></div>` : ""}${foto(lider, "nl-foto")}<div class="nl-txt"><div class="k">Noticias de ${lugar}<em>${haceCuanto(lider.s)}</em></div>
+  const grande = `<div data-f="noticias" class="tile not-l${lider.imagen ? "" : " sin-foto"}" style="--i:1">${qrL ? `<div class="nl-qr">${qrL}<span>${window.MOVIL ? "Abrir la noticia" : "Léela en el móvil"}</span></div>` : ""}${foto(lider, "nl-foto")}<div class="nl-txt"><div class="k">Noticias de ${lugar}<em>${haceCuanto(lider.s)}</em></div>
     <h2 ${claveNuevo("no:" + lider.titulo)}>${esc(lider.titulo)}${marcaNuevo("no:" + lider.titulo, lider.s)}</h2><p class="nl-f">${esc(lider.fuente)}${otros(lider)}</p>
     ${lider.medios > 1 ? `<p class="nl-m">Lo cuentan</p><div class="chips-m">${(lider.fuentes || []).map(f => `<span>${esc(f)}</span>`).join("")}</div>` : ""}</div></div>`;
   const lista = `<div data-f="noticias" class="tile not-r" style="--i:2"><div class="k">También en ${lugar}<em>última semana</em></div><ul class="nlist" ${rN.attr}>
