@@ -17,6 +17,19 @@ grep -v '^#' dependencias.txt | while read -r url sha destino tipo; do
   echo "$sha  $tmp" | sha256sum -c --quiet -
   if [ "${tipo:-}" = aar ]; then unzip -p "$tmp" classes.jar > "$destino"; rm -f "$tmp"; else mv "$tmp" "$destino"; fi
 done
+# 4.56 (22 dic 2026): lo de periodo largo (un mes: lo normal de la RIA, las islas de calor…) que fallaba no se volvía a pedir hasta pasar su
+# periodo entero. Ahora, al día siguiente (sin insistir: una vez al día). «Falló» = su último intento es posterior a su última vez buena
+python3 - <<'PY'
+import json, os, time
+f = "estado/nube.json"
+if os.path.exists(f):
+    try:
+        j = json.load(open(f)); t, b, ahora, otra = j.get("tiempos") or {}, j.get("buenas") or {}, time.time() * 1000, []
+        for k, u in list(t.items()):
+            if u > 0 and u - b.get(k, 0) > 3600e3 and ahora - u >= 24 * 3600e3: t[k] = 0; otra.append(k)
+        if otra: json.dump(j, open(f, "w")); print("Falló hace un día o más y se vuelve a pedir:", ", ".join(otra))
+    except Exception as e: print("estado/nube.json:", e)
+PY
 rm -rf web && mkdir -p web
 export TZ=Europe/Madrid
 java -Xmx2g -Duser.timezone=Europe/Madrid -Duser.language=es -Duser.country=ES \
