@@ -68,39 +68,39 @@
    "vuelos": [
     {
      "destino": "Madrid",
-     "ida": "2027-01-17",
-     "vuelta": "2027-01-20",
-     "precio": 65,
+     "ida": "2027-01-25",
+     "vuelta": "2027-01-27",
+     "precio": 59,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/nf73k7njxw"
+     "enlace": "https://kiwi.com/u/3q5d3gjvd9"
     },
     {
      "destino": "Bucarest",
      "ida": "2027-01-13",
      "vuelta": "2027-01-18",
-     "precio": 79,
+     "precio": 72,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/qv765pns2k"
+     "enlace": "https://kiwi.com/u/6tt25m3yft"
     },
     {
      "destino": "Barcelona",
-     "ida": "2027-01-24",
-     "vuelta": "2027-01-27",
-     "precio": 83,
+     "ida": "2027-01-20",
+     "vuelta": "2027-01-22",
+     "precio": 76,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/fw3fx243du"
+     "enlace": "https://kiwi.com/u/4n43k9pz4j"
     },
     {
      "destino": "Sevilla",
-     "ida": "2027-01-13",
-     "vuelta": "2027-01-18",
-     "precio": 117,
+     "ida": "2027-01-25",
+     "vuelta": "2027-01-28",
+     "precio": 116,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/pp87wj47wf"
+     "enlace": "https://kiwi.com/u/jxb576kddv"
     },
     {
      "destino": "Liverpool",
@@ -109,16 +109,16 @@
      "precio": 139,
      "compania": "easyJet",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/4vpng9yczc"
+     "enlace": "https://kiwi.com/u/x6bgf6fjur"
     },
     {
      "destino": "Melilla",
-     "ida": "2027-01-21",
+     "ida": "2027-01-22",
      "vuelta": "2027-01-25",
      "precio": 141,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/35f2b8s9hr"
+     "enlace": "https://kiwi.com/u/vrkmbx33fs"
     }
    ]
   },
@@ -127,59 +127,59 @@
    "codigo": "GRX",
    "vuelos": [
     {
-     "destino": "Palma de Mallorca",
-     "ida": "2027-01-15",
-     "vuelta": "2027-01-17",
-     "precio": 49,
-     "compania": "Vueling / Air Europa",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/rqnr9999jw"
-    },
-    {
-     "destino": "Santander",
+     "destino": "Asturias",
      "ida": "2027-01-25",
      "vuelta": "2027-01-29",
      "precio": 52,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/9md5m3zzh9"
+     "enlace": "https://kiwi.com/u/bq772ykj5y"
     },
     {
-     "destino": "Asturias",
-     "ida": "2027-01-25",
-     "vuelta": "2027-01-29",
-     "precio": 56,
+     "destino": "Santander",
+     "ida": "2027-01-11",
+     "vuelta": "2027-01-15",
+     "precio": 52,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/t28kzst9f9"
-    },
-    {
-     "destino": "Madrid",
-     "ida": "2027-01-21",
-     "vuelta": "2027-01-25",
-     "precio": 57,
-     "compania": "Iberia",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/pp9h2kp5q6"
+     "enlace": "https://kiwi.com/u/ndub98vgtx"
     },
     {
      "destino": "Londres",
-     "ida": "2027-01-19",
-     "vuelta": "2027-01-23",
-     "precio": 58,
+     "ida": "2027-01-26",
+     "vuelta": "2027-01-30",
+     "precio": 53,
      "compania": "Wizz Air",
      "escalas": "directo",
      "nota": "Luton",
-     "enlace": "https://kiwi.com/u/7ty43ck9cg"
+     "enlace": "https://kiwi.com/u/3wdvr4ztp7"
+    },
+    {
+     "destino": "Madrid",
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-04",
+     "precio": 54,
+     "compania": "Iberia / Volotea",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/wnzg67xukt"
+    },
+    {
+     "destino": "Palma de Mallorca",
+     "ida": "2027-01-23",
+     "vuelta": "2027-01-27",
+     "precio": 58,
+     "compania": "Air Europa / Vueling",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/my3mxnb9zr"
     },
     {
      "destino": "Bilbao",
      "ida": "2027-01-21",
      "vuelta": "2027-01-24",
-     "precio": 67,
+     "precio": 73,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/kbu4vtgyw5"
+     "enlace": "https://kiwi.com/u/cxgwr5uydj"
     }
    ]
   },
@@ -194,43 +194,43 @@
      "precio": 33,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/zfs57j7jwb"
+     "enlace": "https://kiwi.com/u/f4ybfbv9tc"
     },
     {
      "destino": "Palma de Mallorca",
-     "ida": "2027-01-22",
-     "vuelta": "2027-01-25",
+     "ida": "2026-12-27",
+     "vuelta": "2027-01-01",
      "precio": 33,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/ddymugdx8t"
-    },
-    {
-     "destino": "Santiago de Compostela",
-     "ida": "2027-01-16",
-     "vuelta": "2027-01-20",
-     "precio": 34,
-     "compania": "Vueling",
-     "escalas": "directo",
-     "enlace": "https://kiwi.com/u/jjfx8fxpvu"
+     "enlace": "https://kiwi.com/u/5b9qgbwcuu"
     },
     {
      "destino": "Bilbao",
      "ida": "2027-01-23",
-     "vuelta": "2027-01-27",
+     "vuelta": "2027-01-26",
+     "precio": 37,
+     "compania": "Vueling",
+     "escalas": "directo",
+     "enlace": "https://kiwi.com/u/b73x38nzq2"
+    },
+    {
+     "destino": "Santiago de Compostela",
+     "ida": "2027-01-16",
+     "vuelta": "2027-01-19",
      "precio": 38,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/gg3mq7gr97"
+     "enlace": "https://kiwi.com/u/g9pk6spxru"
     },
     {
      "destino": "Valencia",
-     "ida": "2027-01-21",
-     "vuelta": "2027-01-24",
-     "precio": 40,
+     "ida": "2027-01-14",
+     "vuelta": "2027-01-17",
+     "precio": 41,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/dq64swbb8z"
+     "enlace": "https://kiwi.com/u/zqcq9kud96"
     },
     {
      "destino": "Milán",
@@ -240,7 +240,7 @@
      "compania": "Ryanair / Wizz Air",
      "escalas": "directo",
      "nota": "Malpensa",
-     "enlace": "https://kiwi.com/u/f7skqk6uc7"
+     "enlace": "https://kiwi.com/u/3jy5wwtpj4"
     }
    ]
   },
@@ -250,12 +250,12 @@
    "vuelos": [
     {
      "destino": "Barcelona",
-     "ida": "2027-01-17",
-     "vuelta": "2027-01-22",
+     "ida": "2027-01-15",
+     "vuelta": "2027-01-18",
      "precio": 51,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/s63y9s4kwj"
+     "enlace": "https://kiwi.com/u/9q2rsxu6v8"
     },
     {
      "destino": "Mánchester",
@@ -264,66 +264,58 @@
      "precio": 56,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/wngyzfg32w"
+     "enlace": "https://kiwi.com/u/d4usf4z3cy"
     },
     {
      "destino": "Birmingham",
-     "ida": "2026-12-27",
-     "vuelta": "2027-01-01",
-     "precio": 60,
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-03",
+     "precio": 63,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/j3dp9txktn"
+     "enlace": "https://kiwi.com/u/6jqv7w5b6p"
+    },
+    {
+     "destino": "Londres",
+     "ida": "2027-01-25",
+     "vuelta": "2027-01-29",
+     "precio": 66,
+     "compania": "Ryanair",
+     "escalas": "directo",
+     "nota": "Stansted",
+     "enlace": "https://kiwi.com/u/kx7w578bmz"
     },
     {
      "destino": "Dublín",
      "ida": "2027-01-23",
      "vuelta": "2027-01-25",
-     "precio": 64,
+     "precio": 69,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/q9pd4ssuy8"
-    },
-    {
-     "destino": "Londres",
-     "ida": "2026-12-29",
-     "vuelta": "2027-01-01",
-     "precio": 70,
-     "compania": "Ryanair",
-     "escalas": "directo",
-     "nota": "Stansted",
-     "enlace": "https://kiwi.com/u/8qnprdx6d2"
+     "enlace": "https://kiwi.com/u/m6mswtjvxy"
     },
     {
      "destino": "Bilbao",
      "ida": "2027-01-02",
      "vuelta": "2027-01-05",
-     "precio": 100,
+     "precio": 85,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/yd3bp9cpsb"
+     "enlace": "https://kiwi.com/u/76kz7wknf6"
     }
    ]
   }
  ],
- "vuelosBuscado": "2026-12-21",
- "vuelosBusqueda": "ida y vuelta del 24/12 al 25/01, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
+ "vuelosBuscado": "2026-12-22",
+ "vuelosBusqueda": "ida y vuelta del 25/12 al 26/01, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
  "sorteosBuscado": "2026-12-21",
- "actualizado": "2026-12-21T06:13+01:00",
+ "actualizado": "2026-12-22T06:14+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
-   {
-    "fecha": "2026-12-21",
-    "hora": "21:50",
-    "tipo": "estacion",
-    "titulo": "Empieza el invierno",
-    "detalle": "",
-    "enlace": "https://astronomia.ign.es/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2026.pdf"
-   },
    {
     "fecha": "2026-12-22",
     "tipo": "meteoros",
@@ -792,19 +784,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-21",
-  "nombre": "Crema de puerros",
+  "fecha": "2026-12-22",
+  "nombre": "Potaje de acelgas",
   "tiempo": {
    "temperature": "cool",
-   "rain": "dry",
-   "wind": "light wind",
-   "sky": "Nubes altas"
+   "rain": "rain likely",
+   "wind": "windy",
+   "sky": "Intervalos nubosos con lluvia escasa"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-15",
-    "nombre": "Sopa de ajo"
-   },
    {
     "fecha": "2026-12-16",
     "nombre": "Crema de calabaza"
@@ -828,12 +816,37 @@
    {
     "fecha": "2026-12-21",
     "nombre": "Crema de puerros"
+   },
+   {
+    "fecha": "2026-12-22",
+    "nombre": "Potaje de acelgas"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "etiquetas": {
+   "https://www.juntadeandalucia.es/boja/2026/245/20": {
+    "tipo": "convocatoria",
+    "provincia": "andalucia",
+    "zona": "andalucia",
+    "plazo": null
+   },
+   "https://www.juntadeandalucia.es/boja/2026/245/21": {
+    "tipo": "convocatoria",
+    "provincia": "andalucia",
+    "zona": "andalucia",
+    "plazo": {
+     "n": 10,
+     "unidad": "habiles",
+     "hasta": "2027-01-08"
+    }
+   },
+   "https://www.juntadeandalucia.es/boja/2026/245/22": {
+    "tipo": "lista_provisional",
+    "provincia": "andalucia",
+    "zona": "andalucia"
+   },
    "https://www.juntadeandalucia.es/boja/2026/244/18": {
     "tipo": "convocatoria",
     "provincia": "otra",
@@ -943,39 +956,23 @@
     "tipo": "lista_definitiva",
     "provincia": "andalucia",
     "zona": "andalucia"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/240/26": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/240/27": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/240/28": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/240/29": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/240/30": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
-   },
-   "https://www.juntadeandalucia.es/boja/2026/240/31": {
-    "tipo": "convocatoria",
-    "provincia": "otra",
-    "zona": "otra"
    }
   },
   "avisar": [
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2026/245/20",
+    "fecha": "2026-12-22",
+    "boletin": "BOJA",
+    "resumen": "Aprueba la Oferta de Empleo Público para el año 2026, de los centros sanitarios del Servicio Andaluz de Salud",
+    "hasta": null
+   },
+   {
+    "url": "https://www.juntadeandalucia.es/boja/2026/245/21",
+    "fecha": "2026-12-22",
+    "boletin": "BOJA",
+    "resumen": "Anuncia convocatoria pública para cubrir puesto de trabajo de libre designación próximo a quedar vacante (Sv. Contratación Central Regional de Compras)",
+    "hasta": "2027-01-08"
+   },
    {
     "url": "https://www.juntadeandalucia.es/boja/2026/241/35",
     "fecha": "2026-12-16",
@@ -987,6 +984,10 @@
  },
  "etiquetas": {
   "alim": {
+   "https://www.aesan.gob.es/alertas/2026_95": {
+    "alergeno": "ninguno",
+    "producto": "preparados"
+   },
    "https://www.aesan.gob.es/alertas/2026_94": {
     "alergeno": "ninguno",
     "producto": "preparados"
@@ -1031,6 +1032,9 @@
    }
   },
   "prod": {
+   "10119967": {
+    "ninos": 0.09
+   },
    "10120266": {
     "ninos": 1.0
    },
@@ -1057,12 +1061,29 @@
    },
    "10118906": {
     "ninos": 1.0
-   },
-   "10119041": {
-    "ninos": 1.0
    }
   },
   "ofertas": {
+   "702259": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a de Soporte a la Internacionalización de la Economía",
+    "entidad": "Agencia Empresarial para la Transformación y el Desarrollo Económico (TRADE)",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.51,
+    "colectivo": "general"
+   },
+   "702247": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a en Consultoría y Formación Especializada",
+    "entidad": "Agencia Empresarial para la Transformación y el Desarrollo Económico (TRADE)",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.36,
+    "colectivo": "general"
+   },
    "702073": {
     "zona": false,
     "zv": 4,
@@ -1071,6 +1092,26 @@
     "hasta": "2026-12-23",
     "nivel": "eso",
     "experiencia": 0.82,
+    "colectivo": "general"
+   },
+   "701017": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico Medio de Renovación Urbana de la Dirección Provincial de Sevilla en AVRA",
+    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.06,
+    "colectivo": "general"
+   },
+   "701014": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico Medio de Renovación Urbana de la Dirección Provincial de Córdoba en AVRA",
+    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.06,
     "colectivo": "general"
    },
    "701011": {
@@ -1133,36 +1174,6 @@
     "experiencia": 0.08,
     "colectivo": "general"
    },
-   "701017": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico Medio de Renovación Urbana de la Dirección Provincial de Sevilla en AVRA",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2027-01-07",
-    "nivel": "grado",
-    "experiencia": 0.06,
-    "colectivo": "general"
-   },
-   "701014": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico Medio de Renovación Urbana de la Dirección Provincial de Córdoba en AVRA",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2027-01-07",
-    "nivel": "grado",
-    "experiencia": 0.06,
-    "colectivo": "general"
-   },
-   "701476": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Coordinador/a Técnico/a Centro de Formación Escénica de Andalucía, sede Granada",
-    "entidad": "Agencia Andaluza de Instituciones Culturales",
-    "hasta": "2026-12-21",
-    "nivel": "sin_titulo",
-    "experiencia": 0.05,
-    "colectivo": "general"
-   },
    "701878": {
     "zona": false,
     "zv": 4,
@@ -1173,14 +1184,14 @@
     "experiencia": 0.44,
     "colectivo": "general"
    },
-   "701893": {
+   "701197": {
     "zona": false,
     "zv": 4,
-    "puesto": "Técnico Facultativo Biodiversidad",
-    "entidad": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
-    "hasta": "2026-12-21",
+    "puesto": "Gestor/a de Proyectos del Plan de Diseño y Traslación de Terapias Avanzadas - 2478",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2026-12-29",
     "nivel": "grado",
-    "experiencia": 0.88,
+    "experiencia": 0.95,
     "colectivo": "general"
    },
    "701137": {
@@ -1193,12 +1204,12 @@
     "experiencia": 0.98,
     "colectivo": "general"
    },
-   "701197": {
+   "700561": {
     "zona": false,
     "zv": 4,
-    "puesto": "Gestor/a de Proyectos del Plan de Diseño y Traslación de Terapias Avanzadas - 2478",
+    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
     "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2026-12-29",
+    "hasta": "2027-01-07",
     "nivel": "grado",
     "experiencia": 0.95,
     "colectivo": "general"
@@ -1221,36 +1232,6 @@
     "hasta": "2027-01-07",
     "nivel": "grado",
     "experiencia": 0.96,
-    "colectivo": "general"
-   },
-   "700561": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
-    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2027-01-07",
-    "nivel": "grado",
-    "experiencia": 0.95,
-    "colectivo": "general"
-   },
-   "698389": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Jefatura de Equipo de Supervisión Técnica de Gerencia en Servicios Centrales",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2026-12-21",
-    "nivel": "grado",
-    "experiencia": 0.04,
-    "colectivo": "general"
-   },
-   "698386": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Jefatura de Sección de Parque Público de Vivienda en la Dirección Provincial de Málaga",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2026-12-21",
-    "nivel": "grado",
-    "experiencia": 0.04,
     "colectivo": "general"
    },
    "699451": {
@@ -1285,18 +1266,6 @@
    }
   },
   "sae": {
-   "01-2026-55608": {
-    "nivel": "grado",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.12
-   },
-   "01-2026-55908": {
-    "nivel": "no_consta",
-    "entidad": "otra",
-    "colectivo": "general",
-    "experiencia": 0.07
-   },
    "01-2026-55133": {
     "nivel": "no_consta",
     "entidad": "otra",
@@ -1333,6 +1302,24 @@
     "colectivo": "general",
     "experiencia": 0.05
    },
+   "01-2026-56537": {
+    "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.07
+   },
+   "01-2026-56666": {
+    "nivel": "master",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.08
+   },
+   "01-2026-56696": {
+    "nivel": "grado",
+    "entidad": "otra",
+    "colectivo": "general",
+    "experiencia": 0.11
+   },
    "01-2026-55715": {
     "nivel": "no_consta",
     "entidad": "otra",
@@ -1341,12 +1328,27 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-21"
+  "fecha": "2026-12-22"
  },
  "fap": {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "novedades": [],
   "juzgados": {
+   "ac20b9b6a629": {
+    "anuncia": 0.22,
+    "cambio": 0.08,
+    "persona": 0.0
+   },
+   "b5fb6d3bd8e6": {
+    "anuncia": 0.25,
+    "cambio": 0.12,
+    "persona": 0.0
+   },
+   "438739af1acd": {
+    "anuncia": 0.03,
+    "cambio": 0.04,
+    "persona": 0.0
+   },
    "0ce7309bb0cf": {
     "anuncia": 0.29,
     "cambio": 0.09,
@@ -4536,32 +4538,6 @@
  "cursos": {
   "presenciales": [
    {
-    "id": "192",
-    "codigo": "ADGD359PO",
-    "nombre": "Lean manufacturing",
-    "fin": "2026-12-21",
-    "inicio": "2027-01-11",
-    "horas": 50,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
-    "id": "193",
-    "codigo": "INAD01",
-    "nombre": "Seguridad e higiene en la industria alimentaria",
-    "fin": "2026-12-21",
-    "inicio": "2027-01-11",
-    "horas": 60,
-    "para": "desempleadas",
-    "modalidad": "presencial",
-    "horario": "mañana",
-    "municipio": "Almería",
-    "km": 50
-   },
-   {
     "id": "403",
     "codigo": "COMT07",
     "nombre": "Gestión básica del almacén",
@@ -4901,61 +4877,6 @@
   ],
   "linea": [
    {
-    "id": "2788",
-    "codigo": "MF1019",
-    "nombre": "Apoyo psicosocial, atención relacional y comunicativa en instituciones",
-    "fin": "2026-12-21",
-    "inicio": "2027-01-11",
-    "horas": 130,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "mañana"
-   },
-   {
-    "id": "96",
-    "codigo": "ADGN0007",
-    "nombre": "Financiación para personas trabajadoras autónomas",
-    "fin": "2026-12-21",
-    "inicio": "2027-01-18",
-    "horas": 8,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "día completo"
-   },
-   {
-    "id": "2948",
-    "codigo": "MF0977",
-    "nombre": "Lengua extranjera profesional para la gestión administrativa en la relación con el cliente",
-    "fin": "2026-12-21",
-    "inicio": "2027-01-11",
-    "horas": 90,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2915",
-    "codigo": "MF0976",
-    "nombre": "Operaciones administrativas comerciales",
-    "fin": "2026-12-21",
-    "inicio": "2027-01-18",
-    "horas": 160,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
-    "id": "2963",
-    "codigo": "MF0970",
-    "nombre": "Operaciones básicas de comunicación",
-    "fin": "2026-12-21",
-    "inicio": "2027-01-18",
-    "horas": 120,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "horario": "tarde"
-   },
-   {
     "id": "2918",
     "codigo": "MF0970",
     "nombre": "Operaciones básicas de comunicación",
@@ -5264,6 +5185,17 @@
     "horario": "día completo"
    },
    {
+    "id": "96",
+    "codigo": "ADGN0007",
+    "nombre": "Financiación para personas trabajadoras autónomas",
+    "fin": "2027-01-08",
+    "inicio": "2027-01-18",
+    "horas": 8,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
     "id": "2916",
     "codigo": "MF0978",
     "nombre": "Gestión de archivos",
@@ -5339,12 +5271,56 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "tarde"
+   },
+   {
+    "id": "2865",
+    "codigo": "MF0249",
+    "nombre": "Higiene y atención sanitaria domiciliaria",
+    "fin": "2027-01-13",
+    "inicio": "2027-02-02",
+    "horas": 170,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
+   },
+   {
+    "id": "456709",
+    "codigo": "IFCD97",
+    "nombre": "Programación para soluciones de IOT y smart city aplicables a entornos 5G",
+    "fin": "2027-01-13",
+    "inicio": "2027-03-02",
+    "horas": 150,
+    "para": "desempleadas",
+    "modalidad": "en línea",
+    "municipio": "Sevilla"
+   },
+   {
+    "id": "84",
+    "codigo": "COMM0009",
+    "nombre": "Atención al cliente",
+    "fin": "2027-01-14",
+    "inicio": "2027-02-11",
+    "horas": 30,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "día completo"
+   },
+   {
+    "id": "2940",
+    "codigo": "MF1792",
+    "nombre": "Gestión de la prevención de riesgos laborales en pequeños negocios",
+    "fin": "2027-01-14",
+    "inicio": "2027-02-11",
+    "horas": 60,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
    }
   ],
-  "lineaTotal": 78,
+  "lineaTotal": 75,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-21"
+  "dia": "2026-12-22"
  },
  "polen": {
   "estacion": "Almería",
@@ -5573,7 +5549,7 @@
     ]
    }
   ],
-  "dias": 383,
+  "dias": 382,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -5591,12 +5567,12 @@
     "aireLibre": true
    },
    {
-    "titulo": "Filmoteca de Andalucía en la Villaespesa: «Her»",
-    "inicio": "2026-12-21",
+    "titulo": "La Noche de las Candelas 2026 en el Mesón Gitano",
+    "inicio": "2026-12-22",
     "hora": "19:00",
-    "lugar": "Biblioteca Pública Francisco Villaespesa",
+    "lugar": "Mesón Gitano",
     "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/filmoteca-de-andalucia-en-la-villaespesa-her/",
+    "enlace": "https://www.turismodealmeria.org/evento/la-noche-de-las-candelas-2026-en-el-meson-gitano/",
     "fuente": "Turismo de Almería",
     "gratis": true
    },
@@ -5698,7 +5674,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-21"
+  "dia": "2026-12-22"
  },
  "sasOfertas": {
   "lista": [
@@ -5806,48 +5782,57 @@
   ]
  },
  "puente": {
-  "desde": "2026-12-25",
-  "hasta": "2026-12-27",
+  "desde": "2027-01-01",
+  "hasta": "2027-01-03",
   "festivos": [
    {
-    "fecha": "2026-12-25",
-    "nombre": "Natividad del Señor"
+    "fecha": "2027-01-01",
+    "nombre": "Año Nuevo"
    }
   ],
   "fuente": "Festivos: calendario laboral de la Junta de Andalucía. Vuelos: Kiwi.com",
-  "buscado": "2026-12-15",
+  "buscado": "2026-12-22",
   "aeropuertos": [
    {
     "origen": "Almería",
     "codigo": "LEI",
     "vuelos": [
      {
-      "destino": "Sevilla",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 174,
+      "destino": "Madrid",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 106,
       "compania": "Iberia",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/nwnnhrq4hw"
+      "enlace": "https://kiwi.com/u/twdjvjjv5b"
      },
      {
-      "destino": "Melilla",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 231,
+      "destino": "Sevilla",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 155,
       "compania": "Iberia",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/t8tfyczh6r"
+      "enlace": "https://kiwi.com/u/gqrc93zmku"
+     },
+     {
+      "destino": "Barcelona",
+      "ida": "2027-01-01",
+      "vuelta": "2027-01-03",
+      "precio": 179,
+      "compania": "Vueling",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/np5jjk8ch9"
      },
      {
       "destino": "Londres",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-26",
-      "precio": 298,
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-02",
+      "precio": 271,
       "compania": "easyJet",
       "escalas": "directo",
       "nota": "Gatwick",
-      "enlace": "https://kiwi.com/u/6xc76yfktx"
+      "enlace": "https://kiwi.com/u/xqmy8n4g3c"
      }
     ]
    },
@@ -5857,57 +5842,57 @@
     "vuelos": [
      {
       "destino": "Madrid",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 72,
-      "compania": "Volotea",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 63,
+      "compania": "Iberia / Volotea",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/y7gpxvs37v"
+      "enlace": "https://kiwi.com/u/8qqg9r892r"
      },
      {
-      "destino": "Barcelona",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-26",
-      "precio": 137,
+      "destino": "Gran Canaria",
+      "ida": "2027-01-01",
+      "vuelta": "2027-01-03",
+      "precio": 97,
       "compania": "Vueling",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/zmbb9rfjyg"
-     },
-     {
-      "destino": "Oporto",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 141,
-      "compania": "Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/rtmgxcvp4j"
-     },
-     {
-      "destino": "Nantes",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 147,
-      "compania": "Volotea",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/qxq84vr75v"
+      "enlace": "https://kiwi.com/u/3f2gkwt9yb"
      },
      {
       "destino": "Palma de Mallorca",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-26",
-      "precio": 167,
-      "compania": "Air Europa",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 122,
+      "compania": "Vueling",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/qrsn4scukk"
+      "enlace": "https://kiwi.com/u/sjgqhnsk2u"
      },
      {
       "destino": "Bilbao",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 190,
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 146,
       "compania": "Vueling",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/bhbgwc7njs"
+      "enlace": "https://kiwi.com/u/cn72r3c5pw"
+     },
+     {
+      "destino": "Melilla",
+      "ida": "2027-01-01",
+      "vuelta": "2027-01-03",
+      "precio": 211,
+      "compania": "Iberia",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/8wrj742c43"
+     },
+     {
+      "destino": "Oporto",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 399,
+      "compania": "Volotea",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/fgdx6487c4"
      }
     ]
    },
@@ -5917,58 +5902,57 @@
     "vuelos": [
      {
       "destino": "Palma de Mallorca",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 70,
+      "ida": "2027-01-01",
+      "vuelta": "2027-01-03",
+      "precio": 33,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/gbud56bxvy"
-     },
-     {
-      "destino": "Madrid",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 81,
-      "compania": "Volotea / Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/npw3tgwrv4"
-     },
-     {
-      "destino": "Oporto",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-26",
-      "precio": 102,
-      "compania": "Ryanair",
-      "escalas": "directo",
-      "enlace": "https://kiwi.com/u/dum2rch4hy"
+      "enlace": "https://kiwi.com/u/yrtqbw86cm"
      },
      {
       "destino": "Bilbao",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 106,
+      "ida": "2027-01-01",
+      "vuelta": "2027-01-03",
+      "precio": 61,
       "compania": "Vueling",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/vgv9y7v3qm"
+      "enlace": "https://kiwi.com/u/rw57tjcb4n"
+     },
+     {
+      "destino": "Madrid",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-02",
+      "precio": 62,
+      "compania": "Ryanair",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/k97jkngvwc"
+     },
+     {
+      "destino": "Valencia",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 68,
+      "compania": "Ryanair",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/jf2vubfdhy"
      },
      {
       "destino": "Ibiza",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 111,
+      "ida": "2027-01-01",
+      "vuelta": "2027-01-03",
+      "precio": 79,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/bbnjjvxq6h"
+      "enlace": "https://kiwi.com/u/txxgpfjg7f"
      },
      {
-      "destino": "Londres",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-26",
-      "precio": 120,
-      "compania": "Wizz Air",
+      "destino": "Barcelona",
+      "ida": "2027-01-01",
+      "vuelta": "2027-01-03",
+      "precio": 85,
+      "compania": "Vueling",
       "escalas": "directo",
-      "nota": "Gatwick",
-      "enlace": "https://kiwi.com/u/36ubbts53m"
+      "enlace": "https://kiwi.com/u/57c7ktjh7c"
      }
     ]
    },
@@ -5977,42 +5961,60 @@
     "codigo": "RMU",
     "vuelos": [
      {
-      "destino": "Londres",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-26",
-      "precio": 159,
-      "compania": "Ryanair / easyJet",
+      "destino": "Birmingham",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 63,
+      "compania": "Ryanair",
       "escalas": "directo",
-      "nota": "ida a Stansted, vuelta desde Gatwick",
-      "enlace": "https://kiwi.com/u/n4vq5u4y2j"
+      "enlace": "https://kiwi.com/u/zjg4dk2syx"
      },
      {
       "destino": "Barcelona",
-      "ida": "2026-12-25",
-      "vuelta": "2026-12-27",
-      "precio": 211,
+      "ida": "2027-01-01",
+      "vuelta": "2027-01-03",
+      "precio": 111,
       "compania": "Volotea",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/858zpjhxgy"
+      "enlace": "https://kiwi.com/u/yznrk4d65f"
      },
      {
-      "destino": "Birmingham",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 249,
+      "destino": "Mánchester",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-02",
+      "precio": 113,
       "compania": "Ryanair",
       "escalas": "directo",
-      "enlace": "https://kiwi.com/u/gqzhgtckyx"
+      "enlace": "https://kiwi.com/u/rc42q5dq2v"
+     },
+     {
+      "destino": "Londres",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-02",
+      "precio": 124,
+      "compania": "Ryanair",
+      "escalas": "directo",
+      "nota": "Stansted",
+      "enlace": "https://kiwi.com/u/38p9duxvcq"
+     },
+     {
+      "destino": "Dublín",
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-02",
+      "precio": 159,
+      "compania": "Ryanair",
+      "escalas": "directo",
+      "enlace": "https://kiwi.com/u/kyv2bwnjsv"
      },
      {
       "destino": "Tenerife",
-      "ida": "2026-12-24",
-      "vuelta": "2026-12-27",
-      "precio": 868,
+      "ida": "2026-12-31",
+      "vuelta": "2027-01-03",
+      "precio": 856,
       "compania": "Binter",
       "escalas": "directo",
       "nota": "Tenerife Norte",
-      "enlace": "https://kiwi.com/u/xdb9k9943s"
+      "enlace": "https://kiwi.com/u/p5hhcg9364"
      }
     ]
    }
@@ -6082,17 +6084,6 @@
  "espectaculos": {
   "lista": [
    {
-    "titulo": "Concierto Especial de Navidad «Raíz», de la Agrupación Musical San Indalecio",
-    "fecha": "2026-12-21",
-    "tipo": "Concierto",
-    "hora": "19:30",
-    "lugar": "Auditorio Municipal Maestro Padilla",
-    "municipio": "Almería",
-    "precio": "10 euros",
-    "enlace": "https://www.turismodealmeria.org/evento/concierto-especial-de-navidad-raiz-de-la-agrupacion-musical-san-indalecio/",
-    "fuente": "Turismo de Almería"
-   },
-   {
     "titulo": "Zambomba Flamenca - 22 de diciembre",
     "fecha": "2026-12-22",
     "tipo": "Flamenco",
@@ -6103,14 +6094,15 @@
     "fuente": "Turismo de Almería"
    },
    {
-    "titulo": "Quedada de elfos",
-    "fecha": "2026-12-23",
+    "titulo": "La Noche de las Candelas 2026 en el Mesón Gitano",
+    "fecha": "2026-12-22",
     "tipo": "Espectáculo",
-    "hora": "18:00",
-    "lugar": "Puerta de Purchena",
+    "hora": "19:00",
+    "lugar": "Mesón Gitano",
     "municipio": "Almería",
-    "enlace": "https://www.turismodealmeria.org/evento/quedada-de-elfos-fiesta-del-elfo-en-la-puerta-de-purchena/",
-    "fuente": "Turismo de Almería"
+    "enlace": "https://www.turismodealmeria.org/evento/la-noche-de-las-candelas-2026-en-el-meson-gitano/",
+    "fuente": "Turismo de Almería",
+    "gratis": true
    },
    {
     "titulo": "Concierto «Del Andarax al Danubio», a beneficio de ARGAR",
@@ -6225,6 +6217,17 @@
     "fuente": "Ayuntamiento de El Ejido"
    },
    {
+    "titulo": "Flamencos por A Toda Vela en el Teatro Apolo",
+    "fecha": "2026-12-27",
+    "tipo": "Flamenco",
+    "hora": "19:00",
+    "lugar": "Teatro Apolo",
+    "municipio": "Almería",
+    "precio": "15 €",
+    "enlace": "https://www.turismodealmeria.org/evento/flamencos-por-a-toda-vela-en-el-teatro-apolo/",
+    "fuente": "Turismo de Almería"
+   },
+   {
     "titulo": "La noche sosegada. San Juan de la Cruz en música y poesía – 27 de diciembre",
     "fecha": "2026-12-27",
     "tipo": "Concierto",
@@ -6304,6 +6307,17 @@
     "municipio": "Almería",
     "precio": "20 euros",
     "enlace": "https://www.turismodealmeria.org/evento/comicos-fin-de-ano-2026/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "OCAL: Gran Concierto de Año Nuevo 2027",
+    "fecha": "2027-01-01",
+    "tipo": "Concierto",
+    "hora": "19:30",
+    "lugar": "Auditorio Municipal Maestro Padilla",
+    "municipio": "Almería",
+    "precio": "20 €",
+    "enlace": "https://www.turismodealmeria.org/evento/ocal-gran-concierto-de-ano-nuevo-2027/",
     "fuente": "Turismo de Almería"
    },
    {
@@ -6600,6 +6614,38 @@
     "precio": "27,50 €",
     "enlace": "https://www.turismodealmeria.org/evento/melon-diesel/",
     "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Aguilera y Mení, \"Misión Impro-sible\"",
+    "fecha": "2027-02-20",
+    "tipo": "Humor",
+    "hora": "20:00",
+    "lugar": "Teatro Auditorio de Roquetas",
+    "municipio": "Roquetas de Mar",
+    "enlace": "https://farocultural.roquetasdemar.es/actividad/1876/info-actividad",
+    "fuente": "Ayuntamiento de Roquetas de Mar"
+   },
+   {
+    "titulo": "Chisteando. Fernando Bernal y Juancho Bernabé",
+    "fecha": "2027-02-20",
+    "tipo": "Espectáculo",
+    "hora": "20:00",
+    "lugar": "Sala emma",
+    "municipio": "Almería",
+    "precio": "15 €",
+    "enlace": "https://www.turismodealmeria.org/evento/chisteando-fernando-bernal-y-juancho-bernabe/",
+    "fuente": "Turismo de Almería"
+   },
+   {
+    "titulo": "Stand up comedy Artenvacío: Luis Álvaro",
+    "fecha": "2027-02-20",
+    "tipo": "Humor",
+    "hora": "20:00",
+    "lugar": "Escuela de Teatro y Cine ARTENVACÍO",
+    "municipio": "Almería",
+    "precio": "16 €",
+    "enlace": "https://www.turismodealmeria.org/evento/stand-up-comedy-artenvacio-luis-alvaro/",
+    "fuente": "Turismo de Almería"
    }
   ],
   "fuentes": [
@@ -6608,7 +6654,7 @@
    "Motril Turismo",
    "Turismo de Almería"
   ],
-  "dia": "2026-12-21"
+  "dia": "2026-12-22"
  },
  "vectores": {
   "nr": {
