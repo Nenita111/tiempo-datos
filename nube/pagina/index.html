@@ -2075,7 +2075,7 @@ const VALE_H = {tsunami: 12, estafas: 72, islasCalor: 24 * 30, maremotos: 24 * 1
   lluvia: 12, mareas: 24, incendio: 24, alimentarias: 24, campo: 24, ofertasEmpleo: 24, sae: 24, boja: 24, boe: 24, planeta: 36, efemerides: 36,   farmacias: 36, gasolina: 48, medicamentos: 48, euribor: 48, espacio: 48, bolsaSas: 48, lonja: 72, productos: 72, regatas: 72, rfep: 72, paro: 72, afiliados: 72, ipc: 168,
   agua: 168, festivos: 168, aguaBano: 168, iss: 168, autobus: 168};
 const SIN_EDAD = new Set(["avisos", "luz", "internet", "extras", "actualizacion"]);   // valen por su propia fecha
-const CLAVES_FUENTE = {prevision: ["horas", "dias", "soles", "elaborado", "aemet"], aviones: ["aviones", "aeropuerto"], lonja: ["lonjaPueblo"], incendio: ["incendio", "incendioMapa"]};   // 4.17: los del aeropuerto, con los de encima   // la previsión llega en varias claves
+const CLAVES_FUENTE = {prevision: ["horas", "dias", "soles", "elaborado", "aemet"], aviones: ["aviones", "aeropuerto", "avionesFuente"], lonja: ["lonjaPueblo"], incendio: ["incendio", "incendioMapa"]};   // 4.17: los del aeropuerto, con los de encima   // la previsión llega en varias claves
 const EN_EXTRAS = {vuelos: ["aeropuertos", "vuelosBuscado", "vuelosBusqueda"], sequia: ["sequia"]};
 // 15 nov 2026 (lo pidió Isa: «evita datos duplicados»): lo que esta página entiende de extras.json. La nube lo lee de aquí (tiempo-datos,
 // comun.extras_v) y, una semana después de publicarse la página, deja de guardar lo que ella sabe deducir.
@@ -2280,7 +2280,7 @@ const FUENTES = {aviso: "Fuente: AEMET · avisos meteorológicos", ahora: "Fuent
   get aire() { return "Fuentes: Agencia Europea de Medio Ambiente y Copernicus (aire) · CSN (radiación ambiental) · AEMET (UV y radiación solar) · OMS (consejos)" + (polen() ? " · SEAIC (polen)" : ""); },
   agua: "Fuentes: MITECO (boletín hidrológico) · Ministerio de Sanidad (SINAC, agua del grifo)",
   get mar() { return "Fuentes: Puertos del Estado · AEMET" + (enBano() ? " · Junta de Andalucía y Agencia Europea de Medio Ambiente (agua de baño)" : ""); },
-  cielo: "Fuentes: NASA (Luna y Sol) · NOAA · CelesTrak · IGN (Observatorio Astronómico Nacional) · OpenSky · adsbdb",
+  cielo: "Fuentes: NASA (Luna y Sol) · NOAA · CelesTrak · IGN (Observatorio Astronómico Nacional) · OpenSky o adsb.lol · adsbdb",
   espacio: "Fuentes: NASA Worldview · Observatorio de Calar Alto",
   planeta: "Fuentes: NASA · Copernicus · polvo: CAMS (Copernicus, ECMWF)",
   casa: "Fuentes: Red Eléctrica · CNMC (peaje 2.0TD, BOE) · MITECO · Cloudflare",
@@ -2291,7 +2291,7 @@ const FUENTES = {aviso: "Fuente: AEMET · avisos meteorológicos", ahora: "Fuent
   hoy: "Fuentes: Wikipedia · Colegio de Farmacéuticos · ESPN",
   noche: "Fuente: AEMET", resumen: "Fuentes: AEMET · agenda del pueblo · SAS (BOJA, BOE y ofertas) · alertas (AESAN, AEMPS, Safety Gate)",
   dragon: "Fuentes: Federación Andaluza de Piragüismo · Real Federación Española de Piragüismo · Federación Internacional de Barco Dragón (IDBF) · Paddle Europe",
-  carretera: "Fuentes: DGT (cámaras e incidencias) · Consorcio de Transporte del Área de Almería (autobús) · Kiwi.com (vuelos) · OpenSky (aeropuerto)",
+  carretera: "Fuentes: DGT (cámaras e incidencias) · Consorcio de Transporte del Área de Almería (autobús) · Kiwi.com (vuelos) · OpenSky o adsb.lol (aeropuerto)",
   trenes: "Fuente: Renfe (visor de trenes en tiempo real de Alta Velocidad, Larga y Media Distancia)",
   get sismos() { return "Fuentes: Instituto Geográfico Nacional (IGN)" + (E.sismosMundo ? " · Servicio Geológico de EE. UU. (USGS) · mapa: Natural Earth" : ""); },
   mundo: "Fuentes: Servicio Geológico de EE. UU. (USGS) · mapa: Natural Earth",
@@ -2953,7 +2953,17 @@ function tarjetaAviones(n = 3, alta = false) {   // alta: en una columna entera 
   }).join("");
   return `<div data-f="aviones" class="tile${alta ? " avs-t" : ""}" style="--i:5"><div class="k">Aviones encima ahora<em>${A.length ? A.length + " en el aire" : ""}</em></div><div class="avs${alta ? " alta" : ""}">${radarAviones(A, n)}
     <div>${filas ? `<ul class="vuelo">${filas}</ul>` : `<p class="mut" style="font-size:24px;margin-top:20px;line-height:1.4;font-weight:600">Ahora mismo no pasa ningún avión cerca.</p>`}
-    <p class="nota">Se actualiza cada 4 minutos.</p></div></div></div>`;
+    <p class="nota">Se actualiza cada 4 minutos${E.avionesFuente === "adsb.lol" ? " (red abierta adsb.lol: OpenSky no da más consultas ahora)" : ""}.</p></div></div></div>`;
+}
+/* 4.55 (Isa, 22 dic 2026: «ya no veo los vuelos que pasan por encima y no sé por qué»): sin la columna de los aviones (4.18: sin aviones cerca,
+   no sale), por qué, en una línea al pie del cielo; solo en la tele (los aviones se piden desde ella, nunca desde la nube) */
+function notaAviones() {
+  if (E.aviones && E.aviones.length) return "";
+  const pedidos = !!((EB && EB.fuentes) || {}).aviones, err = ((E && E.errores) || {}).aviones;
+  if (!pedidos && !err) return "";
+  const t = E.aviones ? "Aviones: ahora no pasa ninguno a menos de unos 35 km; su columna sale en cuanto pase alguno."
+    : err ? `Aviones: sin datos ahora (${motivoFallo("aviones")}).` : "Aviones: sin datos de los últimos 15 minutos.";
+  return `<p class="nota prescindible">${esc(t)}</p>`;
 }
 /* 4.16 (335, lo pidió Isa el 2 nov 2026): los cruceros previstos en el puerto de Almería (relación oficial de la Autoridad Portuaria; la lee
    la nube, cruceros.py, en extras.json): los de los próximos 30 días, siempre con su fecha */
@@ -3352,7 +3362,7 @@ function tarjetaCieloAdra() {
   const t = enTurno("cielo", ev, 12);
   return `<div data-f="iss x" class="tile cielo-t" style="--i:2"><div class="k">En el cielo de ${esc(E.lugar.nombre)}</div>${luz}${iss}
     ${t.items.length ? `<ul ${t.attr}>${t.items.map(e => `<li ${claveNuevo("cielo:" + e.fecha + e.titulo)}><i>${fechaCorta(e.fecha)}<small>${faltan(e.fecha)}</small></i>
-      <p><b>${esc(e.titulo)}${marcaNuevo("cielo:" + e.fecha + e.titulo)}</b>${detalleCielo(e) ? `<span>${esc(detalleCielo(e))}</span>` : ""}</p></li>`).join("")}</ul>` : ""}</div>`;
+      <p><b>${esc(e.titulo)}${marcaNuevo("cielo:" + e.fecha + e.titulo)}</b>${detalleCielo(e) ? `<span>${esc(detalleCielo(e))}</span>` : ""}</p></li>`).join("")}</ul>` : ""}${notaAviones()}</div>`;
 }
 /* avisos en la cabecera: la Estación Espacial (o Tiangong, 4.0) si pasa en las próximas 3 horas (la que pase antes); lo del calendario, el
    día antes y el mismo día */
@@ -7108,7 +7118,9 @@ function motivoFallo(k) {
   if (/anti-bots/i.test(e)) return "de fuera: pide una comprobación anti-bots (no se pasa)";
   if (/cortafuegos/i.test(e)) return "de fuera: su cortafuegos corta la petición";
   if (c >= 500) return `de fuera: su servidor no responde (error ${c})`;
-  if (c === 403 || c === 429) return `de fuera: no deja entrar (error ${c})`;
+  const espera = (e.match(/\(espera (\d+) s\)/) || [])[1];
+  if (c === 429) return "de fuera: no da más consultas por ahora" + (espera ? ` (pidió esperar ${Math.round(espera / 60)} min)` : "");
+  if (c === 403) return "de fuera: no deja entrar (error 403)";
   if (c === 404) return "de fuera: ya no está donde estaba (error 404)";
   if (/reset|refused|timed? ?out|timeout|unreachable|UnknownHost|Unable to resolve|failed to connect/i.test(e)) return "de fuera: no responde o corta la conexión";
   if (/JSON|Expected|Unterminated|NumberFormat|Index|null/i.test(e)) return "¿ha cambiado su formato? (" + e.slice(0, 60) + ")";
