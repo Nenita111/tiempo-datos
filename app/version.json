@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "4.52",
-  "sha256": "8d8ba1bec28c60e79fdbe6c279523d1b141d17435acb610087108adff56fa7e7",
-  "bytes": 1611119,
-  "notas": "Maremoto: la ampliación del Paseo de los Navegantes ya sale (los turnos siguen de una vuelta a otra; en el móvil, siempre a la vista). Enlaces a una pantalla con #nombre.",
+  "versionCode": 84,
+  "versionName": "4.53",
+  "sha256": "2c1fb16ad2b18302dd16bf8eec87315d3de21864d7152d4142020454b921b0ca",
+  "bytes": 1611295,
+  "notas": "La foto de la Luna por la dirección nueva de la NASA (sin ella, desde el 1 de enero salía dibujada); radiación con el valor del mapa del CSN cuando no da la serie; menos peticiones a lo que pide comprobación anti-bots.",
   "apk": "app/Tiempo.apk"
 }

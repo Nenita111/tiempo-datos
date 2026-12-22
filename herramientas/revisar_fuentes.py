@@ -186,12 +186,13 @@ def iss(L):
     return "las dos estaciones"
 
 def luna(L):
-    # la foto de la Luna de cada año de la NASA (Cielo.lunaSvs): la búsqueda responde y la de este año está
+    # la foto de la Luna de cada año de la NASA (Cielo.lunaSvs): desde dic 2026, la página de cada año en science.nasa.gov/svs con la carpeta
+    # de sus vídeos (las fotos, en assets.science.nasa.gov, cierran el paso a los robots: no se piden)
     y = comun.hoy().year
-    j = json.loads(texto(f"https://svs.gsfc.nasa.gov/api/search/?search=Moon%20Phase%20and%20Libration%2C%20{y}&limit=10"))
-    if not any(r.get("title", "").strip() == f"Moon Phase and Libration, {y}" for r in j.get("results", [])): raise ValueError(f"sin la página de {y}")
-    return f"la de {y}" + (f" y la de {y + 1}" if any(r.get("title", "").strip() == f"Moon Phase and Libration, {y + 1}" for r in json.loads(
-        texto(f"https://svs.gsfc.nasa.gov/api/search/?search=Moon%20Phase%20and%20Libration%2C%20{y + 1}&limit=10")).get("results", [])) else "")
+    carpeta = lambda a: re.search(rf"/svs/a000000/(a\d{{6}}/a\d{{6}})/[^\"'\s<>]*_{a}_", texto(f"https://science.nasa.gov/svs/moon-phase-and-libration-{a}/"))
+    m = carpeta(y)
+    if not m: raise ValueError(f"sin la página de {y}")
+    return f"la de {y} ({m.group(1)})"
 
 def autobus(L):
     # 4.3: el autobús Adra ⇄ Almería (Autobuses.kt): la API de la Red de Consorcios de Transporte de Andalucía da el horario de los dos sentidos
@@ -401,7 +402,8 @@ def radiacion(L):
     if not f: raise ValueError("la REA no da estaciones que midan bien")
     e = min(f, key=lambda x: distancia(L, x["geometry"]["coordinates"][1], x["geometry"]["coordinates"][0]))
     s = json.loads(pedir(f"https://rea.csn.es/rea-api/V1.0/mapa/estaciones/{e['id']}/dataseries/1h"))
-    if not s: raise ValueError(f"la REA no da la serie de {e['properties'].get('name')}")
+    # 4.53: sin serie (desde el 16 dic 2026 la REA las da vacías), la app enseña el valor del mapa: no es una fuente rota
+    if not s: return f"{len(f)} estaciones; sin serie: el valor del mapa en {e['properties'].get('name')}, {round(e['properties'].get('tasagamma') or 0, 1)} nSv/h"
     edad = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromtimestamp(s[-1][0] / 1000, dt.timezone.utc)
     if edad > dt.timedelta(hours=6): raise ValueError(f"lo último de {e['properties'].get('name')} es de hace {edad}")
     return f"{len(f)} estaciones; {e['properties'].get('name')}: {s[-1][1]} nSv/h"

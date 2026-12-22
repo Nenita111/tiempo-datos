@@ -2820,14 +2820,17 @@ function lunaSVG(L, s) {   // la fase dibujada de verdad: parte iluminada y term
   const barrido = L.creciente ? (k < .5 ? 0 : 1) : (k < .5 ? 1 : 0);
   return `<svg viewBox="0 0 100 100" width="${s}" height="${s}" class="wi"><circle cx="50" cy="50" r="${r}" class="l-osc"/><path class="l-luz" d="${limbo} A${rx.toFixed(1)} ${r} 0 0 ${barrido} ${c} ${c - r} Z"/></svg>`;
 }
-const SVS_LUNA = {2026: "a005500/a005587"};   // NASA SVS «Moon Phase and Libration» de cada año
+const SVS_LUNA = {2026: "a005500/a005587", 2027: "a005600/a005691"};   // NASA SVS «Moon Phase and Libration» de cada año
+/* 4.53: el SVS se ha mudado (science.nasa.gov/svs); svs.gsfc.nasa.gov redirige la foto de 2026 bien y la de 2027 a una que no existe: la
+   dirección de las fotos, la nueva (comprobada con las dos el 22 dic 2026) */
+const fotoLuna = (base, h) => `https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/${base}/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.${String(h).padStart(4, "0")}.jpg`;
 function lunaReal(L, s) {
   const d = new Date(), y = d.getUTCFullYear(), base = (((E.luna || {}).svs) || {})[y] || SVS_LUNA[y];   // 4.0: la app busca la de cada año
   const dibujo = lunaSVG(L, s);
   if (!base) return dibujo;
   const h = Math.min(8784, Math.floor((d - Date.UTC(y, 0, 1)) / 36e5) + 1);
   window.lunaDibujada = dibujo;
-  return `<div class="astro luna"><div style="width:${s}px;height:${s}px"><img src="https://svs.gsfc.nasa.gov/vis/a000000/${base}/frames/730x730_1x1_30p/moon.${String(h).padStart(4, "0")}.jpg" alt=""
+  return `<div class="astro luna"><div style="width:${s}px;height:${s}px"><img src="${fotoLuna(base, h)}" alt=""
     onerror="this.parentNode.parentNode.outerHTML = window.lunaDibujada || ''"></div></div>`;
 }
 const fechaLarga = d => `${d.getDate()} de ${MESES[d.getMonth()]}${d.getFullYear() !== new Date().getFullYear() ? " de " + d.getFullYear() : ""}`;
@@ -3758,9 +3761,9 @@ function tarjetaAire() {
     .map(([k, n]) => `<li><span>${n}</span>${escala(A[k])}<b style="color:${(AQ[A[k]] || AQ[1])[1]}">${(AQ[A[k]] || AQ[1])[0]}</b></li>`).join("");
   const escRea = v => { const b = bandaRea(v); return `<span class="esc6">${REA.map(([, c], n) => `<i style="background:${n <= b ? c : "var(--tile2)"}${n === b ? ";box-shadow:0 0 0 2px var(--tx)" : ""}"></i>`).join("")}</span>`; };
   const Rd = E.radiacion || {}, hora = R.length ? R[0].hora : "";
-  const rad = R.length ? `<li class="sub">Radiación ambiental · CSN<em>a las ${esc(hora)}</em></li>` + R.map(s => `<li class="rad"><span>${esc(s.nombre)} <small>a ${s.km} km</small></span>${escRea(s.valor)}<b>${coma(s.valor, 1)} <small>nSv/h</small></b></li>`).join("") : "";
+  const rad = R.length ? `<li class="sub">Radiación ambiental · CSN<em>${hora ? `a las ${esc(hora)}` : "ahora"}</em></li>` + R.map(s => `<li class="rad"><span>${esc(s.nombre)} <small>a ${s.km} km</small></span>${escRea(s.valor)}<b>${coma(s.valor, 1)} <small>nSv/h</small></b></li>`).join("") : "";
   const mesRad = R.filter(s => s.min30 != null && s.max30 != null).map(s => `${coma(s.min30, 1)} a ${coma(s.max30, 1)} en ${esc(s.nombre)}`);
-  const notaRad = R.length ? [mesRad.length ? `Último mes: ${mesRad.join(" y ")}.` : "", Rd.medianaEspana != null ? `Mediana de las ${Rd.enEspana} estaciones de España: ${coma(Rd.medianaEspana, 1)}.` : ""].filter(Boolean).join(" ") || "Radiación gamma al aire libre." : "";
+  const notaRad = R.length ? [mesRad.length ? `Último mes: ${mesRad.join(" y ")}.` : "", R.some(s => s.mapa) ? "El valor de ahora de su mapa (la REA no da hoy la serie de las estaciones)." : "", Rd.medianaEspana != null ? `Mediana de las ${Rd.enEspana} estaciones de España: ${coma(Rd.medianaEspana, 1)}.` : ""].filter(Boolean).join(" ") || "Radiación gamma al aire libre." : "";
   const cab = A && A.hora ? `índice de las ${esc(A.hora)}` : "";
   return `<div data-f="aire radiacion" class="tile aire-t${R.length ? " con-rad" : ""}" style="--i:2"><div class="k">${R.length && !nom ? "Radiación ambiental" : "Calidad del aire"}${cab ? `<em>${cab}</em>` : ""}</div>
     ${nom ? `<div class="aire"><div class="aro" style="border-color:${col}"></div><div><h3>${nom}</h3>${tendenciaAire(A)}<p>${DONDE_AIRE(E.lugar.nombre)}</p></div></div>${recomendacionAire(A)}` : ""}
@@ -4497,24 +4500,21 @@ const hayAlertas = () => alertasAlimentarias().length > 0 || medicamentosRecient
 function tarjetaAlertasJunta() {
   const A = primeroNuevo("alimentarias", alertasAlimentarias()), M = E.medicamentos ? primeroNuevo("medicamentos", medicamentosRecientes()) : [];
   // 21 nov 2026 (lo pidió Isa: «muestra mejor la información, si fuera necesario aumenta el número de pestañas»): los productos, en su pestaña
-  const P = [];
   const S = primeroNuevo("estafas", estafasRecientes()), VN = vectoresVivo();
-  if (!A.length && !M.length && !P.length && !S.length && !VN) return "";
+  if (!A.length && !M.length && !S.length && !VN) return "";
   const TOPE = 6, na = A.length + M.length <= TOPE ? A.length : Math.max(3, TOPE - M.length), nm = A.length + M.length <= TOPE ? M.length : Math.max(3, TOPE - A.length);
   const ta = turnoFijo("alertasA", A, na || 1), tm = turnoFijo("alertasM", M, nm || 1);
   const ts = turnoFijo("alertasE", S, 1);       // las estafas, una por vuelta (van rotando): así no quitan el sitio a los productos
-  const L = [...(VN ? [["v", VN]] : []), ...ta.items.map(x => ["a", x]), ...tm.items.map(x => ["m", x]), ...ts.items.map(x => ["e", x]), ...P.map(x => ["p", x])];
+  const L = [...(VN ? [["v", VN]] : []), ...ta.items.map(x => ["a", x]), ...tm.items.map(x => ["m", x]), ...ts.items.map(x => ["e", x])];
   turnos.siguiente.alertas = turnos.desde.alertas = 0;
   const t = enTurno("alertas", L, 24), cols = Math.min(3, L.length), n = (k, uno, varios) => `${k} ${k === 1 ? uno : varios}`, rota = (k, q) => k > q ? `; ${q} por vuelta` : "";
   const T = {a: `<em class="tp tp-a">Alimento</em>`, m: `<em class="tp tp-m">Medicamento</em>`, p: `<em class="tp tp-p">Producto</em>`, e: `<em class="tp tp-e">Estafa</em>`, v: `<em class="tp tp-v">Mosquitos</em>`};
   const cuenta = [A.length && `${n(A.length, "alimento", "alimentos")} (AESAN${rota(A.length, na)})`, M.length ? `${n(M.length, "medicamento", "medicamentos")} del último mes (AEMPS${rota(M.length, nm)})` : E.medicamentos && "ningún medicamento retirado en el último mes (AEMPS)",
     S.length && `${n(S.length, "estafa", "estafas")} en circulación (INCIBE${rota(S.length, 1)})`,
-    VN && "virus del Nilo (Junta)",
-    P.length ? `${n(P.length, "producto avisado", "productos avisados")} por España (Safety Gate)` : ""].filter(Boolean).join(" · ");
-  const sinFoto = E.productos && E.productos.fotosSin ? ` Sin foto ${E.productos.fotosSin}: Safety Gate no la dio (${esc(E.productos.fotosFallo || "sin respuesta")}).` : "";
+    VN && "virus del Nilo (Junta)"].filter(Boolean).join(" · ");
   return `<div data-f="${[A.length && "alimentarias", E.medicamentos && "medicamentos", (S.length || VN) && "x"].filter(Boolean).join(" ")}" class="tile cons juntas colsT" style="--i:1"><div class="k">Alertas: alimentos, medicamentos y estafas<em>${cuenta}</em></div>
-    <ul class="cols${cols}" ${t.attr}>${t.items.map(([k, x]) => k === "a" ? filaAlim(x, T.a) : k === "m" ? filaMed(x, T.m) : k === "e" ? filaEstafa(x, T.e) : k === "v" ? filaVectores(x, T.v) : filaProd(x, T.p)).join("")}</ul>
-    <p class="nota">Alimentos: si lo tienes en casa, no lo consumas. Medicamentos: mira el lote en la caja y, ante la duda, pregunta en tu farmacia (clase 1, el riesgo más alto). ${S.length ? " Estafas: no abras el enlace del mensaje ni des tus datos." : ""} En cada QR, su ficha oficial.${sinFoto}<span class="sitio-act"></span></p></div>`;
+    <ul class="cols${cols}" ${t.attr}>${t.items.map(([k, x]) => k === "a" ? filaAlim(x, T.a) : k === "m" ? filaMed(x, T.m) : k === "e" ? filaEstafa(x, T.e) : filaVectores(x, T.v)).join("")}</ul>
+    <p class="nota">Alimentos: si lo tienes en casa, no lo consumas. Medicamentos: mira el lote en la caja y, ante la duda, pregunta en tu farmacia (clase 1, el riesgo más alto). ${S.length ? " Estafas: no abras el enlace del mensaje ni des tus datos." : ""} En cada QR, su ficha oficial.<span class="sitio-act"></span></p></div>`;
 }
 function pAlertas() {
   const junta = tarjetaAlertasJunta();
