@@ -428,6 +428,30 @@ def resumen_semana(E, x, ahora):
     return {"tipo": "resumen", "clave": f"resumen:{de}", "texto": "\n".join(lin), "enlace": "https://nenita111.github.io/tiempo-datos/"}
 
 
+# ------------------------------------------------------------------ lo que la tele lleva un día sin conseguir (4.56)
+NUBE_TELE = NUBE_DATOS.replace("datos.json", "tele.json")   # lo deja nube/vuelta.sh con lo que manda la tele al pedir una vuelta (Despertar.kt)
+TELE_HORAS = 6       # si la tele lleva más horas sin decir nada (apagada), lo último que dijo ya no cuenta
+FUENTE_TELE = {"aviones": "los aviones que pasan", "trenes": "los trenes", "cuenta": "los datos de una de las cuentas puestas en ella", "co2": "el CO₂ de la luz",
+               "internet": "la velocidad de internet", "farmacias": "las farmacias de guardia", "rfep": "las regatas de la Federación Española",
+               "iss": "la órbita de la Estación Espacial", "estafas": "los avisos de estafas"}
+
+
+def fallos_tele(T, estado, ahora, vivas=None):
+    """4.56 (lo pidió Isa: «fallos de la tele al móvil»): lo que solo ve la tele (los aviones, sus cuentas…) y lleva un día sin llegar, una
+    vez por fuente y por vez (la clave lleva la última vez buena: si vuelve y otro día falla, avisa otra vez). T es tele.json:
+    {t: cuándo lo dijo la tele, fallos: {fuente: segundos de la última vez buena}}; solo nombres de fuentes (el repositorio es público)."""
+    out, vivas = [], vivas if vivas is not None else set()
+    if not isinstance(T, dict) or not isinstance(T.get("t"), int) or ahora.timestamp() - T["t"] > TELE_HORAS * 3600: return out
+    for f, s in sorted((T.get("fallos") or {}).items()):
+        if f not in FUENTE_TELE or not isinstance(s, int): continue
+        k = f"tele:{f}:{s}"; vivas.add(k)
+        if k in estado: continue
+        d = dt.datetime.fromtimestamp(s, TZ)
+        out.append({"tipo": "tele", "clave": k, "enlace": "", "texto": f"📺 La tele no consigue {FUENTE_TELE[f]} desde el {fecha_dia(d.date().isoformat())} a las {hora(d)}. "
+                    "El motivo lo dice ella: menú ≡ → «Letra, voz y fuentes»."})
+    return out
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--estado", required=True); p.add_argument("--extras", default="extras.json")
@@ -491,6 +515,9 @@ def main():
             r = resumen_semana(json.loads(pedir(NUBE_DATOS)), x if isinstance(x, dict) else {}, ahora)
             if r: n.append(r)
         except Exception as e: fallos.append(f"resumen del domingo: {e}"[:160])
+    try: n += fallos_tele(json.loads(pedir(NUBE_TELE)), estado, ahora, vivas)
+    except Exception as e:
+        if "404" not in str(e): fallos.append(f"tele.json: {e}"[:160])       # hasta que la tele diga algo, no existe
     for a in n: estado[a["clave"]] = ahora.isoformat(timespec="minutes")
     limite = (ahora - dt.timedelta(days=30)).isoformat()
     estado = {k: v for k, v in estado.items() if v >= limite or k in vivas}      # 3.9: lo que sigue ahí no se olvida (no se repite)

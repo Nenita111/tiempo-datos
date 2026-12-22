@@ -42,4 +42,15 @@ h = h.replace(b, "initial-scale=1, maximum-scale=8, user-scalable=yes", 1)
 open("web/index.html", "w", encoding="utf-8").write(h)
 open("web/.nojekyll", "w").close()
 PY
+# 4.56: lo que la tele lleva un día sin conseguir (lo manda ella al pedir la vuelta: «v1;aviones=1797900000», fuente = segundos de la
+# última vez buena) va a tele.json, para que la tarea de los avisos lo lleve al móvil. Solo esa forma (letras, cifras, «;» y «=»); sin
+# entrada (el cron, un push), queda lo de la vuelta anterior, con su hora
+if [[ "${TELE:-}" =~ ^v1(\;[A-Za-z0-9]{1,20}=[0-9]{1,12}){0,12}$ ]]; then
+  mkdir -p estado
+  python3 - "$TELE" <<'PY'
+import json, sys, time
+json.dump({"t": int(time.time()), "fallos": {k: int(v) for k, v in (p.split("=") for p in sys.argv[1].split(";")[1:])}}, open("estado/tele.json", "w"))
+PY
+fi
+if [ -s estado/tele.json ]; then cp estado/tele.json web/tele.json; fi
 echo "Página lista: $(du -sh web | cut -f1)"

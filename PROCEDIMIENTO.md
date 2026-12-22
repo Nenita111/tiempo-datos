@@ -204,6 +204,13 @@ dirigidas («solo Garantía Juvenil», «solo mayores de 45»…). Imprime una l
 cambiado, también sin nada nuevo: hay que subirlo) y apunta en `avisos_enviados.json` lo enviado (30 días; lo que sigue en su lista no se
 olvida, para no repetirlo), para no repetir. Ese fichero solo lleva códigos de avisos y de ofertas públicos.
 
+(4.56, 22 dic 2026, lo pidió Isa: «fallos de la tele al móvil») También avisa de lo que solo ve la tele y lleva un día sin llegar (los
+aviones, los trenes, sus cuentas…): la tele lo dice al pedir una vuelta de la página de internet (`Despertar.kt`, entrada «tele» del flujo
+`nube.yml`: «v1;aviones=1797900000», la fuente y los segundos de su última vez buena), `nube/vuelta.sh` lo deja en `tele.json` junto a la
+página y `fallos_tele` lo lee de ahí; una vez por fuente y por vez, y solo si la tele lo ha dicho en las últimas 6 horas (apagada, nada).
+Hace falta el código de GitHub puesto en la tele (⚙ del móvil de casa). El repositorio es público: solo van nombres de fuentes, y las que
+llevan una cuenta de casa van como «cuenta», sin decir cuál.
+
 (3.9) Antes, `python3 -I herramientas/avisos_movil.py --estado avisos_enviados.json --hace-falta-jev` dice cuántos titulares de ahora no
 tienen aún respuesta de Jev («faltan»): con 0, la tarea no pasa por el sandbox de Composio (las respuestas están en `jev_titulares.json`,
 que guarda el propio script con las de los titulares de ahora y se sube con `avisos_enviados.json`; son de titulares públicos). Con 1 o más,
@@ -322,3 +329,10 @@ los campos antiguos de vuelos (`vuelos`, `vuelosOrigen`, `vuelosFecha`: `vuelos.
 curso y de cada ayuda (son el de su lista más su número) deja de guardarse cuando la página publicada dice que sabe deducirlo
 (`const EXTRAS_V = 2` en `nube/pagina/index.html`, que es la página de la tele) y ha pasado una semana desde que se vio por primera vez
 (`comun.extras_v`): la tele instala la versión nueva cuando Isa la acepta con el mando, y hasta entonces sigue con la de antes.
+
+**Revisión de diciembre (4.56, 22 dic 2026, lo pidió Isa).** `anual.py` (paso «anual» de `diario.py`), del 1 de diciembre al 10 de enero:
+mira lo que la tele necesita del año que entra —la foto de la Luna (la página de ese año de la NASA, science.nasa.gov/svs, y la de reserva
+de la página publicada, `SVS_LUNA`), los festivos (el calendario laboral de la Junta, `sas.festivos`) y los eclipses (que la tabla
+`ECLIPSES` de la página tenga alguno por venir)— y lo dice al móvil con los avisos de la tarea diaria: «todo listo» una vez, cuando están
+los tres; lo que falta, desde el 15 de diciembre (y otra vez el 28 y en enero si sigue faltando). Lo recuerda `estado_diario.json`
+(«anual»); no toca extras.json. Fuera de esas fechas no pide nada.
