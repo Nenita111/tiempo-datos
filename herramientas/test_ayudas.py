@@ -108,6 +108,27 @@ class Paso(unittest.TestCase):
         self.assertEqual(sorted(os.listdir(self.d)), [comun.ESTADO, "extras.json"])
         self.assertTrue(all(a["enlace"] == ayudas.FICHA + a["num"] for a in x["ayudas"]["lista"]))   # con la página de ahora, cada una con su enlace
 
+    def test_busqueda_por_trozos(self):
+        """22 dic 2026: el cortafuegos de la IGAE rechaza la búsqueda con todos los órganos de la Junta; van de TROZO en TROZO, cada
+        convocatoria una vez aunque salga en dos trozos, y con sus páginas."""
+        pedidos = []
+
+        def pedir(r, **q):
+            o = q["organos"].split(","); pedidos.append((len(o), q["page"]))
+            self.assertLessEqual(len(o), ayudas.TROZO)
+            return {"content": [{"numeroConvocatoria": 1}, {"numeroConvocatoria": int(o[0]) * 10 + q["page"]}], "last": q["page"] == 1}
+        orig = ayudas.pedir; ayudas.pedir = pedir; self.addCleanup(setattr, ayudas, "pedir", orig)
+        L = ayudas.buscar({"vpd": "GE"}, list(range(1, 190)))
+        self.assertEqual(pedidos, [(80, 0), (80, 1), (80, 0), (80, 1), (29, 0), (29, 1)])
+        self.assertEqual(sorted(c["numeroConvocatoria"] for c in L), [1, 10, 11, 810, 811, 1610, 1611])
+
+    def test_pagina_rechazada(self):
+        """La página «Acceso denegado» del cortafuegos (HTML en ISO-8859-1) da un error que se entiende, no uno de UTF-8."""
+        orig = comun.pedir; self.addCleanup(setattr, comun, "pedir", orig)
+        comun.pedir = lambda *a, **k: "<html><head><title>P&aacute;gina Rechazada</title></head><body>petici\xf3n</body></html>".encode("latin-1")
+        orig2 = ayudas.PAUSA; ayudas.PAUSA = 0; self.addCleanup(setattr, ayudas, "PAUSA", orig2)
+        with self.assertRaisesRegex(ValueError, "cortafuegos"): ayudas.pedir("/convocatorias/busqueda", page=0)
+
     def test_sin_enlaces_cuando_la_pagina_los_deduce(self):
         """Con una página publicada que dice EXTRAS_V = 2 (y pasada la semana de espera), el enlace de cada ayuda no se guarda: lo deduce."""
         pag = os.path.join(self.d, "pagina.html")

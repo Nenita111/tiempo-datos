@@ -21,7 +21,8 @@ import comun
 API = "https://www.infosubvenciones.es/bdnstrans/api"
 FICHA = "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/"
 TIPOS = "1,3"          # personas físicas sin actividad económica; pymes y personas físicas con actividad (autónomos)
-PAUSA = 0.6
+PAUSA = 1.5            # 22 dic 2026: con 0,6 s el cortafuegos de la IGAE rechazó 3 fichas seguidas de 67
+TROZO = 80             # órganos por búsqueda (buscar)
 MESES = {m: i for i, m in enumerate(comun.MESES, 1)}
 PROVINCIAS = ("ALMERÍA", "CÁDIZ", "CÓRDOBA", "GRANADA", "HUELVA", "JAÉN", "MÁLAGA", "SEVILLA")
 NUMEROS = {"un": 1, "uno": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6}
@@ -30,7 +31,23 @@ MINUS = {"de", "del", "la", "las", "el", "los", "y", "e", "en", "para", "a", "al
 
 def pedir(ruta, **q):
     time.sleep(PAUSA)
-    return json.loads(comun.pedir(API + ruta + "?" + urllib.parse.urlencode(q, safe=",/"), aceptar="application/json", timeout=60))
+    b = comun.pedir(API + ruta + "?" + urllib.parse.urlencode(q, safe=",/"), aceptar="application/json", timeout=60)
+    if b"Rechazada" in b[:400]: raise ValueError("el cortafuegos de la IGAE rechaza la petición (página «Acceso denegado»)")
+    return json.loads(b)
+
+
+def buscar(q, ids):
+    """Las convocatorias de esos órganos (cada una una vez), por trozos de TROZO órganos: desde el 22 dic 2026 el cortafuegos de la IGAE
+    rechaza la búsqueda con los 189 de la Junta (una dirección de unos 1.000 caracteres); con la mitad, no."""
+    vistas = {}
+    for i in range(0, len(ids), TROZO):
+        pag = 0
+        while True:
+            r = pedir("/convocatorias/busqueda", page=pag, **dict(q, organos=",".join(map(str, ids[i:i + TROZO]))))
+            for c in r.get("content") or []: vistas.setdefault(str(c.get("numeroConvocatoria")), c)
+            if r.get("last", True) or pag > 10: break
+            pag += 1
+    return list(vistas.values())
 
 
 def hojas(n):
@@ -185,15 +202,10 @@ def main():
         org = organos(pedir("/organos", vpd="GE", idAdmon="L"), pedir("/organos", vpd="GE", idAdmon="A"))
         for ambito, ids in org.items():
             if not ids: fallos.append(f"sin órganos de {ambito}"); continue
-            q = {"vpd": "GE", "organos": ",".join(map(str, ids)), "pageSize": 200, "order": "fechaRecepcion", "direccion": "desc",
+            q = {"vpd": "GE", "pageSize": 200, "order": "fechaRecepcion", "direccion": "desc",
                  "fechaDesde": (hoy - dt.timedelta(days=730 if ambito == "Adra" else 365)).strftime("%d/%m/%Y")}
             if ambito != "Adra": q["tiposBeneficiario"] = TIPOS
-            lista, pag = [], 0
-            while True:
-                r = pedir("/convocatorias/busqueda", page=pag, **q)
-                lista += r.get("content") or []
-                if r.get("last", True) or pag > 10: break
-                pag += 1
+            lista = buscar(q, ids)
             for c in lista:
                 num = str(c.get("numeroConvocatoria"))
                 vistas += 1
