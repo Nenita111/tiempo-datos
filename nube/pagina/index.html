@@ -1090,6 +1090,7 @@ body.claro .im-mar{fill:#d6e4f0}body.claro .im-costa{stroke:rgba(20,40,70,.75)}b
 .mn-ok{font-size:20px;line-height:1.35;color:var(--tx2);text-align:justify;hyphens:auto}.mn-ok b{color:var(--ok)}
 .mn-f li{display:flex;gap:10px;align-items:baseline;font-size:20px;line-height:1.25;padding:1px 8px;border-radius:8px}.mn-f li b{font-weight:700;flex:1;min-width:0}.mn-f li span{flex:none;color:var(--mu);font-weight:600}
 .mn-f li.mal{background:hsla(5,80%,55%,.16)}.mn-f li.mal span{color:#e5533d}
+.mn-f li.mal{flex-wrap:wrap}.mn-f li.mal em{flex:1 0 100%;font-style:normal;font-size:20px;line-height:1.2;color:var(--mu);font-weight:600}
 .mn-ay{display:flex;gap:28px;justify-content:center;margin-top:24px;font-size:20px;color:var(--mu);font-weight:700}.mn-ay span{white-space:nowrap}
 /* ---------- 4.18 (lo pidió Isa el 3 nov 2026: «haz que las pantallas tengan un diseño moderno y eficiente») ----------
    Más sitio para lo que importa: márgenes, huecos y cabecera más ajustados (unos 40 px más de alto y 16 de ancho para las tarjetas), esquinas
@@ -2013,7 +2014,7 @@ const FUENTES_PAGINA = {ahora: ["prevision", "avisos", "radar", "satelite", "com
   get aire() { return ["aire", "radiacion", "radsol", "prevision"].concat(polen() ? ["x"] : [], olasVigentes() ? ["olas"] : []); },
   agua: ["lluvia", "saih", "sequia", "agua"], get mar() { return ["boya", "playas", "oleaje", "maritima", "mareas"].concat(enBano() ? ["aguaBano"] : []); }, cielo: ["sol", "solVideo", "iss", "luna", "aviones"],
   espacio: ["mtg", "espacio", "vista", "calar", "sonda"], planeta: ["planeta", "tierra", "polvo"], casa: ["luz", "gasolina", "renovable", "tele", "internet"], consumo: ["datadis", "co2"], suministros: ["datadis"],
-  alertas: ["alimentarias", "medicamentos", "productos", "x"], productos: ["productos"], hoy: ["efemerides", "futbol", "farmacias"], dragon: ["regatas", "rfep", "sedes", "x"], carretera: ["camara", "ruta", "camaras", "trafico", "autobus", "vuelos", "aviones"], trenes: ["trenes"],
+  alertas: ["alimentarias", "medicamentos", "x"], productos: ["productos"], hoy: ["efemerides", "futbol", "farmacias"], dragon: ["regatas", "rfep", "sedes", "x"], carretera: ["camara", "ruta", "camaras", "trafico", "autobus", "vuelos", "aviones"], trenes: ["trenes"],
   sismos: ["terremotos", "sismosMundo"], mundo: ["sismosMundo"], campo: ["campo"], pescado: ["lonja"], empleo: ["sae", "ofertasEmpleo"], sas: ["boja", "boe", "bolsaSas", "x"], economia: ["paro", "afiliados", "euribor", "ipc", "festivos"],
   noticias: ["noticias", "cortesAgua", "sangre"], planes: ["x"], espectaculos: ["x"], ayudas: ["x"], cursos: ["x"]};
 const NOMBRE_FUENTE = {islasCalor: "temperatura de la superficie (Landsat)", maremotos: "riesgo de maremoto", inundaciones: "zonas inundables", naturaleza: "biodiversidad (GBIF)", clima: "clima (AEMET)", climaRia: "lo normal en el pueblo (IFAPA)", radsol: "radiación solar (AEMET)", polvo: "polvo del Sáhara", autobus: "autobús", prevision: "previsión", avisos: "avisos", radar: "radar", satelite: "satélite", comarca: "comarca",   incendio: "riesgo de incendio", boya: "boya", playas: "playas", oleaje: "oleaje", maritima: "parte marítimo", mareas: "mareas", aguaBano: "agua de baño", fuegos: "fuegos (NASA)",   espacio: "foto de satélite", vista: "imagen semanal del satélite", sol: "el Sol", planeta: "el planeta", calar: "Calar Alto", luz: "luz", aire: "aire", gasolina: "carburantes",
@@ -2021,11 +2022,11 @@ const NOMBRE_FUENTE = {islasCalor: "temperatura de la superficie (Landsat)", mar
   farmacias: "farmacias", campo: "precios del campo", lonja: "lonja", trafico: "tráfico", noticias: "noticias",
   ofertasEmpleo: "ofertas de empleo", sae: "ofertas del SAE", boja: "BOJA", boe: "BOE", iss: "Estación Espacial", lluvia: "lluvia medida", regatas: "regatas", sedes: "tiempo en las sedes", co2: "CO₂ (REE)",
   sismosMundo: "terremotos del mundo", paro: "paro (SEPE)", afiliados: "afiliados", euribor: "euríbor", festivos: "festivos", rayos: "rayos (EUMETSAT)",
-  vuelos: "vuelos baratos", aviones: "aviones", sonda: "globo sonda", tele: "uso de la tele", internet: "internet", medicamentos: "medicamentos (AEMPS)",
+  vuelos: "vuelos baratos", aviones: "aviones", sonda: "globo sonda", tele: "uso de la tele", internet: "internet", medicamentos: "medicamentos (AEMPS)", estafas: "estafas (INCIBE)",
   productos: "productos (Safety Gate)", agua: "agua del grifo (SINAC)",
   radiacion: "radiación (CSN)", sequia: "sequía (Junta)", camara: "cámara de la DGT", ruta: "cámaras del trayecto (DGT)", camaras: "cámaras cercanas (DGT)", datadis: "consumo de casa (Datadis)", olas: "mapa del oleaje", sangre: "colectas de sangre (SAS)", cortesAgua: "cortes de agua (Hidralia)",
   mtg: "satélite MTG", tierra: "la Tierra (NASA EPIC)", solVideo: "vídeo del Sol", luna: "foto de la Luna (NASA)",
-  ipc: "IPC (INE)", saih: "lluvia ahora (SAIH)", rfep: "Federación Española", bolsaSas: "Bolsa del SAS"};
+  ipc: "IPC (INE)", saih: "lluvia ahora (SAIH)", rfep: "Federación Española", bolsaSas: "Bolsa del SAS", despertar: "página de internet (GitHub)"};
 // caída = la última vez falló y lo último bueno es de hace más del doble de lo normal (o de su periodo más una hora), o no hay nada
 function fuentesCaidas(p) {
   const F = E.fuentes || {}, Er = E.errores || {}, ahora = Date.now(), viejas = esperandoHoy() ? [] : deAyer(), D = E.desfasadas || {};
@@ -2068,7 +2069,7 @@ function esperandoHoy(B = E) {
      la DGT (45 min), la radiación (la última hora de la REA, 6 h) y el informe de sequía (50 días después de acabar su mes).
    Su tarjeta sale vacía o no sale, y arriba se dice qué falta y desde cuándo («⚠ Sin actualizar desde…»).
    Los avisos de AEMET no se quitan (cada uno dice hasta cuándo vale), pero sin datos al día no se dice «Sin avisos». */
-const VALE_H = {tsunami: 12, islasCalor: 24 * 30, maremotos: 24 * 120, climaRia: 24 * 400, inundaciones: 24 * 120, naturaleza: 24 * 7, clima: 24 * 40, radsol: 36, polvo: 30, vista: 72, saih: 2, radar: .5, satelite: 1, aviones: .25, trenes: .25, calar: .75, camara: .75, ruta: .75, camaras: .75, datadis: 24 * 45, olas: 36, mtg: .75, tierra: 48, solVideo: 96, radiacion: 3, sangre: 24, sonda: .5, rayos: .5, trafico: 1, fuegos: 2, tele: 2, cortesAgua: 2,
+const VALE_H = {tsunami: 12, estafas: 72, islasCalor: 24 * 30, maremotos: 24 * 120, climaRia: 24 * 400, inundaciones: 24 * 120, naturaleza: 24 * 7, clima: 24 * 40, radsol: 36, polvo: 30, vista: 72, saih: 2, radar: .5, satelite: 1, aviones: .25, trenes: .25, calar: .75, camara: .75, ruta: .75, camaras: .75, datadis: 24 * 45, olas: 36, mtg: .75, tierra: 48, solVideo: 96, radiacion: 3, sangre: 24, sonda: .5, rayos: .5, trafico: 1, fuegos: 2, tele: 2, cortesAgua: 2,
   comarca: 3, terremotos: 3, aire: 4,
   sol: 6, renovable: 6, sismosMundo: 6, boya: 6, prevision: 12, playas: 12, maritima: 12, oleaje: 12, noticias: 12, futbol: 12,
   lluvia: 12, mareas: 24, incendio: 24, alimentarias: 24, campo: 24, ofertasEmpleo: 24, sae: 24, boja: 24, boe: 24, planeta: 36, efemerides: 36,   farmacias: 36, gasolina: 48, medicamentos: 48, euribor: 48, espacio: 48, bolsaSas: 48, lonja: 72, productos: 72, regatas: 72, rfep: 72, paro: 72, afiliados: 72, ipc: 168,
@@ -4451,7 +4452,11 @@ const pCasa = () => `<div class="main"><div class="col izq" style="grid-template
 /* ---------- alertas (3.0): las alimentarias de la AESAN y los medicamentos retirados, todas a la vez ---------- */
 /* 15 nov 2026 (lo pidió Isa: «estafas en circulación (avisos del INCIBE) en Alertas y productos»): los avisos de seguridad para la ciudadanía del
    INCIBE (extras.estafas, de su RSS: tiempo-datos, incibe.py), los de los últimos 60 días y como mucho 3 (una por vuelta, rotando): su título, a quién afecta y su QR */
-const estafasRecientes = () => (((E.extras || {}).estafas || {}).lista || []).filter(a => a && a.titulo && a.fecha && diasHasta(a.fecha) <= 0 && diasHasta(a.fecha) >= -60 && !vistaYa(vistos["es:" + a.enlace])).slice(0, 3);
+/* 4.54: también los que baja la tele (E.estafas, Estafas.kt: a la nube le corta el cortafuegos del INCIBE): cada aviso una vez, el más nuevo delante */
+const estafasTodas = () => { const v = new Set();
+  return [...((E.estafas || {}).lista || []), ...(((E.extras || {}).estafas || {}).lista || [])].filter(a => a && a.enlace && !v.has(a.enlace) && v.add(a.enlace))
+    .sort((a, b) => String(b.fecha).localeCompare(String(a.fecha))); };
+const estafasRecientes = () => estafasTodas().filter(a => a && a.titulo && a.fecha && diasHasta(a.fecha) <= 0 && diasHasta(a.fecha) >= -60 && !vistaYa(vistos["es:" + a.enlace])).slice(0, 3);
 const filaEstafa = (a, tipo = "") => {
     const d = new Date(a.fecha + "T12:00"), k = "es:" + a.enlace;
     return `<li ${claveNuevo(k)}><div class="md-dia"><b>${d.getDate()}</b><span>${MES3[d.getMonth()]}</span></div>
@@ -4512,7 +4517,7 @@ function tarjetaAlertasJunta() {
   const cuenta = [A.length && `${n(A.length, "alimento", "alimentos")} (AESAN${rota(A.length, na)})`, M.length ? `${n(M.length, "medicamento", "medicamentos")} del último mes (AEMPS${rota(M.length, nm)})` : E.medicamentos && "ningún medicamento retirado en el último mes (AEMPS)",
     S.length && `${n(S.length, "estafa", "estafas")} en circulación (INCIBE${rota(S.length, 1)})`,
     VN && "virus del Nilo (Junta)"].filter(Boolean).join(" · ");
-  return `<div data-f="${[A.length && "alimentarias", E.medicamentos && "medicamentos", (S.length || VN) && "x"].filter(Boolean).join(" ")}" class="tile cons juntas colsT" style="--i:1"><div class="k">Alertas: alimentos, medicamentos y estafas<em>${cuenta}</em></div>
+  return `<div data-f="${[A.length && "alimentarias", E.medicamentos && "medicamentos", (S.length || VN) && "x", S.length && E.estafas && "estafas"].filter(Boolean).join(" ")}" class="tile cons juntas colsT" style="--i:1"><div class="k">Alertas: alimentos, medicamentos y estafas<em>${cuenta}</em></div>
     <ul class="cols${cols}" ${t.attr}>${t.items.map(([k, x]) => k === "a" ? filaAlim(x, T.a) : k === "m" ? filaMed(x, T.m) : k === "e" ? filaEstafa(x, T.e) : filaVectores(x, T.v)).join("")}</ul>
     <p class="nota">Alimentos: si lo tienes en casa, no lo consumas. Medicamentos: mira el lote en la caja y, ante la duda, pregunta en tu farmacia (clase 1, el riesgo más alto). ${S.length ? " Estafas: no abras el enlace del mensaje ni des tus datos." : ""} En cada QR, su ficha oficial.<span class="sitio-act"></span></p></div>`;
 }
@@ -7066,7 +7071,8 @@ setInterval(medirFluidez, 5 * 60000);
    ▲▼ elige · OK quita o pone la pantalla · ◀ ▶ cambia sus segundos (de 5 en 5) · « » la mueve · Atrás o ≡ cierra. Cada cambio se guarda. */
 /* lo que se escribe en la tele, debajo del sitio: abre su diálogo (Android.<t>; fuera de la app no sale) y dice cómo está (Android.<t>Estado).
    4.42: «Luz de casa (Datadis)», la cuenta; 4.47: «Tu sitio en la Bolsa del SAS», las cifras del DNI y el apellido */
-const EN_LA_TELE = [{t: "datadis", titulo: "Luz de casa (Datadis)"}, {t: "bolsa", titulo: "Tu sitio en la Bolsa del SAS"}];
+const EN_LA_TELE = [{t: "datadis", titulo: "Luz de casa (Datadis)"}, {t: "bolsa", titulo: "Tu sitio en la Bolsa del SAS"},
+  {t: "github", titulo: "Página de internet al día"}];   // 4.54: el código de GitHub (Despertar.kt)
 const enLaTele = t => { try { return !!(window.Android && Android[t]); } catch (e) { return false; } };
 const estadoTele = t => { try { return Android[t + "Estado"]() || ""; } catch (e) { return ""; } };
 function filasMenu() { return [{t: "sitio"}].concat(EN_LA_TELE.filter(x => enLaTele(x.t)).map(x => ({t: x.t, tele: x.titulo})), [{t: "mas"}], ordenPantallas().map(p => ({t: "p", p})), [{t: "reset"}]); }
@@ -7093,6 +7099,21 @@ function pintarMenu() {
 }
 /* 4.48: «Letra, voz y fuentes»: el tamaño de la letra, «Buenos días» en voz y cuándo llegó bien lo último de cada fuente */
 const FILAS_SUB = ["letra", "voz", "volver"];
+/* 4.54 (lo pidió Isa: «estado de las fuentes en el menú, qué falla y desde cuándo»): por qué falla, en pocas palabras, de su último error
+   (E.errores): lo que es de fuera (su servidor caído, un cortafuegos, una comprobación anti-bots) y lo que puede ser un cambio suyo */
+function motivoFallo(k) {
+  const e = String(((E && E.errores) || {})[k] || "");
+  if (!e) return "";
+  const m = e.match(/\bHTTP (\d{3})\b/), c = m ? +m[1] : 0;
+  if (/anti-bots/i.test(e)) return "de fuera: pide una comprobación anti-bots (no se pasa)";
+  if (/cortafuegos/i.test(e)) return "de fuera: su cortafuegos corta la petición";
+  if (c >= 500) return `de fuera: su servidor no responde (error ${c})`;
+  if (c === 403 || c === 429) return `de fuera: no deja entrar (error ${c})`;
+  if (c === 404) return "de fuera: ya no está donde estaba (error 404)";
+  if (/reset|refused|timed? ?out|timeout|unreachable|UnknownHost|Unable to resolve|failed to connect/i.test(e)) return "de fuera: no responde o corta la conexión";
+  if (/JSON|Expected|Unterminated|NumberFormat|Index|null/i.test(e)) return "¿ha cambiado su formato? (" + e.slice(0, 60) + ")";
+  return e.slice(0, 90);
+}
 function fuentesSinActualizar() { const D = (E && E.desfasadas) || {}; return Object.keys(D); }
 function menuSub() {
   const j = menu.j || 0, sel = k => FILAS_SUB[j] === k ? " sel" : "";
@@ -7107,7 +7128,7 @@ function menuSub() {
     <li class="mn-x${sel("voz")}"><b>«Buenos días» en voz</b><em>el tiempo de hoy, los avisos, las horas para remar y el mercadillo</em><span class="mn-s">◀ ${AJ.voz ? `a las ${AJ.voz}` : "no"} ▶</span></li>
     <li class="mn-x${sel("volver")}"><b>Volver al menú</b></li></ol>
     <div class="mn-f"><div class="mn-fk">Las fuentes<em>${mal ? `${mal} sin actualizar (lo último que llegó bien) y ${L.length - mal} al día` : `las ${L.length}, al día`}</em></div>
-    ${mal ? `<ul>${L.filter(x => x.mal).map(x => `<li class="mal"><b>${esc(may(x.n))}</b><span>${cuando(x.t)}</span></li>`).join("")}</ul>` : ""}
+    ${mal ? `<ul>${L.filter(x => x.mal).map(x => `<li class="mal"><b>${esc(may(x.n))}</b><span>${cuando(x.t)}</span>${motivoFallo(x.k) ? `<em>${esc(motivoFallo(x.k))}</em>` : ""}</li>`).join("")}</ul>` : ""}
     <p class="mn-ok"><b>Al día:</b> ${L.filter(x => !x.mal).map(x => esc(x.n)).join(" · ")}</p></div>
     <div class="mn-ay"><span>▲ ▼ elegir</span><span>◀ ▶ cambiar</span><span>Atrás volver</span></div></div>`;
 }

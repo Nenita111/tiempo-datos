@@ -107,7 +107,7 @@ def parado(extras, problemas, dia):
 def problemas(x, pasos, codigos, res, dia):
     """Lo que hoy no ha ido: los pasos que han fallado (no los que solo fueron sin Jev), Jev si no estaba, las fuentes rotas de la revisión y
     los vuelos si ayer no se buscaron (hoy aún no toca: se buscan después de este script)."""
-    p = {n: (t[:120], None) for n, t in pasos.items() if codigos.get(n, 0) != 0}
+    p = {n: (t[:120], None) for n, t in pasos.items() if codigos.get(n, 0) not in (0, comun.BLOQUEADO)}   # 4.54: lo bloqueado desde la nube, no
     if re.search(r"sin Jev|¿falló el sandbox", res.get("jev", "")): p["Jev"] = (res["jev"][:120], None)
     for r in res.get("rotas") or []:
         n, _, detalle = r.partition(": ")

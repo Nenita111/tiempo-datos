@@ -70,6 +70,7 @@
     ajustes: () => { const base = (NUBE ? "" : sync("ajustes.json")) || "{}", p = propios(); if (!p) return base;
       try { return JSON.stringify(Object.assign(JSON.parse(base), p)); } catch (e) { return base; } },
     guardarAjustes() {}, menu() {}, pantalla() {}, cambiarSitio() {},
+    githubEstado: () => NUBE ? "" : (sync("github.txt") || ""),   // 4.54: cómo está el código de GitHub en la tele (nunca el código)
     listo() { pedirDatos(0); },
   };
   document.addEventListener("visibilitychange", () => { if (!document.hidden) pedirDatos(0); });
@@ -137,7 +138,9 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
 #mv .mv-aj-l{list-style:none;margin:0;padding:0;display:grid;gap:6px}#mv .mv-aj-l li{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:12px;background:rgba(255,255,255,.05)}
 #mv .mv-aj-l li.no{opacity:.55}#mv .mv-aj-l label{flex:1;display:flex;align-items:center;gap:10px;font-size:16px;min-height:34px}#mv .mv-aj-l input{width:22px;height:22px;accent-color:#e8a33d}
 #mv .mv-aj-l small{color:#9fb0c4;font-weight:500}#mv .mv-aj-l li button{width:38px;height:34px;border-radius:10px;font-size:15px}
-#mv .mv-aj-b{display:flex;gap:10px;margin-top:16px}#mv .mv-aj-b button{flex:1;height:44px;border-radius:12px}#mv .mv-aj-b .si{background:#e8a33d;color:#141e2c}`;
+#mv .mv-aj-b{display:flex;gap:10px;margin-top:16px}#mv .mv-aj-b button{flex:1;height:44px;border-radius:12px}#mv .mv-aj-b .si{background:#e8a33d;color:#141e2c}
+#mv .mv-aj-g{display:flex;gap:8px;margin-top:8px}#mv .mv-aj-g input{flex:1;min-width:0;height:42px;border-radius:12px;border:1px solid #33465e;background:#0f1a2a;color:#eef3f8;padding:0 10px;font:inherit;font-size:15px}
+#mv .mv-aj-g button{height:42px;border-radius:12px;padding:0 14px;background:#e8a33d;color:#141e2c}#mv .mv-aj-gm{margin-top:6px !important;min-height:18px}`;
     document.head.appendChild(st);
     mv = document.createElement("div"); mv.id = "mv";
     mv.innerHTML = `<button class="mv-b mv-izq" type="button" aria-label="Pantalla anterior">◀</button>
@@ -212,7 +215,7 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
       <span>${TITULOS[p]}${hay.includes(p) ? "" : " <small>(ahora sin datos)</small>"}</span></label>
       <button type="button" data-sube="${i}" aria-label="Subir ${TITULOS[p]}"${i ? "" : " disabled"}>▲</button><button type="button" data-baja="${i}" aria-label="Bajar ${TITULOS[p]}">▼</button></li>`).join("");
     caja.firstElementChild.innerHTML = `<h2>Ajustes de este dispositivo</h2><p>Se guardan solo aquí: la tele no cambia.</p>
-      <h3>Tema</h3><div class="mv-aj-t">${tema}</div><h3>Pestañas y su orden</h3><ul class="mv-aj-l">${filas}</ul>
+      <h3>Tema</h3><div class="mv-aj-t">${tema}</div><h3>Pestañas y su orden</h3><ul class="mv-aj-l">${filas}</ul>${NUBE ? "" : seccionGithub()}
       <div class="mv-aj-b"><button type="button" class="vuelve">Como la tele</button><button type="button" class="si">Listo</button></div>`;
     caja.hidden = false;
     const c = caja.firstElementChild;
@@ -225,6 +228,27 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
     c.querySelectorAll("[data-baja]").forEach(b => b.onclick = () => mueve(+b.dataset.baja, 1));
     c.querySelector(".vuelve").onclick = () => { try { localStorage.removeItem(PROPIOS); } catch (e) {} AJ = leerAjustes(); if (window.pintar) pintar(); ajustes(true); };
     c.querySelector(".si").onclick = () => ajustes(false);
+    const g = c.querySelector(".mv-aj-g");
+    if (g) g.onsubmit = async ev => {
+      ev.preventDefault();
+      const x = g.querySelector("input"), m = c.querySelector(".mv-aj-gm"), v = x.value.replace(/\s+/g, "");
+      if (!v) return;
+      m.textContent = "Guardando en la tele…";
+      try {
+        const r = await fetch("github", {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: v, cache: "no-store"});
+        m.textContent = await r.text();
+        if (r.ok) x.value = "";
+      } catch (e) { m.textContent = "No se ha podido hablar con la tele (¿en la wifi de casa?)"; }
+    };
+  }
+  /* 4.54: solo en la página de la tele (la wifi de casa, nunca en internet): pegar el código de GitHub para que la tele tenga al día la
+     página de internet (Despertar.kt). Va a la tele (POST «github», cifrado allí) y nunca se guarda en el móvil ni vuelve a salir */
+  function seccionGithub() {
+    let est = ""; try { est = Android.githubEstado ? Android.githubEstado() : ""; } catch (e) {}
+    return `<h3>Página de internet al día</h3><p>Pega tu código de GitHub (github_pat_…, solo tiempo-datos y el permiso «Actions»): la tele pedirá a
+      GitHub que la ponga al día cada media hora mientras esté encendida.${est ? ` Ahora: ${est}.` : ""}</p>
+      <form class="mv-aj-g" autocomplete="off"><input type="password" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" aria-label="Código de GitHub"><button type="submit">Guardar</button></form>
+      <p class="mv-aj-gm" aria-live="polite"></p>`;
   }
 
   /* ---------- 4.51 (lo pidió Isa: «instalarla como una app: con su icono, a pantalla completa y con los últimos datos aunque no haya

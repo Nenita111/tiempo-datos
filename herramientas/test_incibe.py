@@ -57,9 +57,11 @@ class Incibe(unittest.TestCase):
         ruta = os.path.join(d, "extras.json"); comun.guardar(ruta, {"estafas": {"lista": []}})
         orig = (comun.pedir, comun.fallar, sys.argv)
         comun.pedir, sys.argv = (lambda u, *a, **k: b"<!DOCTYPE html><html><body>PRUEBA 404</body></html>"), ["incibe.py", ruta]
-        comun.fallar = lambda e: (_ for _ in ()).throw(AssertionError(str(e)))
+        codigos = []
+        comun.fallar = lambda e, codigo=1: (codigos.append(codigo), (_ for _ in ()).throw(AssertionError(str(e))))[1]
         try:
             with self.assertRaisesRegex(AssertionError, "cortafuegos"): incibe.main()
+            self.assertEqual(codigos, [comun.BLOQUEADO])        # 4.54: bloqueado desde la nube, no un fallo del paso
         finally: comun.pedir, comun.fallar, sys.argv = orig
         self.assertEqual(comun.leer(ruta), {"estafas": {"lista": []}})
 
