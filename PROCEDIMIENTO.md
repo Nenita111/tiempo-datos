@@ -298,7 +298,14 @@ aviso (`comun.apuntar_aviso`): `diario.py` lo recoge y sale en el mismo «avisar
 **Estafas en circulación (15 nov 2026, lo pidió Isa).** `incibe.py` (paso «estafas» de `diario.py`): los avisos de seguridad para la
 ciudadanía del INCIBE, de su RSS oficial (www.incibe.es/ciudadania/avisos/feed; su robots.txt no lo cierra; uno o dos al mes). Guarda en
 extras.json («estafas») los de los últimos 60 días (título, día, a quién afecta, de qué va y enlace); la tele los enseña en «Alertas y
-productos». Uno recién publicado va además al móvil, una vez.
+productos». Uno recién publicado va además al móvil, una vez. 22 dic 2026 (4.54): su cortafuegos corta a la nube casi cada mañana; la
+tele baja el RSS ella misma (Estafas.kt) y la página junta los dos. Cuando el cortafuegos corta, `incibe.py` sale con el código 3
+(`comun.BLOQUEADO`: lo que la web no deja leer desde la nube) y `diario.py` no lo cuenta como fallo ni avisa al móvil.
+
+**Gasolina (22 dic 2026, 4.54).** El servicio REST del Ministerio (sedeaplicaciones.minetur.gob.es y energia.serviciosmin.gob.es) da 503
+desde el 2 dic; la app usa entonces el geoportal oficial del Ministerio (geoportalgasolineras.es, robots.txt 404: lo mismo que pide su
+página, un producto cada vez) y guarda los precios de cada día 9 días para comparar con los de hace una semana. `revisar_fuentes.py`
+mira los dos. La Federación Española de Piragüismo (rfep.es) y CelesTrak cortan la conexión a la nube: «NO COMPROBABLE» (la tele, sí).
 
 **Virus del Nilo occidental (15 dic 2026, lo pidió Isa).** `vectores.py` (paso «vectores» de `diario.py`): del programa de vigilancia y
 control de vectores de la Junta (página virus-nilo-occidental.html de la Consejería; robots.txt no la cierra), el nivel de riesgo de la

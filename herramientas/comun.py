@@ -273,8 +273,12 @@ def decir(o):
     print(json.dumps(o, ensure_ascii=False))
 
 
+BLOQUEADO = 3      # 4.54: la web corta a los servidores en la nube (y la tele la lee desde casa): no es un fallo del paso ni se avisa
+
+
 def fallar(e, codigo=1):
-    """Un paso que no ha podido: lo dice en su línea ({"error": …}) y sale con su código; extras.json queda como estaba."""
+    """Un paso que no ha podido: lo dice en su línea ({"error": …}) y sale con su código; extras.json queda como estaba. Con [BLOQUEADO], lo
+    que la web no deja leer desde la nube (diario.py no lo cuenta como fallo)."""
     decir({"error": str(e)[:200]})
     sys.exit(codigo)
 

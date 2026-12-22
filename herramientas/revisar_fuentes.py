@@ -39,6 +39,13 @@ def pedir(url, cuerpo=None, tipo=None, agente=UA, tiempo=45):
         ULTIMA.b = c.stdout; return c.stdout
 
 
+def cortada(e):
+    """4.54: la web corta la conexión a los servidores en la nube (CelesTrak, la Federación Española de Piragüismo…): desde aquí no se puede
+    comprobar; la tele, desde casa, sí la lee."""
+    r = getattr(e, "reason", e)
+    return isinstance(r, (ConnectionResetError, ConnectionAbortedError, ConnectionRefusedError)) or "reset" in str(r).lower() or "closed" in str(r).lower()
+
+
 def texto(url, **k):
     b = pedir(url, **k)
     try: return b.decode("utf-8")
@@ -152,10 +159,21 @@ def trafico(L):
     t = pedir("https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml", tiempo=60)[:400000].decode("utf-8", "replace")
     busca(r"situationRecord", t, "incidencias"); return "ok"
 
+GEOPORTAL = {"tipoEstacion": "EESS", "idProvincia": "04", "idMunicipio": None, "idProducto": 1, "rotulo": "", "eessEconomicas": False,
+             "conPlanesDescuento": False, "horarioInicial": None, "horarioFinal": None, "calle": "", "numero": "", "codPostal": "", "tipoVenta": None,
+             "idOperador": None, "nombrePlan": "", "idTipoDestinatario": None, "x0": "", "y0": "", "x1": "", "y1": ""}
+
 def gasolina(L):
-    j = json.loads(texto("https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/04", tiempo=60))
-    if not j.get("ListaEESSPrecio"): raise ValueError("sin estaciones")
-    return f"{len(j['ListaEESSPrecio'])} estaciones"
+    # el servicio REST del Ministerio y, si no responde (503 desde el 2 dic 2026), su geoportal oficial (Fuentes.gasolina, 4.54)
+    try:
+        j = json.loads(texto("https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/04", tiempo=60))
+        if not j.get("ListaEESSPrecio"): raise ValueError("sin estaciones")
+        return f"{len(j['ListaEESSPrecio'])} estaciones"
+    except Exception as e:
+        x = texto("https://geoportalgasolineras.es/rest/busquedaEstaciones", cuerpo=json.dumps(GEOPORTAL).encode(), tipo="application/json; charset=UTF-8", tiempo=60)
+        n = len(re.findall(r"<estaciones><id/><precio>\d", x))
+        if not n: raise ValueError(f"ni el servicio REST ({str(e)[:60]}) ni el geoportal")
+        return f"servicio REST caído ({str(e)[:40]}); el geoportal da {n} precios de gasolina 95"
 
 def luz(L):
     d = comun.hoy()
@@ -180,7 +198,10 @@ def esios(L):
 
 def iss(L):
     # 4.0 (279): la Estación Espacial y Tiangong, del grupo «stations» de CelesTrak (una vez: no pide más de una cada 2 horas)
-    t = texto("https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=TLE")
+    try: t = texto("https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=TLE")
+    except Exception as e:
+        if cortada(e): raise PermissionError("CelesTrak corta la conexión a los servidores en la nube (la tele la lee desde casa; la página enseña la órbita 7 días)")
+        raise
     falta = [n for n, k in (("Estación Espacial", "1 25544"), ("Tiangong", "1 48274")) if k not in t]
     if falta: raise ValueError("sin órbita de " + " ni de ".join(falta))
     return "las dos estaciones"
@@ -228,7 +249,11 @@ def saih(L):
 def rfep(L):
     # 4.8 (300): la Federación Española de Piragüismo (Rfep.kt): el PDF del calendario y la carpeta de resultados de barco dragón
     y = comun.hoy().year
-    if not re.search(r"calendario-competiciones-nacionales-\d{4}[^\"]*\.pdf", texto("https://rfep.es/competiciones/calendario/")): raise ValueError("sin el PDF del calendario")
+    try: cal = texto("https://rfep.es/competiciones/calendario/")
+    except Exception as e:
+        if cortada(e): raise PermissionError("rfep.es corta la conexión a los servidores en la nube (la tele la lee desde casa)")
+        raise
+    if not re.search(r"calendario-competiciones-nacionales-\d{4}[^\"]*\.pdf", cal): raise ValueError("sin el PDF del calendario")
     if not re.search(r"\bterm-\d+\b", texto(f"https://rfep.es/wp-file-download/barco-dragon-temporada-{y}/")): raise ValueError("sin la carpeta de resultados")
     return "calendario y resultados"
 

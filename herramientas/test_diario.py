@@ -40,6 +40,8 @@ class Parado(unittest.TestCase):
         # los vuelos de ayer aún valen (hoy se buscan después); con Jev y sin rotas, nada
         self.assertEqual(diario.problemas({"vuelosBuscado": "2026-11-14"}, {}, {"raif": 0}, {"jev": "12 respuestas por Composio, 0 sin respuesta", "rotas": []}, d(15)), {})
         self.assertEqual(sorted(diario.problemas({}, {}, {}, {"rotas": ["revisar_fuentes.py no acabó (None)"]}, d(15))), ["revisión de fuentes"])
+        # 4.54: lo que la web no deja leer desde la nube (el cortafuegos del INCIBE: código BLOQUEADO) no es un fallo del paso
+        self.assertEqual(diario.problemas({}, {"estafas": 'código 3: {"error": "cortafuegos"}'}, {"estafas": comun.BLOQUEADO}, {}, d(15)), {})
 
     def test_los_vuelos_como_el_15_de_noviembre(self):
         """Lo que pasó: el conector de Kiwi faltó desde el día 11 y nadie avisó. Ahora, el 13 (dos días sin búsqueda)."""

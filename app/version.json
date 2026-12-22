@@ -1,8 +1,8 @@
 {
-  "versionCode": 84,
-  "versionName": "4.53",
-  "sha256": "2c1fb16ad2b18302dd16bf8eec87315d3de21864d7152d4142020454b921b0ca",
-  "bytes": 1611295,
-  "notas": "La foto de la Luna por la dirección nueva de la NASA (sin ella, desde el 1 de enero salía dibujada); radiación con el valor del mapa del CSN cuando no da la serie; menos peticiones a lo que pide comprobación anti-bots.",
+  "versionCode": 85,
+  "versionName": "4.54",
+  "sha256": "0163a91ede7b776631aaae75bd9a33bb32923ab34106615810b421192e6d0f29",
+  "bytes": 1623103,
+  "notas": "Gasolina del geoportal oficial del Ministerio cuando su otro servicio no responde; estafas del INCIBE bajadas por la tele; página de internet al día con tu código de GitHub; en el menú, por qué falla cada fuente.",
   "apk": "app/Tiempo.apk"
 }
