@@ -95,6 +95,28 @@ class Avisos(unittest.TestCase):
         self.assertEqual(A.cuando(None, AHORA), "")
 
 
+class FallosTele(unittest.TestCase):
+    """4.56: lo que la tele lleva un día sin conseguir (tele.json, de nube/vuelta.sh). PRUEBA: las horas y las fuentes."""
+    AHORA = dt.datetime(2026, 12, 23, 11, 7, tzinfo=A.comun.TZ)
+    T = {"t": int(dt.datetime(2026, 12, 23, 10, 40, tzinfo=A.comun.TZ).timestamp()),
+         "fallos": {"aviones": int(dt.datetime(2026, 12, 21, 19, 5, tzinfo=A.comun.TZ).timestamp()), "cuenta": int(dt.datetime(2026, 12, 22, 6, 0, tzinfo=A.comun.TZ).timestamp()), "otra": 5, "iss": "x"}}
+
+    def test_una_vez_por_fuente(self):
+        vivas = set(); n = A.fallos_tele(self.T, {}, self.AHORA, vivas)
+        self.assertEqual([a["clave"] for a in n], [f"tele:aviones:{self.T['fallos']['aviones']}", f"tele:cuenta:{self.T['fallos']['cuenta']}"])     # las que no conoce, fuera
+        self.assertEqual(n[0]["texto"], "📺 La tele no consigue los aviones que pasan desde el lunes 21 dic a las 19:05. El motivo lo dice ella: menú ≡ → «Letra, voz y fuentes».")
+        self.assertIn("los datos de una de las cuentas puestas en ella desde el martes 22 dic a las 6:00", n[1]["texto"])      # sin decir cuál
+        self.assertEqual(vivas, {a["clave"] for a in n})
+        self.assertEqual(A.fallos_tele(self.T, {n[0]["clave"]: "x", n[1]["clave"]: "x"}, self.AHORA), [])                     # ya avisadas
+        otra_vez = dict(self.T, fallos={"aviones": self.T["fallos"]["aviones"] + 86400})
+        self.assertEqual(len(A.fallos_tele(otra_vez, {n[0]["clave"]: "x"}, self.AHORA)), 1)                                   # volvió y ha vuelto a fallar
+
+    def test_tele_apagada_o_sin_fallos(self):
+        self.assertEqual(A.fallos_tele(dict(self.T, t=self.T["t"] - 7 * 3600), {}, self.AHORA), [])      # lleva 7 horas sin decir nada
+        self.assertEqual(A.fallos_tele({"t": self.T["t"], "fallos": {}}, {}, self.AHORA), [])
+        for mal in (None, [], {"fallos": {"aviones": 1}}, {"t": "ayer", "fallos": {"aviones": 1}}): self.assertEqual(A.fallos_tele(mal, {}, self.AHORA), [])
+
+
 class ResumenDomingo(unittest.TestCase):
     """15 dic 2026: el domingo por la tarde, la semana que viene (datos de la página de internet del 15 dic, reales)."""
     E = {"lugar": {"nombre": "Adra"}, "dias": [

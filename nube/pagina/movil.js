@@ -89,7 +89,7 @@
   addEventListener("touchend", e => {
     if (e.touches.length) return;
     const a = t0; t0 = null;
-    if (!a || dedos > 1 || zoom() > 1.05 || (e.target.closest && e.target.closest("#mv")) || aLosLados(a.el)) return;   // ampliada: deslizar la mueve
+    if (!a || dedos > 1 || zoom() > 1.05 || (e.target.closest && e.target.closest("#mv")) || aLosLados(a.el) || (a.el && a.el.closest && a.el.closest("input"))) return;   // 4.56: ni al mover un deslizador (la hora del mapa del cielo)   // ampliada: deslizar la mueve
     const t = e.changedTouches[0], dx = t.clientX - a.x, dy = t.clientY - a.y;
     if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy) && Date.now() - a.t < 900) mover(dx < 0 ? 1 : -1);
   }, {passive: true});
@@ -139,8 +139,8 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
 #mv .mv-aj-l li.no{opacity:.55}#mv .mv-aj-l label{flex:1;display:flex;align-items:center;gap:10px;font-size:16px;min-height:34px}#mv .mv-aj-l input{width:22px;height:22px;accent-color:#e8a33d}
 #mv .mv-aj-l small{color:#9fb0c4;font-weight:500}#mv .mv-aj-l li button{width:38px;height:34px;border-radius:10px;font-size:15px}
 #mv .mv-aj-b{display:flex;gap:10px;margin-top:16px}#mv .mv-aj-b button{flex:1;height:44px;border-radius:12px}#mv .mv-aj-b .si{background:#e8a33d;color:#141e2c}
-#mv .mv-aj-g{display:flex;gap:8px;margin-top:8px}#mv .mv-aj-g input{flex:1;min-width:0;height:42px;border-radius:12px;border:1px solid #33465e;background:#0f1a2a;color:#eef3f8;padding:0 10px;font:inherit;font-size:15px}
-#mv .mv-aj-g button{height:42px;border-radius:12px;padding:0 14px;background:#e8a33d;color:#141e2c}#mv .mv-aj-gm{margin-top:6px !important;min-height:18px}`;
+#mv :is(.mv-aj-g,.mv-aj-nf){display:flex;gap:8px;margin-top:8px}#mv :is(.mv-aj-g,.mv-aj-nf) input{flex:1;min-width:0;height:42px;border-radius:12px;border:1px solid #33465e;background:#0f1a2a;color:#eef3f8;padding:0 10px;font:inherit;font-size:15px}
+#mv :is(.mv-aj-g,.mv-aj-nf) button{height:42px;border-radius:12px;padding:0 14px;background:#e8a33d;color:#141e2c}#mv :is(.mv-aj-gm,.mv-aj-nm){margin-top:6px !important;min-height:18px}`;
     document.head.appendChild(st);
     mv = document.createElement("div"); mv.id = "mv";
     mv.innerHTML = `<button class="mv-b mv-izq" type="button" aria-label="Pantalla anterior">◀</button>
@@ -215,7 +215,7 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
       <span>${TITULOS[p]}${hay.includes(p) ? "" : " <small>(ahora sin datos)</small>"}</span></label>
       <button type="button" data-sube="${i}" aria-label="Subir ${TITULOS[p]}"${i ? "" : " disabled"}>▲</button><button type="button" data-baja="${i}" aria-label="Bajar ${TITULOS[p]}">▼</button></li>`).join("");
     caja.firstElementChild.innerHTML = `<h2>Ajustes de este dispositivo</h2><p>Se guardan solo aquí: la tele no cambia.</p>
-      <h3>Tema</h3><div class="mv-aj-t">${tema}</div><h3>Pestañas y su orden</h3><ul class="mv-aj-l">${filas}</ul>${NUBE ? "" : seccionGithub()}
+      <h3>Tema</h3><div class="mv-aj-t">${tema}</div><h3>Pestañas y su orden</h3><ul class="mv-aj-l">${filas}</ul>${NUBE ? "" : seccionNotas() + seccionGithub()}
       <div class="mv-aj-b"><button type="button" class="vuelve">Como la tele</button><button type="button" class="si">Listo</button></div>`;
     caja.hidden = false;
     const c = caja.firstElementChild;
@@ -228,6 +228,21 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
     c.querySelectorAll("[data-baja]").forEach(b => b.onclick = () => mueve(+b.dataset.baja, 1));
     c.querySelector(".vuelve").onclick = () => { try { localStorage.removeItem(PROPIOS); } catch (e) {} AJ = leerAjustes(); if (window.pintar) pintar(); ajustes(true); };
     c.querySelector(".si").onclick = () => ajustes(false);
+    // 4.56: las notas para la tele (POST «nota» y «nota-fuera»: contesta con las que quedan)
+    const notas = async (ruta, cuerpo) => {
+      const m = c.querySelector(".mv-aj-nm");
+      try {
+        const r = await fetch(ruta, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: cuerpo, cache: "no-store"});
+        if (!r.ok) { m.textContent = await r.text(); return; }
+        const l = await r.json();
+        for (const o of [typeof EB !== "undefined" ? EB : null, typeof E !== "undefined" ? E : null]) if (o) { if (l.length) o.notas = l; else delete o.notas; }
+        if (window.pintar) pintar();
+        ajustes(true);
+      } catch (e) { m.textContent = "No se ha podido hablar con la tele (¿en la wifi de casa?)"; }
+    };
+    const nf = c.querySelector(".mv-aj-nf");
+    if (nf) nf.onsubmit = ev => { ev.preventDefault(); const v = nf.querySelector("input").value.trim(); if (v) notas("nota", v); };
+    c.querySelectorAll("[data-nota]").forEach(b => b.onclick = () => notas("nota-fuera", b.dataset.nota));
     const g = c.querySelector(".mv-aj-g");
     if (g) g.onsubmit = async ev => {
       ev.preventDefault();
@@ -243,6 +258,15 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
   }
   /* 4.54: solo en la página de la tele (la wifi de casa, nunca en internet): pegar el código de GitHub para que la tele tenga al día la
      página de internet (Despertar.kt). Va a la tele (POST «github», cifrado allí) y nunca se guarda en el móvil ni vuelve a salir */
+  /* 4.56 (lo pidió Isa el 22 dic 2026: «notas en la tele desde el móvil»): solo en la página de la tele (la wifi de casa). Las notas se
+     guardan en la tele (Notas.kt: cinco como mucho, 7 días) y salen en «Tu día» y en «Buenos días»; nunca van a internet */
+  function seccionNotas() {
+    const N = (typeof E !== "undefined" && E && E.notas) || [];
+    return `<h3>Notas para la tele</h3><p>Salen en «Tu día» y en «Buenos días» durante 7 días. Se quedan en la tele.</p>
+      ${N.length ? `<ul class="mv-aj-l mv-aj-n">${N.map(n => `<li><label><span>${esc(n.texto)}</span></label><button type="button" data-nota="${esc(n.id)}" aria-label="Quitar la nota">✕</button></li>`).join("")}</ul>` : ""}
+      <form class="mv-aj-nf" autocomplete="off"><input type="text" maxlength="140" placeholder="Escribe una nota…" aria-label="Nota nueva"><button type="submit">Poner</button></form>
+      <p class="mv-aj-nm" aria-live="polite"></p>`;
+  }
   function seccionGithub() {
     let est = ""; try { est = Android.githubEstado ? Android.githubEstado() : ""; } catch (e) {}
     return `<h3>Página de internet al día</h3><p>Pega tu código de GitHub (github_pat_…, solo tiempo-datos y el permiso «Actions»): la tele pedirá a

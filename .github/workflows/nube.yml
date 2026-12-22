@@ -6,6 +6,14 @@ on:
   schedule:
     - cron: "11,41 * * * *"
   workflow_dispatch:
+    # 4.56: la tele, al pedir la vuelta, dice lo que lleva un día sin conseguir («v1;aviones=1797900000»: fuente = segundos de la última vez
+    # buena); va a tele.json y la tarea de los avisos lo lleva al móvil. Solo nombres de fuentes (vuelta.sh ignora lo que no tenga esa forma)
+    inputs:
+      tele:
+        description: "Lo que la tele lleva un día sin conseguir (lo manda ella)"
+        required: false
+        type: string
+        default: ""
   # también al cambiar la página o la parte de la app que baja los datos (publicar_nube.py): así sale enseguida
   push:
     branches: [main]
@@ -46,6 +54,8 @@ jobs:
           key: nube-estado-${{ github.run_id }}
           restore-keys: nube-estado-
       - name: Bajar los datos y montar la página
+        env:
+          TELE: ${{ inputs.tele }}   # por el entorno, nunca dentro de la orden
         run: bash nube/vuelta.sh
       - name: Guardar para la vuelta siguiente
         if: always()

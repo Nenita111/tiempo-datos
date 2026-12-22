@@ -1,8 +1,8 @@
 {
-  "versionCode": 86,
-  "versionName": "4.55",
-  "sha256": "9e30ca6642a784bff57e267aed51054de00c94b9416fdc980e95f190dcb8661b",
-  "bytes": 1627083,
-  "notas": "Los aviones de encima: sin agotar las consultas de OpenSky y, cuando no da más, con la red abierta adsb.lol; en Cielo, una línea dice por qué no sale su columna.",
+  "versionCode": 87,
+  "versionName": "4.56",
+  "sha256": "47be845b579faf41a8725d5c4a0633e4b1ce3db5d62633a783c80a18400b65cb",
+  "bytes": 1665627,
+  "notas": "Tu día (semáforo, tal día como hoy, notas de casa), Cielo de esta noche, Aviones de hoy y El día en 30 segundos; evolución de la gasolina; la versión nueva, en voz",
   "apk": "app/Tiempo.apk"
 }

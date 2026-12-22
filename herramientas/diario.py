@@ -50,6 +50,8 @@ PASOS = [   # nombre, script, tiempo máximo (s); todos reciben extras.json
     ("vectores", "vectores.py", 180),
     # 15 nov 2026: el próximo puente (calendario laboral de la Junta); sus vuelos los busca la tarea una vez a la semana («toca».puente)
     ("puente", "puente.py", 120),
+    # 4.56: la revisión de diciembre (del 1 dic al 10 ene): lo que la tele necesita del año que entra (la Luna, los festivos, los eclipses)
+    ("anual", "anual.py", 120),
     ("sequia", "sequia.py", 900),
 ]
 # el sandbox de Composio (composio_jev.py) repite estos, en este orden, para que Jev vea lo mismo: los que quitan lo pasado (cambian lo que
