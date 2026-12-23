@@ -6765,7 +6765,10 @@ function mapaCielo(t) {
 }
 /* esta noche (del mediodía de hoy al de mañana; de madrugada, la que empezó ayer), cada 10 min: cuándo se ve cada astro (a más de 5° de
    altura con el Sol a más de 6° bajo el horizonte) y cuándo está más alto */
-const baseNoche = () => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate() - (d.getHours() < 12 ? 1 : 0), 12).getTime(); };
+/* «Esta noche», de mediodía a mediodía: la que está en curso si aún es de noche (antes de las 12 y con el Sol a más de 6° bajo el horizonte)
+   y, si no, la que viene. Para la 4.58 (23 dic 2026): antes, hasta las 12:00 era siempre la que acababa, y por la mañana el mapa (el de
+   las 22:00 de hoy) iba con los planetas de anoche y sin el paso de la estación de esa tarde */
+const baseNoche = () => { const d = new Date(), enCurso = d.getHours() < 12 && solAlt(d.getTime()) < -6; return new Date(d.getFullYear(), d.getMonth(), d.getDate() - (enCurso ? 1 : 0), 12).getTime(); };
 /* ---------- 4.57 (lo pidió Isa el 22 dic 2026: «en el mapa del cielo, de dónde salen las lluvias de estrellas y el recorrido de la Estación
    Espacial cuando pasa») ----------
    El radiante de cada lluvia en su máximo (ascensión recta y declinación en grados, J2000) es el de la lista de trabajo de lluvias visuales
@@ -6849,7 +6852,7 @@ function tarjetaConstelaciones(i, t) {
 /* en el móvil y en internet, la hora se elige (de las 18:00 a las 7:00, de media en media hora) */
 function controlCielo(t) {
   if (esTele()) return "";
-  const d = new Date(), base = new Date(d.getFullYear(), d.getMonth(), d.getDate() - (d.getHours() < 12 ? 1 : 0), 18).getTime(), v = Math.max(0, Math.min(26, Math.round((t - base) / 18e5)));
+  const base = baseNoche() + 6 * 36e5, v = Math.max(0, Math.min(26, Math.round((t - base) / 18e5)));   // desde las 18:00 de esa noche
   return `<div class="cm-ctl"><input type="range" min="0" max="26" step="1" value="${v}" aria-label="Hora del mapa" oninput="elegirCielo(${base} + this.value * 18e5)"><button type="button" onclick="elegirCielo(null)">Volver</button></div>`;
 }
 function elegirCielo(t) {
