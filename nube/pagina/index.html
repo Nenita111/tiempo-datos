@@ -657,6 +657,28 @@ i.eds{display:inline-block;font-style:normal;font-size:20px;font-weight:800;colo
 .barras-m .b-v{font-size:20px;font-weight:800;fill:var(--tx);text-anchor:middle}.barras-m .b-m{font-size:20px;font-weight:700;fill:var(--mu);text-anchor:middle}
 .eco-d{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:20px;color:var(--mu);font-weight:600;padding-top:10px;border-top:1px solid var(--linea);margin-top:8px;text-align:left}
 .eco-d b{color:var(--tx);font-weight:800}.eco-d span{white-space:nowrap}
+/* 4.58: «Tipos y divisas» y «Adra en cifras» */
+.dv-l{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:14px}
+.dv-l li{display:grid;grid-template-columns:minmax(0,1fr) auto 180px 272px;gap:22px;align-items:center;padding:13px 20px;border-radius:16px;background:var(--tile2)}.dv-l .dv-v{text-align:right}
+.dv-n{text-align:left}.dv-n b{display:block;font-size:27px;font-weight:800;color:var(--tx);line-height:1.2;white-space:nowrap}.dv-n small{font-size:22px;color:var(--mu);font-weight:600;white-space:nowrap}
+.dv-v{font-size:52px;line-height:1;font-weight:800;color:var(--tx);letter-spacing:-.01em;white-space:nowrap}.dv-v small{font-size:26px;color:var(--tx2);font-weight:700}
+.dv-s{display:block;flex:none}.dv-s polyline{fill:none;stroke:var(--acc);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.dv-s circle{fill:var(--acc)}
+.dv-c{display:grid;gap:3px;font-size:22px;line-height:1.2;color:var(--tx2);font-weight:600;text-align:left;white-space:nowrap}.dv-c b{color:var(--tx);font-weight:800}.dv-c small{font-size:20px;color:var(--mu);font-weight:600}
+html[data-estrecha] .dv-l li{grid-template-columns:minmax(0,1fr) auto;gap:10px 14px}html[data-estrecha] .dv-c{white-space:normal}html[data-estrecha] .dv-n b{white-space:normal}html[data-estrecha] .dv-s{grid-column:1/-1;max-width:100%}html[data-estrecha] .dv-c{grid-column:1/-1}html[data-estrecha] .dv-v{font-size:44px}
+.bce-l{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}.bce-l li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;align-items:baseline;padding:12px 18px;border-radius:14px;background:var(--tile2);font-size:24px;line-height:1.25;color:var(--tx2);font-weight:700}
+.bce-l li>span{text-align:left;hyphens:manual}.bce-l li>b{font-size:36px;color:var(--tx);font-weight:800;white-space:nowrap}.bce-l li small{grid-column:1/-1;font-size:20px;color:var(--mu);font-weight:600;text-align:left;hyphens:manual}
+.bce .k2{margin-top:16px;padding-top:12px;border-top:1px solid var(--linea)}
+.bce .eco-1 p{font-size:24px;line-height:1.3;color:var(--tx2);font-weight:600}.bce .eco-1 p span{display:block;font-size:22px;color:var(--mu);margin-top:4px}
+.cf .eco-1 p{font-size:28px;line-height:1.25;color:var(--tx2);font-weight:700}.cf .eco-1 p span{display:block;font-size:22px;color:var(--mu);font-weight:600;margin-top:4px}
+.cf-g{display:block;max-width:100%;height:auto;margin:8px 0 6px}.cf-g .ar{fill:var(--acc);opacity:.16}.cf-g .ln{fill:none;stroke:var(--acc);stroke-width:4;stroke-linejoin:round;stroke-linecap:round}.cf-g circle{fill:var(--acc)}
+.cf-g text{font-size:20px;font-weight:700;fill:var(--mu)}.cf-g text.v{fill:var(--tx);font-weight:800;font-size:22px}.cf-g line{stroke:var(--linea);stroke-width:1.5}
+.cf-g .b{fill:var(--tile2);stroke:var(--linea)}.cf-g .b-ult{fill:var(--acc)}
+.cf-x{font-size:22px;color:var(--tx2);font-weight:600;line-height:1.35;margin-top:8px}
+.cf-l{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:7px}.cf-l li{display:flex;justify-content:space-between;gap:18px;align-items:baseline;font-size:24px;line-height:1.25;color:var(--tx2);font-weight:600;padding-bottom:7px;border-bottom:1px solid var(--linea)}
+.cf-l li:last-child{border-bottom:0;padding-bottom:0}.cf-l li>span{text-align:left;hyphens:manual}.cf-l li>b{color:var(--tx);font-weight:800;text-align:right;white-space:nowrap}.cf-l li small{font-size:20px;color:var(--mu);font-weight:600}
+.cf-m{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.cf-m li{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:14px;background:var(--tile2);font-size:21px;line-height:1.15;color:var(--tx2);font-weight:600;text-align:center;hyphens:manual;white-space:nowrap}.cf-m li b{font-size:34px;color:var(--tx);font-weight:800}
+html[data-estrecha] .cf-m{grid-template-columns:repeat(3,minmax(0,1fr))}html[data-estrecha] .cf-l li{flex-wrap:wrap;gap:2px 14px}
 .let{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .let li{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:21px;color:var(--tx2);font-weight:600;padding:10px 6px;border-radius:14px;background:var(--tile2)}
 .let li span{white-space:nowrap}.let li b{margin:0;font-size:26px;color:var(--tx);font-weight:800;white-space:nowrap}.let li small{font-size:20px;color:var(--mu);white-space:nowrap;min-width:0;text-align:center}
@@ -870,7 +892,7 @@ body{--h:212;--h2:262}
 body.p-ahora{--h:205;--h2:250}body.p-semana{--h:198;--h2:168}body.p-agua{--h:200;--h2:228}body.p-mar{--h:190;--h2:166}
 body.p-cielo{--h:246;--h2:286}body.p-espacio{--h:266;--h2:308}body.p-planeta{--h:150;--h2:192}body.p-casa{--h:36;--h2:12}body.p-consumo,body.p-suministros{--h:44;--h2:22}body.p-alertas{--h:4;--h2:338}
 body.p-productos{--h:328;--h2:282}body.p-hoy{--h:44;--h2:196}body.p-dragon{--h:356;--h2:196}body.p-noche{--h:230;--h2:260}body.p-resumen{--h:38;--h2:200}body.p-noche #wrap{filter:brightness(.62)}body.p-carretera{--h:26;--h2:48}body.p-sismos{--h:12;--h2:36}body.p-mundo{--h:206;--h2:150}
-body.p-campo{--h:96;--h2:142}body.p-pescado{--h:196;--h2:232}body.p-noticias{--h:222;--h2:10}body.p-economia{--h:158;--h2:44}body.p-empleo{--h:262;--h2:212}
+body.p-campo{--h:96;--h2:142}body.p-pescado{--h:196;--h2:232}body.p-noticias{--h:222;--h2:10}body.p-economia{--h:158;--h2:44}body.p-dinero{--h:146;--h2:196}body.p-cifras{--h:30;--h2:188}body.p-empleo{--h:262;--h2:212}
 body.p-sas{--h:172;--h2:204}body.p-clima{--h:14;--h2:44}body.p-aire{--h:168;--h2:48}body.p-tormentas{--h:262;--h2:46}body.p-inundaciones{--h:214;--h2:190}body.p-calor{--h:18;--h2:350}body.p-maremotos{--h:200;--h2:230}body.p-acuiferos{--h:190;--h2:160}body.p-senderos{--h:110;--h2:30}body.p-planes{--h:38;--h2:330}body.p-ayudas{--h:226;--h2:150}body.p-cursos{--h:250;--h2:170}body.p-espectaculos{--h:318;--h2:268}body.p-naturaleza{--h:120;--h2:84}body.p-aviso{--h:24;--h2:2}
 body{--c1:hsl(var(--h),92%,67%);--c2:hsl(var(--h2),88%,66%);--c1s:hsla(var(--h),92%,62%,.38);--kc:hsl(var(--h),62%,76%);
   --tile2:hsla(var(--h),50%,74%,.075);--linea:hsla(var(--h),40%,80%,.10);
@@ -2073,9 +2095,9 @@ const FUENTES_PAGINA = {dia: ["prevision", "aire", "oleaje", "climaRia", "lluvia
   agua: ["lluvia", "saih", "sequia", "agua"], get mar() { return ["boya", "playas", "oleaje", "maritima", "mareas"].concat(enBano() ? ["aguaBano"] : []); }, cielo: ["sol", "solVideo", "iss", "luna", "aviones"],
   espacio: ["mtg", "espacio", "vista", "calar", "sonda"], planeta: ["planeta", "tierra", "polvo"], casa: ["luz", "gasolina", "renovable", "tele", "internet"], consumo: ["datadis", "co2"], suministros: ["datadis"],
   alertas: ["alimentarias", "medicamentos", "x"], productos: ["productos"], hoy: ["efemerides", "futbol", "farmacias"], dragon: ["regatas", "rfep", "sedes", "x"], carretera: ["camara", "ruta", "camaras", "trafico", "autobus", "vuelos", "aviones"], trenes: ["trenes"],
-  sismos: ["terremotos", "sismosMundo"], mundo: ["sismosMundo"], campo: ["campo"], pescado: ["lonja"], empleo: ["sae", "ofertasEmpleo"], sas: ["boja", "boe", "bolsaSas", "x"], economia: ["paro", "afiliados", "euribor", "ipc", "festivos"],
+  sismos: ["terremotos", "sismosMundo"], mundo: ["sismosMundo"], campo: ["campo"], pescado: ["lonja"], empleo: ["sae", "ofertasEmpleo"], sas: ["boja", "boe", "bolsaSas", "x"], economia: ["paro", "afiliados", "euribor", "ipc", "festivos"], dinero: ["dinero", "euribor"], cifras: ["cifras"],
   noticias: ["noticias", "cortesAgua", "sangre"], planes: ["x"], espectaculos: ["x"], ayudas: ["x"], cursos: ["x"]};
-const NOMBRE_FUENTE = {notas: "notas de casa", islasCalor: "temperatura de la superficie (Landsat)", maremotos: "riesgo de maremoto", inundaciones: "zonas inundables", naturaleza: "biodiversidad (GBIF)", clima: "clima (AEMET)", climaRia: "lo normal en el pueblo (IFAPA)", radsol: "radiación solar (AEMET)", polvo: "polvo del Sáhara", autobus: "autobús", prevision: "previsión", avisos: "avisos", radar: "radar", satelite: "satélite", comarca: "comarca",   incendio: "riesgo de incendio", boya: "boya", playas: "playas", oleaje: "oleaje", maritima: "parte marítimo", mareas: "mareas", aguaBano: "agua de baño", fuegos: "fuegos (NASA)",   espacio: "foto de satélite", vista: "imagen semanal del satélite", sol: "el Sol", planeta: "el planeta", calar: "Calar Alto", luz: "luz", aire: "aire", gasolina: "carburantes",
+const NOMBRE_FUENTE = {notas: "notas de casa", islasCalor: "temperatura de la superficie (Landsat)", maremotos: "riesgo de maremoto", inundaciones: "zonas inundables", naturaleza: "biodiversidad (GBIF)", clima: "clima (AEMET)", climaRia: "lo normal en el pueblo (IFAPA)", dinero: "tipos del BCE y cambio del euro", cifras: "el pueblo en cifras (INE e IECA)", radsol: "radiación solar (AEMET)", polvo: "polvo del Sáhara", autobus: "autobús", prevision: "previsión", avisos: "avisos", radar: "radar", satelite: "satélite", comarca: "comarca",   incendio: "riesgo de incendio", boya: "boya", playas: "playas", oleaje: "oleaje", maritima: "parte marítimo", mareas: "mareas", aguaBano: "agua de baño", fuegos: "fuegos (NASA)",   espacio: "foto de satélite", vista: "imagen semanal del satélite", sol: "el Sol", planeta: "el planeta", calar: "Calar Alto", luz: "luz", aire: "aire", gasolina: "carburantes",
   renovable: "renovables", alimentarias: "alertas AESAN", efemerides: "efemérides", terremotos: "terremotos", futbol: "UD Almería",
   farmacias: "farmacias", campo: "precios del campo", lonja: "lonja", trafico: "tráfico", noticias: "noticias",
   ofertasEmpleo: "ofertas de empleo", sae: "ofertas del SAE", boja: "BOJA", boe: "BOE", iss: "Estación Espacial", lluvia: "lluvia medida", regatas: "regatas", sedes: "tiempo en las sedes", co2: "CO₂ (REE)",
@@ -2267,7 +2289,7 @@ const hayPlaneta = () => !!(E.planeta || (E.polvo && (E.polvo.mapas || []).lengt
 const paginasHay = () => (avisosFuertes().length ? ["aviso"] : []).concat(["ahora", "semana"], hayDia() ? ["dia"] : [], ["estrellas"], estelasHoy() ? ["estelas"] : [], hayDia30() ? ["dia30"] : [], hayClima() || hayCalor() ? ["clima"] : [], hayAire() ? ["aire"] : [], hayAgua() ? ["agua"] : [], hayInundaciones() || hayMaremotos() || hayAcuiferos() ? ["inundaciones"] : [], E.terremotos || E.sismosMundo ? ["sismos"] : [], ["mar"], ["cielo"],
   E.espacio || E.calar || sondaVolando() || vistaFotos().length ? ["espacio"] : [], hayPlaneta() ? ["planeta"] : [], hayNaturaleza() ? ["naturaleza"] : [], ["casa"], hayConsumo() ? ["consumo", "suministros"] : [], hayAlertas() ? ["alertas"] : [], hayProductos() ? ["productos"] : [],
   ["hoy"], hayDragon() ? ["dragon"] : [], hayCarretera() ? ["carretera"] : [], hayTrenes() ? ["trenes"] : [], E.campo || raifVigente().length ? ["campo"] : [], hayLonjaPueblo() ? ["pescado"] : [],
-  noticiasRecientes().length || sorteosActivos().length || cortesVigentes().length || agendaProxima().length ? ["noticias"] : [], hayEconomia() ? ["economia"] : [],
+  noticiasRecientes().length || sorteosActivos().length || cortesVigentes().length || agendaProxima().length ? ["noticias"] : [], hayEconomia() ? ["economia"] : [], hayDinero() ? ["dinero"] : [], hayCifras() ? ["cifras"] : [],
   ofertasVigentes().length || saeVigentes().length ? ["empleo"] : [], haySas() || ofertasSas().length || E.bolsa ? ["sas"] : [], ayudasVivas().length ? ["ayudas"] : [], (c => c.pre.length + c.lin.length)(cursosVivos()) ? ["cursos"] : [], hayPlanes() || hayCine() ? ["planes"] : [], hayEspectaculos() ? ["espectaculos"] : []);
 /* 4.3 (lo pidió Isa el 30 oct 2026: «haz lo pendiente»): ajustes de las pantallas con el mando (≡ en la app): las que no salen, su orden y los
    segundos de cada una. Los guarda la app (Android.ajustes / guardarAjustes, SharedPreferences): los mismos en la app y en el salvapantallas.
@@ -2282,7 +2304,7 @@ const paginasHay = () => (avisosFuertes().length ? ["aviso"] : []).concat(["ahor
 // tierra (agua, mar, inundaciones y acuíferos, terremotos); el cielo y el planeta (cielo, espacio, planeta, naturaleza); el día (hoy, planes,
 // noticias, alertas, casa); moverse (carretera, trenes); y el trabajo y el dinero (campo, lonja, economía, empleo, ayudas y cursos)
 const ORDEN_BASE = ["ahora", "dia", "semana", "clima", "aire", "agua", "mar", "inundaciones", "sismos", "cielo", "estrellas", "estelas", "espacio", "dia30", "planeta", "naturaleza", "hoy", "dragon", "planes", "espectaculos", "noticias",
-  "alertas", "productos", "casa", "consumo", "suministros", "carretera", "trenes", "campo", "pescado", "economia", "empleo", "sas", "ayudas", "cursos"];
+  "alertas", "productos", "casa", "consumo", "suministros", "carretera", "trenes", "campo", "pescado", "economia", "dinero", "cifras", "empleo", "sas", "ayudas", "cursos"];
 const ORDEN_V = 3;
 const SEG_MIN = 5, SEG_MAX = 120, SEG_DEF = 15, SEG_BASE = {dia30: 30};   // 4.56: «El día en 30 segundos», lo que dice su nombre
 function leerAjustes() {
@@ -2328,7 +2350,7 @@ const segundosDe = p => { const s = +AJ.seg[p]; return s >= SEG_MIN && s <= SEG_
 const rota = p => (p && p !== "aviso" ? segundosDe(p) : SEG_DEF) * 1000;
 const TITULOS = {aviso: "Aviso", ahora: "Ahora", dia: "Tu día", estrellas: "Cielo de esta noche", estelas: "Aviones de hoy", dia30: "El día en 30 segundos", semana: "Semana", inundaciones: "Inundaciones y acuíferos", calor: "Calor", maremotos: "Maremotos", acuiferos: "Acuíferos", clima: "Clima", aire: "Aire y sol", naturaleza: "Naturaleza", agua: "Agua", mar: "Mar", cielo: "Cielo", espacio: "Espacio", planeta: "Planeta", casa: "Casa", consumo: "Mi luz", suministros: "Luz por suministro",
   alertas: "Alertas", productos: "Productos peligrosos", hoy: "Hoy", dragon: "Barco dragón", noche: "Noche", resumen: "Buenos días", carretera: "Carretera", trenes: "Trenes", sismos: "Terremotos", mundo: "Mundo", campo: "Campo", pescado: "Lonja", noticias: "Noticias",
-  economia: "Economía", empleo: "Empleo", sas: "SAS", planes: "Planes", espectaculos: "Conciertos y espectáculos", ayudas: "Ayudas", cursos: "Cursos gratis"};
+  economia: "Economía", empleo: "Empleo", sas: "SAS", planes: "Planes", espectaculos: "Conciertos y espectáculos", ayudas: "Ayudas", cursos: "Cursos gratis", dinero: "Tipos y divisas", get cifras() { const m = (typeof E !== "undefined" && E && E.cifras || {}).municipio; return m ? `${m} en cifras` : "El pueblo en cifras"; }};
 const FUENTES = {dia: "Fuentes: AEMET (previsión por horas y avisos) · Junta de Andalucía (calidad del aire; IFAPA, red RIA) · Puertos del Estado (oleaje)",
   estrellas: "Fuentes: Hipparcos (ESA), por d3-celestial · JPL de la NASA (planetas) · IMO y OAN (lluvias de estrellas) · CelesTrak (estaciones) · cálculo propio", estelas: "Fuentes: OpenSky Network o adsb.lol (posiciones) · adsbdb (rutas)",
   dia30: "Fuentes: EUMETSAT (satélite MTG) · Observatorio de Calar Alto", aviso: "Fuente: AEMET · avisos meteorológicos", ahora: "Fuente: AEMET", semana: "Fuente: AEMET",
@@ -2361,6 +2383,8 @@ const FUENTES = {dia: "Fuentes: AEMET (previsión por horas y avisos) · Junta d
   planes: "Fuentes: Ayuntamiento de Adra (Adra en la Senda) · Turismo de Almería · Motril Turismo · Diputación de Almería · Junta de Andalucía (agenda) · cine: Sensacine",
   espectaculos: "Fuentes: Turismo de Almería (Ayuntamiento de Almería) · Ayuntamiento de Roquetas de Mar (Faro Cultural) · Ayuntamiento de El Ejido (Cultura) · Motril Turismo · agenda de Adra",
   ayudas: "Fuente: Base de Datos Nacional de Subvenciones (IGAE)", cursos: "Fuente: Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
+  dinero: "Fuentes: Banco de España (tipos oficiales y cambios de referencia del BCE, euríbor y Letras del Tesoro)",
+  cifras: "Fuentes: INE (población oficial y Atlas de renta de los hogares) · Instituto de Estadística y Cartografía de Andalucía (SIMA)",
   economia: "Fuentes: SEPE (paro registrado) · Seguridad Social (afiliados) · Banco de España (euríbor y Letras del Tesoro) · Junta de Andalucía (calendario laboral)",
   noticias: "Fuentes: Diario de Almería · La Voz de Almería · Noticias de Almería · Ideal Almería · Adra Digital"};
 const SORTEOS_FUENTE = "Fuentes: Diario de Almería · La Voz · Noticias de Almería · Ideal · Adra Digital · sorteos: Instagram";
@@ -6086,6 +6110,128 @@ function pEconomia() {
   return `<div class="main" style="grid-template-columns:${[c1, c2, c3].map((l, i) => l.length ? ["1.12fr", "1fr", ".78fr"][i] : "").filter(Boolean).join(" ")}">
     ${col(c1, ["1fr", "auto"])}${col(c2, ["1fr", "auto"])}${col(c3, c3.length > 1 ? ["auto", "1fr"] : ["1fr"])}</div>`;
 }
+/* ---------- 4.58 (lo pidió Isa el 23 dic 2026: «haz 9, 13»): «Tipos y divisas» (E.dinero: los tipos oficiales del BCE y los cambios de
+   referencia del euro, de los ficheros diarios del Banco de España, junto al euríbor y las Letras que ya salían en Economía) y
+   «Adra en cifras» (E.cifras: población oficial, renta e indicadores del INE y la ficha municipal del SIMA, del IECA). Solo los datos:
+   nada de recomendar qué hacer con el dinero ---------- */
+const hayDinero = () => !!(E.dinero && ((E.dinero.bce || []).length || (E.dinero.cambio || []).length));
+const TIPO_BCE = {deposito: ["Facilidad de depósito", "lo que el BCE paga a los bancos por guardar su dinero; con él guía su política"],
+  principal: ["Operaciones principales de financiación", "a lo que presta a los bancos a una semana"], credito: ["Facilidad de crédito", "a lo que les presta de un día para otro"]};
+const MONEDA = {USD: ["Dólar (EE. UU.)", "$", 4, 3], GBP: ["Libra esterlina", "£", 4, 3], CHF: ["Franco suizo", "CHF", 4, 3], JPY: ["Yen japonés", "¥", 2, 5]};
+const movTipo = x => x.desde ? `${x.tipo > x.antes ? "▲ subió" : "▼ bajó"} el ${fechaConAnio(x.desde)} · antes, ${coma(x.antes, 2)}&nbsp;%` : x.sinCambioDesde ? `sin cambios al menos desde el ${fechaConAnio(x.sinCambioDesde)}` : "";
+const nombreMesDe = m => MESES[+String(m).slice(5, 7) - 1];
+function tarjetaBce(i) {
+  const B = (E.dinero || {}).bce || [];
+  if (!B.length) return "";
+  const d = B.find(x => x.k === "deposito") || B[0], R = E.euribor || {}, O = R.oficial || [], u = O[O.length - 1], D = R.diario, L = R.letras || [], F = [];
+  if (D) F.push([`Euríbor a un año`, `${coma(D.valor, 3)}&nbsp;%`, `el ${fechaCorta(D.fecha)}`]);
+  if (u) F.push([`Euríbor oficial de ${nombreMesDe(u.mes)}`, `${coma(u.valor, 3)}&nbsp;%`, "el de las hipotecas"]);
+  for (const x of L.filter(x => x.plazo === 12 || x.plazo === 6).sort((a, b) => b.plazo - a.plazo)) F.push([`Letras del Tesoro a ${x.plazo} meses`, `${coma(x.tipo, 3)}&nbsp;%`, `subasta del ${fechaCorta(x.fecha)}`]);
+  return `<div data-f="dinero${F.length ? " euribor" : ""}" class="tile eco bce" style="--i:${i}"><div class="k">Tipos del BCE<em>a ${diaFecha(d.fecha)}</em></div>
+    <div class="eco-1" data-bce="${d.k}"><b class="num eco-n">${coma(d.tipo, 2)}<small> %</small></b><p><b>${TIPO_BCE[d.k][0]}</b>: ${TIPO_BCE[d.k][1]}<span>${movTipo(d)}</span></p></div>
+    <ul class="bce-l">${B.filter(x => x !== d).map(x => `<li data-bce="${x.k}"><span>${TIPO_BCE[x.k][0]}</span><b class="num">${coma(x.tipo, 2)}&nbsp;%</b><small>${TIPO_BCE[x.k][1]}</small>${movTipo(x) ? `<small>${movTipo(x)}</small>` : ""}</li>`).join("")}</ul>
+    ${F.length ? `<div class="k k2">Para comparar<em>Banco de España</em></div><ul class="cf-l" data-comparar>${F.map(([a, b, c]) => `<li><span>${a}${c ? `<small> · ${c}</small>` : ""}</span><b>${b}</b></li>`).join("")}</ul>` : ""}
+    ${qrPie(E.dinero.urlTipos, "Tipos de interés, en el <b>Banco de España</b>", 56)}</div>`;
+}
+function chispa(S, W = 180, H = 60) {   // los últimos días de una serie, en una línea (a su tamaño de verdad: sin letra)
+  if (!S || S.length < 2) return "";
+  const mn = Math.min(...S), mx = Math.max(...S), y = v => 6 + (1 - (v - mn) / ((mx - mn) || 1)) * (H - 12), x = i => 4 + i / (S.length - 1) * (W - 12);
+  return `<svg class="dv-s" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Los últimos ${S.length} días hábiles"><polyline points="${S.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/><circle cx="${x(S.length - 1).toFixed(1)}" cy="${y(S[S.length - 1]).toFixed(1)}" r="5"/></svg>`;
+}
+function tarjetaCambio(i) {
+  const C = (E.dinero || {}).cambio || [];
+  if (!C.length) return "";
+  const pct = (v, a) => a ? `<b>${signo(Math.round((v / a[1] - 1) * 1000) / 10, 1)}${Math.round((v / a[1] - 1) * 1000) ? "&nbsp;%" : ""}</b>` : "";
+  return `<div data-f="dinero" class="tile eco divisas" style="--i:${i}"><div class="k">Lo que vale un euro<em>cambio de referencia del BCE · ${diaFecha(C[0].fecha)}</em></div>
+    <ul class="dv-l">${C.map(x => { const [nombre, simb, dec, inv] = MONEDA[x.k] || [x.k, x.k, 4, 3];
+      return `<li data-div="${x.k}"><div class="dv-n"><b>${nombre}</b><small>1&nbsp;${simb} = ${coma(1 / x.valor, inv)}&nbsp;€</small></div><b class="num dv-v">${coma(x.valor, dec)}<small> ${simb}</small></b>${chispa(x.serie)}
+        <div class="dv-c">${x.mes ? `<span>en un mes, ${pct(x.valor, x.mes)}</span>` : ""}${x.anio ? `<span>en un año, ${pct(x.valor, x.anio)}</span>` : ""}${x.min ? `<small>12 meses: ${coma(x.min[1], dec)} – ${coma(x.max[1], dec)}</small>` : ""}</div></li>`; }).join("")}</ul>
+    <p class="nota">Cambios de referencia que el Banco Central Europeo publica cada día hábil; el banco o la casa de cambio aplican el suyo, con su comisión. La línea, los últimos ${(C[0].serie || []).length} días hábiles; «en un mes» y «en un año», lo que ha subido o bajado el euro frente a esa moneda.</p>
+    ${qrPie(E.dinero.urlCambio, "Tipos de cambio, en el <b>Banco de España</b>", 56)}</div>`;
+}
+function pDinero() {
+  const a = tarjetaCambio(1), b = tarjetaBce(2);
+  return `<div class="main" style="grid-template-columns:${a && b ? "minmax(0,1.42fr) minmax(0,1fr)" : "minmax(0,1fr)"}">${a ? `<div class="col" style="grid-template-rows:1fr">${a}</div>` : ""}${b ? `<div class="col" style="grid-template-rows:1fr">${b}</div>` : ""}</div>`;
+}
+
+const hayCifras = () => !!(E.cifras && (E.cifras.poblacion || E.cifras.renta || E.cifras.demografia || E.cifras.sima));
+const sima = k => ((E.cifras || {}).sima || {})[k];   // un dato de la ficha municipal del SIMA: {r: rótulo, p: año, v: número | t: texto}
+/* una serie por años ([[año, valor], …]) en una línea con su área: el primero y el último, con su cifra; debajo, los años redondos */
+function lineaAnios(S, W = 590, H = 250) {
+  if (!S || S.length < 2) return "";
+  const a0 = S[0][0], a1 = S[S.length - 1][0], V = S.map(p => p[1]), mx = Math.max(...V), mn = Math.min(...V), base = mn - (mx - mn) * .25;
+  const x = a => 8 + (a - a0) / (a1 - a0) * (W - 16), y = v => 34 + (1 - (v - base) / (mx - base)) * (H - 34 - 34), P = S.map(p => `${x(p[0]).toFixed(1)},${y(p[1]).toFixed(1)}`);
+  const años = []; for (let a = Math.ceil(a0 / 10) * 10; a <= a1 - 5; a += 10) if (a >= a0 + 6) años.push(a);
+  return `<svg class="cf-g" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="De ${a0} a ${a1}">
+    <path class="ar" d="M${P[0]} L${P.join(" L")} L${x(a1).toFixed(1)},${H - 30} L${x(a0).toFixed(1)},${H - 30} Z"/><polyline class="ln" points="${P.join(" ")}"/>
+    <circle cx="${x(a0).toFixed(1)}" cy="${y(V[0]).toFixed(1)}" r="6"/><circle cx="${x(a1).toFixed(1)}" cy="${y(V[V.length - 1]).toFixed(1)}" r="7"/>
+    <text class="v" x="${x(a0).toFixed(1)}" y="${(y(V[0]) - 20).toFixed(1)}">${miles(V[0])}</text><text class="v" x="${x(a1).toFixed(1)}" y="${(y(V[V.length - 1]) - 14).toFixed(1)}" text-anchor="end">${miles(V[V.length - 1])}</text>
+    <line x1="8" y1="${H - 30}" x2="${W - 8}" y2="${H - 30}"/><text x="${x(a0).toFixed(1)}" y="${H - 6}">${a0}</text><text x="${x(a1).toFixed(1)}" y="${H - 6}" text-anchor="end">${a1}</text>
+    ${años.map(a => `<text x="${x(a).toFixed(1)}" y="${H - 6}" text-anchor="middle">${a}</text>`).join("")}</svg>`;
+}
+function barrasAnios(S, fmt, W = 38, G = 10, H = 110) {   // una barra por año, con la cifra del primero y del último
+  if (!S || S.length < 2) return "";
+  const V = S.map(p => p[1]), mx = Math.max(...V), mn = Math.min(...V), base = mn - (mx - mn) * .5, alto = v => 16 + (v - base) / (mx - base) * (H - 16), ancho = S.length * (W + G) - G;
+  return `<svg class="cf-g" width="${ancho}" height="${H + 58}" viewBox="0 0 ${ancho} ${H + 58}" role="img" aria-label="De ${S[0][0]} a ${S[S.length - 1][0]}">${S.map((p, i) => { const h = alto(p[1]), u = i === S.length - 1, cx = i * (W + G) + W / 2;
+    return `<rect class="${u ? "b-ult" : "b"}" x="${i * (W + G)}" y="${(H - h + 28).toFixed(1)}" width="${W}" height="${h.toFixed(1)}" rx="6"/>${u || !i ? `<text class="v" x="${u ? ancho : 0}" y="${(H - h + 20).toFixed(1)}" text-anchor="${u ? "end" : "start"}">${fmt(p[1])}</text>` : ""}
+      <text x="${cx}" y="${H + 52}" text-anchor="middle">${String(p[0]).slice(2)}</text>`; }).join("")}</svg>`;
+}
+function tarjetaPoblacion(i) {
+  const P = (E.cifras || {}).poblacion;
+  if (!P) return "";
+  const S = P.serie || [], ant = S[S.length - 2], d = ant ? P.total - ant[1] : null, mx = S.reduce((a, b) => b[1] > a[1] ? b : a, S[0] || [P.anio, P.total]), a01 = sima("a01"), a04 = sima("a04"), b05 = sima("b05");
+  const mas = [mx[0] === P.anio ? "la cifra más alta de la serie" : `la más alta, ${miles(mx[1])} en ${mx[0]}`, a04 ? `${miles(a04.v)} núcleos de población` : "", b05 ? `${miles(b05.v)} personas en diseminado` : "",
+    a01 ? `${coma(a01.v, 1)}&nbsp;km² · ${coma(P.total / a01.v, 0)} habitantes por km²` : ""].filter(Boolean);
+  return `<div data-f="cifras" class="tile eco cf cf-p" style="--i:${i}"><div class="k">Población<em>cifra oficial a 1 de enero de ${P.anio} · INE</em></div>
+    <div class="eco-1"><b class="num eco-n" data-cf="total">${miles(P.total)}</b><p>habitantes<span>${d != null ? `${d ? signo(d) : "los mismos"} ${d ? "que" : "que"} un año antes` : ""}${P.hombres && P.mujeres ? ` · ${miles(P.hombres)} hombres y ${miles(P.mujeres)} mujeres` : ""}</span></p></div>
+    ${lineaAnios(S)}<p class="cf-x">${may(mas.join(" · "))}.</p></div>`;
+}
+function tarjetaComoSomos(i) {
+  const D = (E.cifras || {}).demografia, b09 = sima("b09"), b10 = sima("b10"), b11 = sima("b11"), F = [];
+  if (D) { if (D.edad != null) F.push(["Edad media", `${coma(D.edad, 1)} años`]);
+    if (D.menores != null) F.push(["Menores de 18 años", `${coma(D.menores, 1)}&nbsp;%`]);
+    if (D.mayores != null) F.push(["De 65 años o más", `${coma(D.mayores, 1)}&nbsp;%`]);
+    if (D.hogar != null) F.push(["Personas por hogar", coma(D.hogar, 1), D.unipersonales != null ? `de una sola persona, el ${coma(D.unipersonales, 1)}&nbsp;% de los hogares` : ""]);
+    if (D.espanola != null) F.push(["Con nacionalidad española", `${coma(D.espanola, 1)}&nbsp;%`]); }
+  if (b09) F.push([`Extranjeros (${b09.p})`, miles(b09.v), b10 && b10.t ? `de ${esc(b10.t)}${b11 ? `, el ${coma(b11.v, 1)}&nbsp;%` : ", la mayoría"}` : ""]);
+  if (!F.length) return "";
+  return `<div data-f="cifras" class="tile eco cf" style="--i:${i}"><div class="k">Cómo somos<em>${D ? `INE, ${D.anio}` : "IECA"}</em></div>
+    <ul class="cf-l">${F.map(([a, b, c]) => `<li><span>${a}${c ? `<small> · ${c}</small>` : ""}</span><b>${b}</b></li>`).join("")}</ul></div>`;
+}
+function tarjetaMovimiento(i) {
+  const n = sima("b14"), m = sima("b15"), c = sima("b16"), en = sima("b13"), sa = sima("b12"), C = [[n, "nacidos"], [m, "fallecidos"], [c, "bodas"], [en, "llegaron"], [sa, "se fueron"]].filter(x => x[0] && x[0].v != null);
+  if (!C.length) return "";
+  const años = [...new Set(C.map(x => x[0].p))], saldo = (a, b, t) => a && b && a.v != null && b.v != null ? `${t}, <b>${signo(a.v - b.v)}</b>` : "";
+  const pie = [saldo(n, m, "nacidos menos fallecidos"), saldo(en, sa, "los que llegaron a vivir menos los que se fueron")].filter(Boolean).join(" · ");
+  return `<div data-f="cifras" class="tile eco cf" style="--i:${i}"><div class="k">El año en el pueblo<em>${años.join(" y ")} · IECA</em></div>
+    <ul class="cf-m">${C.map(([x, t]) => `<li><b>${miles(x.v)}</b>${t}</li>`).join("")}</ul>${pie ? `<p class="cf-x">${may(pie)}.</p>` : ""}</div>`;
+}
+function tarjetaRenta(i) {
+  const R = (E.cifras || {}).renta;
+  if (!R) return "";
+  const S = R.serie || [], ant = S[S.length - 2], p0 = S[0], sube = (a, b) => `${signo(Math.round((a / b - 1) * 1000) / 10, 1)}&nbsp;%`;
+  return `<div data-f="cifras" class="tile eco cf" style="--i:${i}"><div class="k">Renta<em>neta media al año · INE, ${R.anio}</em></div>
+    <div class="eco-1"><b class="num eco-n" data-cf="renta">${miles(R.persona)}<small> €</small></b><p>por persona<span>${R.hogar ? `${miles(R.hogar)}&nbsp;€ por hogar` : ""}</span></p></div>
+    ${barrasAnios(S, v => `${miles(v)} €`)}<p class="cf-x">${may([ant ? `${sube(R.persona, ant[1])} en un año` : "", p0 && p0[0] < R.anio - 1 ? `${sube(R.persona, p0[1])} desde ${p0[0]}` : ""].filter(Boolean).join(" · "))}.</p></div>`;
+}
+function tarjetaEconomiaPueblo(i) {
+  const e = sima("e05"), h = sima("h01"), c = sima("d02"), ha = sima("d03"), t = sima("f01"), j = sima("j11"), k = sima("k02"), kh = sima("k04"), vn = sima("c08"), vs = sima("c09"), P = (E.cifras || {}).poblacion, F = [];
+  if (e) F.push([`Establecimientos con actividad (${e.p})`, miles(e.v), h && h.v != null ? `${miles(h.v)} de ${esc(h.r.replace(/^Sección \w+\. /, "").replace(/^./, x => x.toLowerCase()))}` : ""]);
+  if (c && c.t) F.push([`Cultivo principal de regadío (${c.p})`, esc(c.t.toLowerCase()), ha && ha.v != null ? `${miles(ha.v)} hectáreas` : ""]);
+  if (j) F.push([`Tasa municipal de desempleo (${j.p})`, `${coma(j.v, 1)}&nbsp;%`]);
+  if (vs && vs.v != null) F.push([`Compraventas de vivienda (${vs.p})`, miles(vs.v + (vn && vn.v || 0)), vn && vn.v != null ? `${miles(vn.v)} de obra nueva` : ""]);
+  if (t) F.push([`Turismos (${t.p})`, miles(t.v), P ? `uno por cada ${coma(P.total / t.v, 1)} habitantes` : ""]);
+  if (k) F.push([`Gasto del Ayuntamiento (${k.p})`, `${coma(k.v / 1e6, 1)} mill. €`, kh && kh.v != null ? `${miles(kh.v)}&nbsp;€ por habitante` : ""]);
+  if (!F.length) return "";
+  return `<div data-f="cifras" class="tile eco cf" style="--i:${i}"><div class="k">De qué vive<em>IECA</em></div>
+    <ul class="cf-l">${F.map(([a, b, x]) => `<li><span>${a}${x ? `<small> · ${x}</small>` : ""}</span><b>${b}</b></li>`).join("")}</ul>
+    <p class="nota prescindible">Cifras oficiales del INE y de la ficha municipal del Instituto de Estadística y Cartografía de Andalucía: cambian una vez al año, cada una con su año.</p>
+    ${qrPie(E.cifras.urlSima, `La ficha completa de ${esc(E.cifras.municipio || "el pueblo")}, en el <b>Instituto de Estadística y Cartografía de Andalucía</b>`, 56)}</div>`;
+}
+function pCifras() {
+  const c1 = [tarjetaPoblacion(1), tarjetaMovimiento(2)].filter(Boolean), c2 = [tarjetaComoSomos(3), tarjetaRenta(4)].filter(Boolean), c3 = [tarjetaEconomiaPueblo(5)].filter(Boolean), C = [c1, c2, c3].filter(l => l.length);
+  return `<div class="main" style="grid-template-columns:${C.map(l => l === c1 ? "minmax(0,1.2fr)" : "minmax(0,1fr)").join(" ")}">${C.map(l => `<div class="col" style="grid-template-rows:${l.length > 1 ? "auto 1fr" : "1fr"}">${l.join("")}</div>`).join("")}</div>`;
+}
 function chipFestivo() {
   const f = festivosProximos()[0];
   if (!f || diasHasta(f.fecha) > 1) return "";
@@ -6995,7 +7141,7 @@ setInterval(() => { try { decirVersion(); } catch (e) {} }, 60e3);
 
 const PAGINAS = {dia: pDia, estrellas: pEstrellas, estelas: pEstelas, dia30: pDia30, aviso: pAviso, ahora: pAhora, semana: pSemana, inundaciones: pInundaciones, maremotos: pMaremotos, acuiferos: pAcuiferos, clima: pClima, aire: pAire, naturaleza: pNaturaleza, agua: pAgua, mar: pMar, cielo: pCielo, espacio: pEspacio, planeta: pPlaneta, casa: pCasa, consumo: pConsumo, suministros: pSuministros,
   alertas: pAlertas, productos: pProductos, hoy: pHoy, dragon: pDragon, noche: pNoche, resumen: pResumen, carretera: pCarretera, trenes: pTrenes, sismos: pSismos, mundo: pMundo, campo: pCampo, pescado: pPescado, noticias: pNoticias,
-  economia: pEconomia, empleo: pTrabajo, sas: pSasPagina, planes: pPlanes, espectaculos: pEspectaculos, ayudas: pAyudas, cursos: pCursos};
+  economia: pEconomia, dinero: pDinero, cifras: pCifras, empleo: pTrabajo, sas: pSasPagina, planes: pPlanes, espectaculos: pEspectaculos, ayudas: pAyudas, cursos: pCursos};
 /* ---------- 4.37 (lo pidió Isa el 8 nov 2026: «rediseña las pantallas para que su fondo sea adecuado respecto a la temática o situación»):
    detrás de cada pantalla, un dibujo propio y tenue de su tema (en el color de la pantalla) y, encima, la situación: el cielo con el tiempo
    de ahora de AEMET (sol o luna, nubes, lluvia, tormenta, niebla, calima, viento; en Ahora ya lo pinta su animación), un aviso (AEMET,
@@ -7238,6 +7384,15 @@ function capaTema(p) {
       + [[640, 840], [1280, 1080]].map(([x0, x1], i) => parpadea(x0, 200, `<path class="eco" d="M${x0 - 18},200 L${x1 - 130},812 L${x1 + 130},812 L${x0 + 18},200 Z"/>`, 3.4, E2(-i * 1.7), .15)).join("")
       + [[820, 690, 2.2, 0], [1090, 640, 2.6, -2.4], [960, 560, 1.8, -4.8]].map(([x, y, s, de]) => flota(x, y, g(`<circle class="lleno" cx="0" cy="0" r="9"/><path d="M8,0 V-46 L28,-38"/>`, s, x, y), 7, -26, 4, de)).join(""),
     // los cursos: la pizarra con lo escrito, los libros y la bombilla que se enciende (antes, el de las ayudas)
+    // tipos y divisas: el banco central (frontón y columnas), las monedas apiladas y los signos del euro y del dólar, que flotan
+    dinero: () => halo(1500, 430, 330) + suelo(944, "m3") + pol("m2", "330,560 660,404 990,560") + rect("m2", 350, 560, 620, 34) + [0, 1, 2, 3, 4].map(i => rect("m1", 392 + i * 128, 600, 60, 300, 8)).join("") + rect("m2", 330, 900, 660, 44)
+      + [0, 1, 2, 3, 4, 5].map(i => `<ellipse class="${i % 2 ? "m3" : "m4"}" cx="1250" cy="${920 - i * 30}" rx="96" ry="26"/>`).join("") + [0, 1, 2].map(i => `<ellipse class="${i % 2 ? "m4" : "m3"}" cx="1480" cy="${920 - i * 30}" rx="96" ry="26"/>`).join("")
+      + flota(1250, 620, g(`<path stroke-width="16" d="M44,-62 a64,64 0 1 0 0,124 M-48,-14 h74 M-48,14 h66"/>`, 1.3, 1250, 620), 8, -14, 0)
+      + flota(1570, 600, g(`<path stroke-width="14" d="M32,-40 c-12,-24 -62,-22 -62,8 c0,34 62,22 62,56 c0,30 -54,30 -66,4 M0,-80 v160"/>`, 1.1, 1570, 600), 9, -10, 0, 1.5),
+    // el pueblo en cifras: las casas con sus tejados y la torre, el monte detrás y las barras de un gráfico, que laten una tras otra
+    cifras: () => halo(430, 400, 320) + monte(770, 230, 71, "m1") + suelo(950, "m3") + [0, 1, 2, 3, 4, 5, 6].map(i => { const h = 120 + (i * 53) % 110, x = 170 + i * 150;
+        return rect(i % 2 ? "m2" : "m3", x + 10, 950 - h, 120, h, 6) + pol("m2", `${x},${950 - h} ${x + 70},${900 - h} ${x + 140},${950 - h}`); }).join("")
+      + torre(1290, 950, 1.2) + [0, 1, 2, 3].map(i => late(1528 + i * 84, 940, rect("m4", 1500 + i * 84, 850 - i * 62, 56, 90 + i * 62, 6), 4.6, 1.05, E2(i * .5))).join(""),
     cursos: () => halo(1420, 440, 300) + monte(790, 140, 93, "m1") + suelo(930, "m3") + rect("m2", 360, 300, 820, 460, 14)
       + `<path d="M430,390 h260 M430,456 h400 M430,522 h210 M700,522 h260 M430,588 h330 M430,654 h180"/><path stroke-width="6" d="M360,760 H1180 M410,760 v170 M1130,760 v170"/>`
       + D.libro(1500, 912, 4.2) + D.libro(1640, 900, 3.2) + late(1420, 400, D.bombilla(1420, 440, 3.6), 3, 1.08) + parpadea(1420, 300, `<path d="M1420,270 v-40 M1350,298 l-26,-26 M1490,298 l26,-26 M1330,370 h-36 M1510,370 h36"/>`, 3, 0, .1),
