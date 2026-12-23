@@ -1,8 +1,8 @@
 {
-  "versionCode": 88,
-  "versionName": "4.57",
-  "sha256": "23b09287265e41e5bdd53a94e753ddac5e5c63c0287bedd8d3972ac80c62cb05",
-  "bytes": 1672271,
-  "notas": "En el mapa del cielo, de dónde salen las lluvias de estrellas y el paso de la Estación Espacial; récords del mes en Tu día; en el móvil de casa, los QR se abren al tocarlos",
+  "versionCode": 89,
+  "versionName": "4.58",
+  "sha256": "d6e862e5a0526f92031ea4d404a79c67195cb2cb87f7d328641e5088a177374c",
+  "bytes": 1684043,
+  "notas": "Dos pantallas nuevas: Tipos y divisas (tipos del BCE y lo que vale un euro) y Adra en cifras (población, renta y datos del pueblo); el mapa del cielo, por la mañana, ya con lo de esa noche",
   "apk": "app/Tiempo.apk"
 }
