@@ -139,8 +139,10 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
 #mv .mv-aj-l li.no{opacity:.55}#mv .mv-aj-l label{flex:1;display:flex;align-items:center;gap:10px;font-size:16px;min-height:34px}#mv .mv-aj-l input{width:22px;height:22px;accent-color:#e8a33d}
 #mv .mv-aj-l small{color:#9fb0c4;font-weight:500}#mv .mv-aj-l li button{width:38px;height:34px;border-radius:10px;font-size:15px}
 #mv .mv-aj-b{display:flex;gap:10px;margin-top:16px}#mv .mv-aj-b button{flex:1;height:44px;border-radius:12px}#mv .mv-aj-b .si{background:#e8a33d;color:#141e2c}
-#mv :is(.mv-aj-g,.mv-aj-nf){display:flex;gap:8px;margin-top:8px}#mv :is(.mv-aj-g,.mv-aj-nf) input{flex:1;min-width:0;height:42px;border-radius:12px;border:1px solid #33465e;background:#0f1a2a;color:#eef3f8;padding:0 10px;font:inherit;font-size:15px}
-#mv :is(.mv-aj-g,.mv-aj-nf) button{height:42px;border-radius:12px;padding:0 14px;background:#e8a33d;color:#141e2c}#mv :is(.mv-aj-gm,.mv-aj-nm){margin-top:6px !important;min-height:18px}`;
+#mv :is(.mv-aj-g,.mv-aj-nf,.mv-aj-of){display:flex;gap:8px;margin-top:8px}#mv :is(.mv-aj-g,.mv-aj-nf,.mv-aj-of) input{flex:1;min-width:0;height:42px;border-radius:12px;border:1px solid #33465e;background:#0f1a2a;color:#eef3f8;padding:0 10px;font:inherit;font-size:15px}
+#mv :is(.mv-aj-g,.mv-aj-nf,.mv-aj-of) button{height:42px;border-radius:12px;padding:0 14px;background:#e8a33d;color:#141e2c}#mv :is(.mv-aj-gm,.mv-aj-nm,.mv-aj-em,.mv-aj-om){margin-top:6px !important;min-height:18px}
+#mv .mv-aj-e input[type=time]{width:auto;height:36px;border-radius:10px;border:1px solid #33465e;background:#0f1a2a;color:#eef3f8;padding:0 8px;font:inherit;font-size:15px;color-scheme:dark}
+#mv .mv-aj-of input{color-scheme:dark}#mv .mv-aj-b .mv-aj-eg{background:#e8a33d;color:#141e2c}#mv .mv-aj-ob{display:inline-flex;align-items:center;justify-content:center;height:42px;border-radius:12px;padding:0 14px;background:#e8a33d;color:#141e2c;font-weight:700;font-size:15px;cursor:pointer}`;
     document.head.appendChild(st);
     mv = document.createElement("div"); mv.id = "mv";
     mv.innerHTML = `<button class="mv-b mv-izq" type="button" aria-label="Pantalla anterior">◀</button>
@@ -201,7 +203,7 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
   /* ---------- 4.51 (15 dic 2026, lo pidió Isa: «tema claro u oscuro a mano y elegir qué pestañas salen y en qué orden; cada móvil lo
      recuerda»): ⚙ abre los ajustes de este dispositivo; se guardan en su navegador (PROPIOS), encima de los de la tele, y no la cambian ---------- */
   function guardarPropios() {
-    try { localStorage.setItem(PROPIOS, JSON.stringify({orden: AJ.orden, ocultas: AJ.ocultas, ordenV: AJ.ordenV, tema: AJ.tema})); } catch (e) {}
+    try { localStorage.setItem(PROPIOS, JSON.stringify({orden: AJ.orden, ocultas: AJ.ocultas, ordenV: AJ.ordenV, tema: AJ.tema, entrenos: AJ.entrenos || ""})); } catch (e) {}
     if (window.pintar && typeof E !== "undefined" && E) pintar();
   }
   function ajustes(abrir) {
@@ -215,7 +217,7 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
       <span>${TITULOS[p]}${hay.includes(p) ? "" : " <small>(ahora sin datos)</small>"}</span></label>
       <button type="button" data-sube="${i}" aria-label="Subir ${TITULOS[p]}"${i ? "" : " disabled"}>▲</button><button type="button" data-baja="${i}" aria-label="Bajar ${TITULOS[p]}">▼</button></li>`).join("");
     caja.firstElementChild.innerHTML = `<h2>Ajustes de este dispositivo</h2><p>Se guardan solo aquí: la tele no cambia.</p>
-      <h3>Tema</h3><div class="mv-aj-t">${tema}</div><h3>Pestañas y su orden</h3><ul class="mv-aj-l">${filas}</ul>${NUBE ? "" : seccionNotas() + seccionGithub()}
+      <h3>Tema</h3><div class="mv-aj-t">${tema}</div><h3>Pestañas y su orden</h3><ul class="mv-aj-l">${filas}</ul>${seccionEntrenos()}${NUBE ? "" : seccionOposicion() + seccionNotas() + seccionGithub()}
       <div class="mv-aj-b"><button type="button" class="vuelve">Como la tele</button><button type="button" class="si">Listo</button></div>`;
     caja.hidden = false;
     const c = caja.firstElementChild;
@@ -243,6 +245,44 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
     const nf = c.querySelector(".mv-aj-nf");
     if (nf) nf.onsubmit = ev => { ev.preventDefault(); const v = nf.querySelector("input").value.trim(); if (v) notas("nota", v); };
     c.querySelectorAll("[data-nota]").forEach(b => b.onclick = () => notas("nota-fuera", b.dataset.nota));
+    // 4.59: los días de entreno (en casa van a la tele, POST «remo»; en internet se quedan en este navegador)
+    const eg = c.querySelector(".mv-aj-eg");
+    if (eg) eg.onclick = async () => {
+      const m = c.querySelector(".mv-aj-em"), v = [...c.querySelectorAll("input[data-ed]")].filter(x => x.checked).map(x => `${x.dataset.ed}@${c.querySelector(`input[data-eh="${x.dataset.ed}"]`).value || "19:00"}`).join(",");
+      if (NUBE) { AJ.entrenos = v; guardarPropios(); m.textContent = v ? "Guardados en este navegador" : "Quitados"; return; }
+      try {
+        const r = await fetch("remo", {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: v, cache: "no-store"});
+        if (!r.ok) { m.textContent = await r.text(); return; }
+        const j = await r.json();
+        for (const o of [typeof EB !== "undefined" ? EB : null, typeof E !== "undefined" ? E : null]) if (o) { if ((j.entrenos || []).length) o.remo = j; else delete o.remo; }
+        if (window.pintar) pintar();
+        m.textContent = v ? "Guardados en la tele" : "Quitados de la tele";
+      } catch (e) { m.textContent = "No se ha podido hablar con la tele (¿en la wifi de casa?)"; }
+    };
+    // 4.59: la oposición (POST «oposicion-fecha», «oposicion» con el fichero del banco y «oposicion-fuera»): todo se queda en la tele
+    const om = c.querySelector(".mv-aj-om");
+    const opo = async (ruta, cuerpo) => {
+      om.textContent = "Mandando a la tele…";
+      try {
+        const r = await fetch(ruta, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: cuerpo, cache: "no-store"});
+        om.textContent = r.status === 413 ? "El fichero es demasiado grande (3 MB como mucho)" : await r.text();
+        if (r.ok) pedirDatos(1200);
+      } catch (e) { om.textContent = "No se ha podido hablar con la tele (¿en la wifi de casa?)"; }
+    };
+    const of = c.querySelector(".mv-aj-of");
+    if (of) of.onsubmit = ev => { ev.preventDefault(); opo("oposicion-fecha", of.querySelector("input").value); };
+    const ob = c.querySelector(".mv-aj-ob input");
+    if (ob) ob.onchange = async () => {
+      const f = ob.files && ob.files[0];
+      if (!f) return;
+      if (f.size > 3e6) { om.textContent = "El fichero es demasiado grande (3 MB como mucho)"; return; }
+      const b = await f.arrayBuffer();
+      let t; try { t = new TextDecoder("utf-8", {fatal: true}).decode(b); } catch (e) { t = new TextDecoder("windows-1252").decode(b); }   // los ficheros de Windows sin UTF-8
+      ob.value = "";
+      opo("oposicion", t);
+    };
+    const oq = c.querySelector(".mv-aj-oq");
+    if (oq) oq.onclick = () => { if (oq.dataset.seguro) opo("oposicion-fuera", ""); else { oq.dataset.seguro = "1"; oq.textContent = "¿Seguro? Pulsa otra vez"; } };
     const g = c.querySelector(".mv-aj-g");
     if (g) g.onsubmit = async ev => {
       ev.preventDefault();
@@ -266,6 +306,26 @@ html{touch-action:pan-x pan-y pinch-zoom}footer .pista{display:none}
       ${N.length ? `<ul class="mv-aj-l mv-aj-n">${N.map(n => `<li><label><span>${esc(n.texto)}</span></label><button type="button" data-nota="${esc(n.id)}" aria-label="Quitar la nota">✕</button></li>`).join("")}</ul>` : ""}
       <form class="mv-aj-nf" autocomplete="off"><input type="text" maxlength="140" placeholder="Escribe una nota…" aria-label="Nota nueva"><button type="submit">Poner</button></form>
       <p class="mv-aj-nm" aria-live="polite"></p>`;
+  }
+  /* 4.59 (lo pidió Isa el 23 dic 2026: «semáforo para tus días de entreno, que eliges en ⚙»): los días y la hora del entreno de remo */
+  function seccionEntrenos() {
+    if (typeof entrenos === "undefined") return "";
+    const L = entrenos(), de = d => (L.find(e => e.d === d) || {}).h || "";
+    return `<h3>Días de entreno (remo)</h3><p>Marca tus días y la hora: «Tu día» y «Buenos días» dicen cómo vienen el viento, la lluvia y el mar.
+      ${NUBE ? "Se guardan solo en este navegador." : "Se guardan en la tele; nunca van a internet."}</p>
+      <ul class="mv-aj-l mv-aj-e">${DIAS_ENTRENO.map((n, k) => `<li><label><input type="checkbox" data-ed="${k + 1}"${de(k + 1) ? " checked" : ""}><span>${n[0].toUpperCase() + n.slice(1)}</span></label>
+        <input type="time" data-eh="${k + 1}" value="${de(k + 1) || "19:00"}" aria-label="Hora del ${n}"></li>`).join("")}</ul>
+      <div class="mv-aj-b"><button type="button" class="mv-aj-eg">Guardar los entrenos</button></div><p class="mv-aj-em" aria-live="polite"></p>`;
+  }
+  /* 4.59 (lo pidió Isa: «cuenta atrás y pregunta del día de tu banco»): solo en la página de la tele (la wifi de casa). La fecha del examen
+     y el banco de preguntas van a la tele (Oposicion.kt) y se quedan en ella; nunca van a internet ni se guardan en el móvil */
+  function seccionOposicion() {
+    const O = (typeof E !== "undefined" && E && E.oposicion) || {};
+    return `<h3>Tu oposición</h3><p>La fecha del examen y tu banco de preguntas (un fichero Aiken o JSON): la tele enseña la cuenta atrás y una pregunta cada día.
+      Se quedan en la tele; nunca van a internet.${O.total ? ` Ahora hay ${O.total} preguntas.` : ""}</p>
+      <form class="mv-aj-of" autocomplete="off"><input type="date" value="${O.fecha || ""}" aria-label="Fecha del examen"><button type="submit">Guardar la fecha</button></form>
+      <div class="mv-aj-b"><label class="mv-aj-ob">Subir el banco<input type="file" accept=".txt,.aiken,.json,text/plain,application/json" hidden></label><button type="button" class="mv-aj-oq">Quitar todo</button></div>
+      <p class="mv-aj-om" aria-live="polite"></p>`;
   }
   function seccionGithub() {
     let est = ""; try { est = Android.githubEstado ? Android.githubEstado() : ""; } catch (e) {}

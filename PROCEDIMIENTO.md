@@ -211,6 +211,12 @@ página y `fallos_tele` lo lee de ahí; una vez por fuente y por vez, y solo si 
 Hace falta el código de GitHub puesto en la tele (⚙ del móvil de casa). El repositorio es público: solo van nombres de fuentes, y las que
 llevan una cuenta de casa van como «cuenta», sin decir cuál.
 
+4.59 (23 dic 2026, lo pidió Isa): **la víspera de un entreno de remo**, en la pasada de las 20:07, un aviso de cómo viene (`entreno_manana`:
+viento y lluvia de AEMET a esa hora y la siguiente, oleaje y avisos, de los datos de la página; mismos umbrales que su semáforo). Los días
+y las horas van solo en la variable `REMO_ENTRENOS` de las «Variables de entorno» del entorno en la nube (día de la semana, 1 = lunes, y
+hora, separados por comas: `3@19:00,6@10:00`); nunca en este repositorio. El aviso va marcado «privado»: se manda al móvil como los demás
+pero no se apunta en `avisos_enviados.json` (por eso solo sale en esa pasada). Sin la variable, no hay aviso.
+
 (3.9) Antes, `python3 -I herramientas/avisos_movil.py --estado avisos_enviados.json --hace-falta-jev` dice cuántos titulares de ahora no
 tienen aún respuesta de Jev («faltan»): con 0, la tarea no pasa por el sandbox de Composio (las respuestas están en `jev_titulares.json`,
 que guarda el propio script con las de los titulares de ahora y se sube con `avisos_enviados.json`; son de titulares públicos). Con 1 o más,

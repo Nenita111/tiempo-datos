@@ -117,6 +117,41 @@ class FallosTele(unittest.TestCase):
         for mal in (None, [], {"fallos": {"aviones": 1}}, {"t": "ayer", "fallos": {"aviones": 1}}): self.assertEqual(A.fallos_tele(mal, {}, self.AHORA), [])
 
 
+class EntrenoDeManana(unittest.TestCase):
+    """4.59: la víspera de un entreno (horas de AEMET y oleaje de la página de internet del 23 dic 2026, reales; los días de entreno, de PRUEBA)."""
+    E = {"horas": [{"t": "2026-12-24T18:00", "prob": 0, "viento": 9, "racha": 17}, {"t": "2026-12-24T19:00", "prob": 0, "viento": 8, "racha": 15},
+                   {"t": "2026-12-24T20:00", "prob": 5, "viento": 11, "racha": 19}, {"t": "2026-12-24T21:00", "prob": 0, "viento": 30, "racha": 50}],
+         "oleaje": [{"fecha": "2026-12-23", "hs": 1.4}, {"fecha": "2026-12-24", "hs": 0.6}], "avisos": []}
+    TARDE = dt.datetime(2026, 12, 23, 20, 7, tzinfo=A.comun.TZ)   # miércoles; mañana, jueves (4)
+
+    def test_leer_los_dias(self):
+        self.assertEqual(A.leer_entrenos("6@10:00, 4@19:00,4@19:00"), [(4, "19:00"), (6, "10:00")])
+        self.assertEqual(A.leer_entrenos("martes a las 7, 8@10:00, 4@25:00"), [])
+        self.assertEqual(A.leer_entrenos(None), [])
+
+    def test_la_vispera_por_la_tarde(self):
+        r = A.entreno_manana(self.E, [(4, "19:00"), (6, "10:00")], self.TARDE)
+        self.assertEqual(len(r), 1)
+        self.assertEqual(r[0]["texto"], "🛶 Entreno de mañana, jueves 24, a las 19:00: 🟢 sí · viento 11 km/h (rachas de 19) · lluvia 5 % · olas de 0,6 m (AEMET y Puertos del Estado).")
+        self.assertTrue(r[0]["privado"])                                  # no se apunta en --estado, que es público
+        self.assertNotIn("19:00", r[0]["clave"]); self.assertNotIn("2026", r[0]["clave"])
+
+    def test_ambar_y_rojo(self):
+        self.assertIn("🔴 mejor no", A.entreno_manana(self.E, [(4, "20:00")], self.TARDE)[0]["texto"])                       # a las 21 h, 30 km/h
+        E = dict(self.E, oleaje=[{"fecha": "2026-12-24", "hs": 1.2}])
+        self.assertIn("🟡 regular", A.entreno_manana(E, [(4, "19:00")], self.TARDE)[0]["texto"])                              # olas de 1,2 m
+        E = dict(self.E, avisos=[{"desde": "2026-12-24T00:00", "hasta": "2026-12-24T23:59", "nivel": 2, "fenomeno": "Fenómenos costeros"}])
+        t = A.entreno_manana(E, [(4, "19:00")], self.TARDE)[0]["texto"]
+        self.assertIn("🔴 mejor no", t); self.assertIn("aviso naranja", t)
+
+    def test_cuando_no(self):
+        self.assertEqual(A.entreno_manana(self.E, [(4, "19:00")], self.TARDE.replace(hour=17)), [])    # otra pasada
+        self.assertEqual(A.entreno_manana(self.E, [(4, "19:00")], self.TARDE.replace(hour=23)), [])
+        self.assertEqual(A.entreno_manana(self.E, [(5, "19:00")], self.TARDE), [])                     # mañana no hay entreno
+        self.assertEqual(A.entreno_manana(self.E, [(4, "08:00")], self.TARDE), [])                     # AEMET no da esas horas
+        self.assertEqual(A.entreno_manana({}, [(4, "19:00")], self.TARDE), [])
+
+
 class ResumenDomingo(unittest.TestCase):
     """15 dic 2026: el domingo por la tarde, la semana que viene (datos de la página de internet del 15 dic, reales)."""
     E = {"lugar": {"nombre": "Adra"}, "dias": [

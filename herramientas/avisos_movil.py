@@ -20,6 +20,10 @@
   - (3.8) En las convocatorias del SAS, el último día del plazo de solicitudes si se sabe (sas.py lo calcula con el calendario de la Junta).
   - (15 dic 2026, lo pidió Isa) El domingo desde las 17 h, una vez: la semana que viene en pocas líneas (resumen_semana: la previsión de AEMET
     de cada día y si se puede remar, festivos, puente y ofertas del SAS de su categoría), de los datos de la página de internet.
+  - (4.59, lo pidió Isa el 23 dic 2026) La víspera de un entreno de remo, en la pasada de las 20:07: cómo viene (viento y lluvia de AEMET a
+    esa hora y la siguiente, oleaje de Puertos del Estado y avisos), con los mismos umbrales que la página. Sus días y horas van en la
+    variable `REMO_ENTRENOS` de las «Variables de entorno» del entorno en la nube («3@19:00,6@10:00»: día de la semana, 1 = lunes, y hora);
+    nunca en el repositorio ni en --estado (este aviso no se apunta: solo sale en esa pasada). Sin la variable, nada.
 
   python3 avisos_movil.py --estado avisos_enviados.json [--extras extras.json] [--lugar Adra --ine 04003 --lat 36.7480 --lon -3.0213]
 
@@ -428,6 +432,47 @@ def resumen_semana(E, x, ahora):
     return {"tipo": "resumen", "clave": f"resumen:{de}", "texto": "\n".join(lin), "enlace": "https://nenita111.github.io/tiempo-datos/"}
 
 
+# ------------------------------------------------------------------ la víspera de un entreno de remo (4.59)
+ENTRENO_HORAS = (20, 23)                                                # solo en la pasada de las 20:07 (una al día: no hace falta apuntarlo)
+REMO_SF = {"viento": (REMAR["viento"], 25), "lluvia": (REMAR["lluvia"], 50), "olas": (1, 1.5)}   # verde y ámbar, como REMO_SF de la página
+SEMAFORO = ("🟢 sí", "🟡 regular", "🔴 mejor no")
+_ENTRENO = re.compile(r"^([1-7])@([01]\d|2[0-3]):([0-5]\d)$")
+
+
+def leer_entrenos(t):
+    """«3@19:00,6@10:00» → [(3, "19:00"), (6, "10:00")] (día de la semana, 1 = lunes); lo que no cuadra, fuera."""
+    r = [(int(m.group(1)), f"{m.group(2)}:{m.group(3)}") for m in (_ENTRENO.match(x.strip()) for x in (t or "").split(",")) if m]
+    return sorted(set(r))
+
+
+def _nivel(x, umbral):
+    return None if x is None else 0 if x <= umbral[0] else 1 if x <= umbral[1] else 2
+
+
+def entreno_manana(E, entrenos, ahora):
+    """Los avisos de los entrenos de mañana (uno por entreno), o []: fuera de la pasada de la tarde, sin entreno mañana o sin previsión.
+    Van marcados «privado»: no se apuntan en --estado (que es público)."""
+    if not ENTRENO_HORAS[0] <= ahora.hour < ENTRENO_HORAS[1]: return []
+    man = ahora.date() + dt.timedelta(days=1); f = man.isoformat(); res = []
+    olas = next((o.get("hs") for o in (E.get("oleaje") or []) if o.get("fecha") == f), None)
+    av = [a for a in (E.get("avisos") or []) if str(a.get("desde") or f)[:10] <= f <= str(a.get("hasta") or f)[:10]]
+    nav = max([a.get("nivel") or 0 for a in av], default=0)
+    for d, h in entrenos:
+        if d != man.isoweekday(): continue
+        hh = int(h[:2])
+        H = [x for x in (E.get("horas") or []) if str(x.get("t", ""))[:10] == f and int(str(x["t"])[11:13]) in (hh, hh + 1)]
+        if not H: continue
+        mx = lambda k: max((x[k] for x in H if x.get(k) is not None), default=None)
+        viento, racha, lluvia = mx("viento"), mx("racha"), mx("prob") or 0
+        n = max(x for x in (_nivel(viento, REMO_SF["viento"]), _nivel(lluvia, REMO_SF["lluvia"]), _nivel(olas, REMO_SF["olas"]), 2 if nav >= 2 else nav,
+                            2 if any("coster" in (a.get("fenomeno") or "").lower() for a in av) else 0) if x is not None)
+        por = [f"viento {viento} km/h" + (f" (rachas de {racha})" if racha is not None and racha > (viento or 0) else "") if viento is not None else None, f"lluvia {lluvia} %",
+               f"olas de {str(olas).replace('.', ',')} m" if olas is not None else None, f"aviso {('amarillo', 'naranja', 'rojo')[min(nav, 3) - 1]}" if nav else None]
+        res.append({"tipo": "entreno", "clave": "entreno", "privado": True, "enlace": "https://nenita111.github.io/tiempo-datos/#dia",
+                    "texto": f"🛶 Entreno de mañana, {DIAS[man.weekday()]} {man.day}, a las {h}: {SEMAFORO[n]} · " + " · ".join(p for p in por if p) + " (AEMET y Puertos del Estado)."})
+    return res
+
+
 # ------------------------------------------------------------------ lo que la tele lleva un día sin conseguir (4.56)
 NUBE_TELE = NUBE_DATOS.replace("datos.json", "tele.json")   # lo deja nube/vuelta.sh con lo que manda la tele al pedir una vuelta (Despertar.kt)
 TELE_HORAS = 6       # si la tele lleva más horas sin decir nada (apagada), lo último que dijo ya no cuenta
@@ -518,7 +563,12 @@ def main():
     try: n += fallos_tele(json.loads(pedir(NUBE_TELE)), estado, ahora, vivas)
     except Exception as e:
         if "404" not in str(e): fallos.append(f"tele.json: {e}"[:160])       # hasta que la tele diga algo, no existe
-    for a in n: estado[a["clave"]] = ahora.isoformat(timespec="minutes")
+    ent = leer_entrenos(os.environ.get("REMO_ENTRENOS"))                 # 4.59: sus días de entreno, solo de las variables del entorno
+    if ent and ENTRENO_HORAS[0] <= ahora.hour < ENTRENO_HORAS[1]:
+        try: n += entreno_manana(json.loads(pedir(NUBE_DATOS)), ent, ahora)
+        except Exception as e: fallos.append(f"entreno de mañana: {type(e).__name__}")
+    for a in n:
+        if not a.get("privado"): estado[a["clave"]] = ahora.isoformat(timespec="minutes")   # lo privado no se apunta (--estado se sube)
     limite = (ahora - dt.timedelta(days=30)).isoformat()
     estado = {k: v for k, v in estado.items() if v >= limite or k in vivas}      # 3.9: lo que sigue ahí no se olvida (no se repite)
     comun.guardar(o.estado, estado, sort_keys=True)
