@@ -1155,9 +1155,22 @@ body.p-dia{--h:28;--h2:350}body.p-estrellas{--h:236;--h2:276}body.p-estelas{--h:
 .cm text,.es-m text{font-family:Atkinson,sans-serif}.cm-p{font-size:26px;font-weight:800;fill:var(--mu)}.cm-an{font-size:22px;font-weight:800;paint-order:stroke;stroke:#0b1422;stroke-width:4px}
 .cm-e{font-size:22px;font-weight:600;fill:#d3dbe8}.cm-c{font-size:22px;font-weight:700;letter-spacing:.1em;fill:#7f95b8}.cm-l{fill:none;stroke:rgba(140,170,215,.42);stroke-width:1.4}
 .cm-s circle{fill:#fff}.cm-s .d{fill:#b9c4d6;opacity:.75}.cm-r{fill:none;stroke:rgba(255,255,255,.09);stroke-dasharray:3 7}.cm-h{fill:none;stroke:rgba(160,180,210,.5);stroke-width:2}.cm-a{stroke:rgba(0,0,0,.5);stroke-width:1.5}
-.cm-ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:12px}.cm-ul li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:16px;align-items:start}.cm-ul li>i{width:22px;height:22px;border-radius:50%;margin-top:8px;box-shadow:0 0 0 1px rgba(0,0,0,.3)}
+.cm-ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:9px}.cm-ul b{line-height:1.18}.cm-ul li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:16px;align-items:start}.cm-ul li>i{width:22px;height:22px;border-radius:50%;margin-top:8px;box-shadow:0 0 0 1px rgba(0,0,0,.3)}
 .cm-ul b{font-size:28px;display:block;text-align:left}.cm-ul b small{font-size:21px;font-weight:600;color:var(--tx2)}.cm-ul span{font-size:22px;color:var(--mu);font-weight:600;line-height:1.3;display:block;text-align:left}
 .cm-cl{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 22px}.cm-cl li{font-size:22px;line-height:1.25;text-align:left}.cm-cl b{display:block;font-size:24px}.cm-cl span{color:var(--mu);font-weight:600}
+.sf-l.dos{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 30px}.sf-l.dos li{grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start}.sf-l.dos li>i{width:44px;height:44px;margin-top:5px;box-shadow:0 0 0 6px var(--cs)}
+.sf-l.dos b{font-size:30px}.sf-l.dos em{font-size:24px}.sf-l.dos span{font-size:22px}.sf-t:has(.dos) .nota{margin-top:16px}html[data-estrecha] .sf-l.dos{grid-template-columns:minmax(0,1fr)}
+.rm-l{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:9px}.rm-l li{display:grid;grid-template-columns:232px minmax(0,1fr) minmax(0,1.12fr);gap:16px;align-items:baseline;font-size:24px;line-height:1.25}
+.rm-l.sin li{grid-template-columns:232px minmax(0,1fr)}.rm-l li>b{font-weight:800;color:var(--tx);text-align:left;hyphens:manual}.rm-l li>span{color:var(--tx2);font-weight:600;font-variant-numeric:tabular-nums}.rm-l li>span b{color:var(--tx);font-weight:800}
+.rm-l .rm-h span{font-size:20px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--h)}.rm-p{font-size:22px;line-height:1.3;margin-top:12px;color:var(--tx2);font-weight:600}
+html[data-estrecha] .rm-l li{grid-template-columns:minmax(0,1fr)}html[data-estrecha] .rm-l .rm-h{display:none}html[data-estrecha] .rm-l li{gap:2px}
+html[data-estrecha] .rm-l .rm-r::before{content:"El récord: ";font-weight:700}html[data-estrecha] .rm-l .rm-e::before{content:"Este mes: ";font-weight:700}
+.rm-b{display:block;margin-top:14px;max-width:100%;height:auto}.rm-b text{font-family:Atkinson,sans-serif;font-size:20px;font-weight:600;fill:var(--mu)}
+.rm-f{fill:var(--tile2)}.rm-m{fill:var(--gota)}.rm-n{stroke:var(--tx2);stroke-width:2}
+.cm-rad line{stroke:#ffd166;stroke-width:2;stroke-linecap:round}.cm-rad circle{fill:#ffd166}.cm-rn{font-size:22px;font-weight:800;fill:#ffd166;paint-order:stroke;stroke:#0b1422;stroke-width:4px}
+.cm-iss polyline{fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 7}.cm-iss path{fill:#fff}.cm-in{font-size:22px;font-weight:800;fill:#fff;paint-order:stroke;stroke:#0b1422;stroke-width:4px}
+.cm-iss.cm-css polyline{stroke:#ffb3a8}.cm-iss.cm-css path,.cm-iss.cm-css .cm-in{fill:#ffb3a8}.cm-ul li>i.cm-ir{background:#ffd166}.cm-ul li>i.cm-ii{background:#fff}.cm-ul li>i.cm-ii.cm-css{background:#ffb3a8}
+.cm-alto{font-size:22px;line-height:1.3;margin-top:12px;color:var(--tx2);font-weight:600}
 .cm-ctl{display:flex;gap:14px;align-items:center;margin-top:14px}.cm-ctl input{flex:1;min-width:0;height:44px;accent-color:var(--acc)}.cm-ctl button{height:44px;padding:0 18px;border-radius:12px;border:0;background:var(--tile2);color:var(--tx);font:inherit;font-size:20px;font-weight:700}
 .es-c{fill:none;stroke:rgba(150,175,205,.62);stroke-width:2}.es-p{fill:none;stroke:rgba(150,175,205,.28);stroke-width:1.2}.es-r{fill:none;stroke:rgba(255,255,255,.14);stroke-dasharray:4 7}
 .es-rt{font-size:22px;fill:#8e9cb1;font-weight:700;paint-order:stroke;stroke:#0e1a2c;stroke-width:4px}.es-t .cm-m{margin-bottom:18px}.cm-t .cm-m{margin-bottom:12px}.cm-pl .nota,.cm-co .nota{margin-bottom:14px}.es-yo{font-size:22px;fill:#f5c26b;font-weight:800;paint-order:stroke;stroke:#0e1a2c;stroke-width:4px}.es-e{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
@@ -2317,7 +2330,7 @@ const TITULOS = {aviso: "Aviso", ahora: "Ahora", dia: "Tu día", estrellas: "Cie
   alertas: "Alertas", productos: "Productos peligrosos", hoy: "Hoy", dragon: "Barco dragón", noche: "Noche", resumen: "Buenos días", carretera: "Carretera", trenes: "Trenes", sismos: "Terremotos", mundo: "Mundo", campo: "Campo", pescado: "Lonja", noticias: "Noticias",
   economia: "Economía", empleo: "Empleo", sas: "SAS", planes: "Planes", espectaculos: "Conciertos y espectáculos", ayudas: "Ayudas", cursos: "Cursos gratis"};
 const FUENTES = {dia: "Fuentes: AEMET (previsión por horas y avisos) · Junta de Andalucía (calidad del aire; IFAPA, red RIA) · Puertos del Estado (oleaje)",
-  estrellas: "Fuentes: catálogo Hipparcos (ESA), por d3-celestial · JPL de la NASA (órbitas de los planetas) · cálculo propio", estelas: "Fuentes: OpenSky Network o adsb.lol (posiciones) · adsbdb (rutas)",
+  estrellas: "Fuentes: Hipparcos (ESA), por d3-celestial · JPL de la NASA (planetas) · IMO y OAN (lluvias de estrellas) · CelesTrak (estaciones) · cálculo propio", estelas: "Fuentes: OpenSky Network o adsb.lol (posiciones) · adsbdb (rutas)",
   dia30: "Fuentes: EUMETSAT (satélite MTG) · Observatorio de Calar Alto", aviso: "Fuente: AEMET · avisos meteorológicos", ahora: "Fuente: AEMET", semana: "Fuente: AEMET",
   get clima() { return "Fuentes: Junta de Andalucía (IFAPA, red RIA: lo normal de los últimos años y la lluvia medida) · AEMET (horas de sol 1981-2010 y récords)" + (hayCalor() ? " · islas de calor: Landsat 8 y 9 (USGS/NASA) por el Planetary Computer de Microsoft, Copernicus (CORINE Land Cover 2018) e IGN (ortofoto PNOA)" : ""); },
   get inundaciones() { return "Fuentes: MITECO (SNCZI) por la IDEE · IGN (ortofoto PNOA)" + (hayMaremotos() ? " · Junta de Andalucía (Plan de Emergencia ante el Riesgo de Maremotos) · IGN (peligrosidad sísmica) · BOE (Plan Estatal)" : "")
@@ -6493,13 +6506,13 @@ function semaforo() {
       rato: rato(correr, h => (h.prob ?? 0) <= c.lluvia[0] && (h.viento ?? 0) <= c.viento[0] && (h.sens ?? h.temp ?? 15) <= c.calor[0] && (h.sens ?? h.temp ?? 15) >= c.frio[0])},
     {k: "ventilar", q: "¿Ventilo la casa?", n: ventilar, por: [aire || "sin dato del aire para ese día", `rachas de ${km(D.racha)} km/h`, D.lluvia > S.ventilar.lluvia[0] ? `lluvia ${D.lluvia} %` : ""], rato: ""}]};
 }
-function tarjetaSemaforo(i) {
+function tarjetaSemaforo(i, dos) {   // dos (4.57): las cuatro preguntas en dos columnas, para dejar sitio debajo a los récords del mes
   const S = semaforo();
   if (!S) return vaciaDe("prevision", "Cargando la previsión de AEMET…", i);
   const av = S.aviso ? ` Con aviso ${S.aviso >= 3 ? "rojo" : S.aviso === 2 ? "naranja" : "amarillo"} de AEMET ese día.` : "";
   return `<div data-f="prevision" class="tile sf-t" style="--i:${i}"><div class="k">Semáforo del ${diaFecha(S.fecha)}<em>AEMET · criterios de la app</em></div>
-    <ul class="sf-l">${S.items.map(x => `<li class="sf-${x.n}" data-sf="${x.k}"><i></i><div><b>${x.q}</b><p><em>${SEMAFORO_TXT[x.n]}</em><span>${esc(x.por.filter(Boolean).join(" · "))}${x.rato ? ` · <u>${esc(x.rato)}</u>` : ""}</span></p></div></li>`).join("")}</ul>
-    <p class="nota prescindible">Umbrales fijos sobre la previsión por horas de AEMET (de 9 a 21 h), el aire que mide la Junta de Andalucía y el oleaje de Puertos del Estado.${av}</p></div>`;
+    <ul class="sf-l${dos ? " dos" : ""}">${S.items.map(x => `<li class="sf-${x.n}" data-sf="${x.k}"><i></i><div><b>${x.q}</b><p><em>${SEMAFORO_TXT[x.n]}</em><span>${esc(x.por.filter(Boolean).join(" · "))}${x.rato ? ` · <u>${esc(x.rato)}</u>` : ""}</span></p></div></li>`).join("")}</ul>
+    <p class="nota prescindible">Umbrales fijos sobre la previsión por horas de AEMET (de 9 a 21 h), el aire que mide la Junta de Andalucía y el oleaje de Puertos del Estado.${av}${dos ? '<i class="sitio-act"></i>' : ""}</p></div>`;
 }
 /* en Buenos días (solo si el semáforo es el de hoy): una línea */
 function lineaSemaforo() {
@@ -6573,10 +6586,36 @@ function tarjetaPostal(i) {
     <p class="ps-p">Previsión de AEMET · Tiempo y Radar</p></div>`;
 }
 const hayDia = () => !!(E.horas || E.dias);
+/* ---------- 4.57 (lo pidió Isa el 22 dic 2026: «récords del mes con la estación de Adra: el diciembre más lluvioso, el día más frío, y cómo
+   va este mes frente a ellos»): climaRia.meses (ClimaRia.recordsMes, de los años completos de la estación) y lo que va de mes (lluvia.mes,
+   mesCalido y mesFrio, medidos hasta ayer) ---------- */
+function barraLluviaMes(mm, normal, record) {   // más corta que la tarjeta: a su derecha queda la fecha «Act.»
+  if (mm == null || !record || !(record[1] > 0)) return "";
+  const W = 640, H = 54, x0 = 4, x1 = W - 4, X = v => x0 + Math.min(1, v / record[1]) * (x1 - x0), n = normal != null && normal > 0 && normal < record[1] ? X(normal) : null;
+  return `<svg class="rm-b prescindible" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="La lluvia de este mes frente a lo normal y al récord">
+    <rect class="rm-f" x="${x0}" y="32" width="${x1 - x0}" height="16" rx="8"/><rect class="rm-m" x="${x0}" y="32" width="${Math.max(mm > 0 ? 6 : 0, X(mm) - x0).toFixed(1)}" height="16" rx="8"/>
+    ${n != null ? `<line class="rm-n" x1="${n.toFixed(1)}" y1="26" x2="${n.toFixed(1)}" y2="54"/><text x="${(n > x1 - 215 ? Math.min(n, x1 - 165) : n).toFixed(1)}" y="19" text-anchor="${n > x1 - 215 ? "end" : n < 60 ? "start" : "middle"}">lo normal</text>` : ""}
+    <text x="${x1}" y="19" text-anchor="end">récord de ${record[0]}</text></svg>`;
+}
+function tarjetaRecordsMes(i) {
+  const R = E.climaRia || {}, hoy = new Date(), X = (R.meses || {})[dosd(hoy.getMonth() + 1)], Ll = E.lluvia || {};
+  if (!X || !(X.frio || X.calido || X.masLluvia)) return "";
+  const mes = MESES[hoy.getMonth()], N = (R.normales || []).find(n => n.mes === hoy.getMonth() + 1) || {}, este = String(Ll.hasta || "").slice(0, 7) === isoDe(hoy).slice(0, 7), F = [];
+  const dia = (p, u) => p ? `<b>${coma(p[1], 1)}${u}</b> · ${diaFecha(p[0])}` : "", rec = (p, u) => `<b>${coma(p[1], 1)}${u}</b> · ${fechaConAnio(p[0])}`;
+  if (X.masLluvia) F.push(["Lluvia del mes", `<b>${coma(X.masLluvia[1], 1)} mm</b> · ${X.masLluvia[0]}`, este && Ll.mes != null ? `<b>${coma(Ll.mes, 1)} mm</b>${N.R != null ? ` · lo normal, ${coma(N.R, 1)}` : ""}` : "", "mes"]);
+  if (X.lluvioso) F.push(["Día de más lluvia", rec(X.lluvioso, " mm"), este ? (Ll.mesLluvioso ? dia(Ll.mesLluvioso, " mm") : Ll.mes === 0 ? "sin lluvia" : "") : "", "lluvioso"]);
+  if (X.frio) F.push(["Día más frío", rec(X.frio, "°"), este ? dia(Ll.mesFrio, "°") : "", "frio"]);
+  if (X.calido) F.push(["Día más cálido", rec(X.calido, "°"), este ? dia(Ll.mesCalido, "°") : "", "calido"]);
+  const pie = [X.menosLluvia ? `El ${mes} más seco: ${X.menosLluvia[0]}, con ${coma(X.menosLluvia[1], 1)} mm` : "", este ? `lo de este mes, medido hasta el ${diaFecha(Ll.hasta)}` : "", X.anios ? `${X.anios} años completos` : ""].filter(Boolean).join(" · ");
+  return `<div data-f="climaRia lluvia" class="tile rm-t" style="--i:${i}"><div class="k">Récords de ${mes}<em>estación de ${esc(R.estacion || "la RIA")}${R.periodo ? `, ${esc(String(R.periodo).replace("-", "–"))}` : ""}</em></div>
+    <ul class="rm-l${este ? "" : " sin"}"><li class="rm-h"><b></b><span>El récord</span>${este ? `<span>Este ${mes}</span>` : ""}</li>${F.map(([a, b, c, k]) => `<li data-rm="${k}"><b>${a}</b><span class="rm-r">${b}</span>${este ? `<span class="rm-e">${c || "—"}</span>` : ""}</li>`).join("")}</ul>
+    ${pie ? `<p class="rm-p">${pie}.</p>` : ""}${este ? barraLluviaMes(Ll.mes, N.R, X.masLluvia) : ""}</div>`;
+}
 function pDia() {
-  const td = tarjetaTalDia(2), nt = tarjetaNotas(3), ps = tarjetaPostal(4), der = [td, nt, ps].filter(Boolean);
-  if (!der.length) return `<div class="main" style="grid-template-columns:minmax(0,1fr)"><div class="col" style="grid-template-rows:1fr">${tarjetaSemaforo(1)}</div></div>`;
-  return `<div class="main" style="grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)"><div class="col" style="grid-template-rows:1fr">${tarjetaSemaforo(1)}</div>
+  const td = tarjetaTalDia(2), nt = tarjetaNotas(3), ps = tarjetaPostal(4), der = [td, nt, ps].filter(Boolean), rm = tarjetaRecordsMes(5);
+  const izq = `<div class="col" style="grid-template-rows:${rm ? "auto 1fr" : "1fr"}">${tarjetaSemaforo(1, !!rm)}${rm}</div>`;
+  if (!der.length) return `<div class="main" style="grid-template-columns:minmax(0,1fr)">${izq}</div>`;
+  return `<div class="main" style="grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)">${izq}
     <div class="col" style="grid-template-rows:${der.map((x, j) => j === der.length - 1 ? "1fr" : "auto").join(" ")}">${der.join("")}</div></div>`;
 }
 
@@ -6702,6 +6741,21 @@ function mapaCielo(t) {
     if (cabe(x, y, w)) nombres += `<text class="cm-c" x="${f1(x)}" y="${f1(y + 7)}" text-anchor="middle">${esc(n.toUpperCase())}</text>`; }
   for (const [n, a, d] of K.est) { const [alt, az] = aa(a, d); if (alt < 4) continue; const [x, y] = xy(alt, az), w = n.length * 12;
     if (cabe(x + 9 + w / 2, y - 12, w)) nombres += `<text class="cm-e" x="${f1(x + 9)}" y="${f1(y - 6)}">${esc(n)}</text>`; }
+  /* 4.57: el radiante de la lluvia de estrellas de la noche (a la hora del mapa) y el paso de las estaciones (por dónde cruzan: rumbo y altura);
+     sus rótulos, los últimos: en el primer sitio libre de los que tienen cerca, sin quitar ninguno de los de antes */
+  const sitio = (cands, w) => cands.find(c => cabe(c[0], c[1] - 8, w)) || (cabe(cands[0][0], cands[0][1] - 8, w, true), cands[0]);
+  const ll = lluviaDeNoche();
+  if (ll) { const [alt, az] = altAzJ2000(ll.ar, ll.dec, t, L.lat, L.lon);
+    if (alt > 2) { const [x, y] = xy(alt, az), w = ll.nombre.length * 13 + 8, [tx, ty] = sitio([[x, y + 46], [x, y - 30], [x + w / 2 + 28, y + 8], [x - w / 2 - 28, y + 8], [x + w / 2 + 20, y + 40], [x - w / 2 - 20, y + 40], [x + w / 2 + 20, y - 24], [x - w / 2 - 20, y - 24], [x, y + 74], [x, y - 58]], w);
+      astros += `<g class="cm-rad" data-lluvia="${esc(ll.nombre)}">${[0, 45, 90, 135, 180, 225, 270, 315].map(g => { const c = Math.cos(g * RAD), q = Math.sin(g * RAD), l = g % 90 ? 15 : 22; return `<line x1="${f1(x + 7 * c)}" y1="${f1(y + 7 * q)}" x2="${f1(x + l * c)}" y2="${f1(y + l * q)}"/>`; }).join("")}
+        <circle cx="${f1(x)}" cy="${f1(y)}" r="3.5"/><text class="cm-rn" x="${f1(tx)}" y="${f1(ty)}" text-anchor="middle">${esc(ll.nombre)}</text></g>`; } }
+  for (const p of pasosDeNoche()) { const P = trazaPaso(p).filter(q => q[0] > 0).map(q => xy(q[0], q[1]));
+    if (P.length < 3) continue;
+    const u = P[P.length - 1], v = P[P.length - 2], g = Math.atan2(u[1] - v[1], u[0] - v[0]), rot = `${NOMBRE_PASO[p.k]} ${horaMin(p.ini)}`, w = rot.length * 13 + 8;
+    const [tx, ty] = sitio([.5, .35, .65, .2, .8, .1, .9].flatMap(f => { const m = P[Math.round(f * (P.length - 1))]; return [[m[0], m[1] - 16], [m[0], m[1] + 32], [m[0], m[1] - 44], [m[0], m[1] + 60]]; }), w);
+    astros += `<g class="cm-iss cm-${p.k}" data-paso="${p.k}"><polyline points="${P.map(q => f1(q[0]) + "," + f1(q[1])).join(" ")}"/>
+      <path d="M${f1(u[0] + 12 * Math.cos(g))},${f1(u[1] + 12 * Math.sin(g))} L${f1(u[0] + 9 * Math.cos(g + 2.5))},${f1(u[1] + 9 * Math.sin(g + 2.5))} L${f1(u[0] + 9 * Math.cos(g - 2.5))},${f1(u[1] + 9 * Math.sin(g - 2.5))} Z"/>
+      <text class="cm-in" x="${f1(tx)}" y="${f1(ty)}" text-anchor="middle">${rot}</text></g>`; }
   return `<svg class="cm" width="${W}" height="${W}" viewBox="0 0 ${W} ${W}" role="img" aria-label="Mapa del cielo: el norte arriba y el este a la izquierda">
     <defs><clipPath id="cmClip"><circle cx="${C}" cy="${C}" r="${R}"/></clipPath><radialGradient id="cmF"><stop offset="0" stop-color="#16233a"/><stop offset="1" stop-color="#090f1b"/></radialGradient></defs>
     <circle cx="${C}" cy="${C}" r="${R}" fill="url(#cmF)"/>${[30, 60].map(q => `<circle class="cm-r" cx="${C}" cy="${C}" r="${f1(R * Math.tan((90 - q) * RAD / 2))}"/>`).join("")}
@@ -6711,8 +6765,50 @@ function mapaCielo(t) {
 }
 /* esta noche (del mediodía de hoy al de mañana; de madrugada, la que empezó ayer), cada 10 min: cuándo se ve cada astro (a más de 5° de
    altura con el Sol a más de 6° bajo el horizonte) y cuándo está más alto */
+const baseNoche = () => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate() - (d.getHours() < 12 ? 1 : 0), 12).getTime(); };
+/* ---------- 4.57 (lo pidió Isa el 22 dic 2026: «en el mapa del cielo, de dónde salen las lluvias de estrellas y el recorrido de la Estación
+   Espacial cuando pasa») ----------
+   El radiante de cada lluvia en su máximo (ascensión recta y declinación en grados, J2000) es el de la lista de trabajo de lluvias visuales
+   de la International Meteor Organization (Meteor Shower Calendar 2027, tabla 5: imo.net/files/meteor-shower/cal2027.pdf); las fechas y el ritmo, los del Observatorio Astronómico
+   Nacional que ya trae el calendario del cielo (extras.cielo). Se enseña de 3 días antes del máximo a 2 después (el radiante se mueve
+   alrededor de 1° al día). */
+const RADIANTES = {"Cuadrántidas": [230, 49, "el Boyero"], "Líridas": [271, 34, "la Lira"], "Eta Acuáridas": [338, -1, "Acuario"], "Delta Acuáridas": [340, -16, "Acuario"],
+  "Perseidas": [48, 58, "Perseo"], "Dracónidas": [263, 56, "el Dragón"], "Oriónidas": [95, 16, "Orión"], "Leónidas": [152, 22, "el León"], "Gemínidas": [112, 33, "los Gemelos"], "Úrsidas": [217, 76, "la Osa Menor"]};
+function lluviaDeNoche() {
+  const C = ((E.extras || {}).cielo || {}).eventos || [], n = Date.parse(isoDe(new Date(baseNoche())) + "T12:00");
+  for (const e of C) {
+    const m = e.tipo === "meteoros" && /Máximo de las (.+)$/.exec(e.titulo || ""), R = m && RADIANTES[m[1]];
+    if (!R) continue;
+    const d = Math.round((Date.parse(e.fecha + "T12:00") - n) / 864e5);
+    if (d >= -2 && d <= 3) return {nombre: m[1], ar: R[0] * RAD, dec: R[1] * RAD, de: R[2], fecha: e.fecha, ritmo: (/Hasta (\d+) meteoros por hora/.exec(e.detalle || "") || [])[1] || ""};
+  }
+  return null;
+}
+/* cuándo está más alto el radiante con el cielo oscuro (el Sol a más de 12° bajo el horizonte), cada 10 min */
+function nocheRadiante(ll) {
+  const L = E.lugar, base = baseNoche(); let r = null;
+  for (let t = base; t <= base + 864e5; t += 6e5) { if (solAlt(t) > -12) continue; const [alt, az] = altAzJ2000(ll.ar, ll.dec, t, L.lat, L.lon); if (!r || alt > r.alt) r = {alt, az, t}; }
+  return r;
+}
+/* los pasos a simple vista de esa noche (uno por estación) y por dónde va cada uno: [[altura, acimut, cuándo], …] cada 10 s */
+function pasosDeNoche() {
+  const base = baseNoche(), r = [];
+  for (const k of ["iss", "css"]) { const p = (pasosDe(k) || []).find(q => q.ini >= base && q.ini < base + 864e5); if (p) r.push(Object.assign({k}, p)); }
+  return r;
+}
+function trazaPaso(p) {
+  const T = tleDe(p.k), L = E.lugar, r = [];
+  if (!T || typeof satellite === "undefined") return r;
+  try {
+    const sat = satellite.twoline2satrec(T.l1, T.l2), obs = {latitude: L.lat * RAD, longitude: L.lon * RAD, height: 0};
+    for (let t = p.ini; t <= p.fin; t += 10000) { const d = new Date(t), pv = satellite.propagate(sat, d); if (!pv || !pv.position || typeof pv.position !== "object") continue;
+      const la = satellite.ecfToLookAngles(obs, satellite.eciToEcf(pv.position, satellite.gstime(d))); r.push([la.elevation / RAD, ((la.azimuth / RAD) % 360 + 360) % 360, t]); }
+  } catch (e) {}
+  return r;
+}
+const NOMBRE_PASO = {iss: "ISS", css: "Tiangong"};
 function nocheAstros() {
-  const L = E.lugar, d = new Date(), base = new Date(d.getFullYear(), d.getMonth(), d.getDate() - (d.getHours() < 12 ? 1 : 0), 12).getTime(), clave = base + "," + L.lat + "," + L.lon;
+  const L = E.lugar, base = baseNoche(), clave = base + "," + L.lat + "," + L.lon;
   if (nocheAstros.c && nocheAstros.c.clave === clave) return nocheAstros.c.r;
   const r = {};
   for (let t = base; t <= base + 864e5; t += 6e5) {
@@ -6733,8 +6829,20 @@ function tarjetaAstros(i) {
   return `<div data-f="calculo" class="tile cm-pl" style="--i:${i}"><div class="k">Planetas y Luna esta noche<em>a simple vista</em></div>${ven.length ? `<ul class="cm-ul">${ven.map(fila).join("")}</ul>` : ""}
     ${no.length ? `<p class="nota${ven.length ? " prescindible" : ""}" data-nov>No ${no.length === 1 ? "se ve" : "se ven"} esta noche (${no.length === 1 ? "queda" : "quedan"} bajo el horizonte o junto al Sol): ${esc(no.join(", ").replace(/, ([^,]+)$/, " y $1"))}.</p>` : ""}</div>`;
 }
+function filasTambien() {
+  const F = [], ll = lluviaDeNoche(), hoy = isoDe(new Date());
+  if (ll) { const r = nocheRadiante(ll), nl = nocheAstros().luna, lu = nl ? luna(new Date(nl.tmax)) : {ilum: 0}, cuando = ll.fecha === hoy ? "" : `, máximo el ${diaFecha(ll.fecha)}`;
+    F.push(`<li data-lluvia="${esc(ll.nombre)}"><i class="cm-ir"></i><div><b>${esc(ll.nombre)}<small> · lluvia de estrellas${ll.ritmo ? `, hasta ${ll.ritmo} por hora` : ""}${cuando}</small></b>
+      <span>salen de ${ll.de}${r && r.alt > 5 ? ` · su radiante, más alto a las ${horaMin(r.t)}, hacia el ${rumboTexto(r.az)} (${Math.round(r.alt)}°)` : " · esta noche su radiante no sube con el cielo oscuro"}${lu.ilum >= .7 ? ` · con la Luna al ${Math.round(lu.ilum * 100)} %, solo las más brillantes` : ""}</span></div></li>`); }
+  for (const p of pasosDeNoche()) F.push(`<li data-paso="${p.k}"><i class="cm-ii cm-${p.k}"></i><div><b>${ESTACION[p.k]}<small> · pasa a la vista</small></b>
+      <span>${diaFecha(isoDe(new Date(p.ini)))}, de ${horaMin(p.ini)} a ${horaMin(p.fin)} · del ${rumboTexto(p.azIni)} al ${rumboTexto(p.azFin)} · ${alturaPaso(p.max)} (${p.max}°)</span></div></li>`);
+  return F;
+}
 function tarjetaConstelaciones(i, t) {
-  const L = E.lugar, K = cieloFecha(t), V = K.nom.map(([n, a, d]) => [n, altAz(a, d, t, L.lat, L.lon)]).filter(x => x[1][0] > 25).sort((a, b) => b[1][0] - a[1][0]).slice(0, esVertical() ? 9 : 6);
+  const L = E.lugar, K = cieloFecha(t), F = filasTambien(), ll = lluviaDeNoche(), V = K.nom.map(([n, a, d]) => [n, altAz(a, d, t, L.lat, L.lon)]).filter(x => x[1][0] > 25).sort((a, b) => b[1][0] - a[1][0]).slice(0, esVertical() ? 9 : 6);
+  if (F.length) return `<div data-f="${pasosDeNoche().length ? "iss" : "calculo"}" class="tile cm-co" style="--i:${i}"><div class="k">También esta noche</div><ul class="cm-ul">${F.join("")}</ul>
+    ${V.length ? `<p class="cm-alto" data-alto>En lo alto a esa hora: ${esc(V.map(x => x[0]).join(", ").replace(/, ([^,]+)$/, " y $1"))}.</p>` : ""}
+    <p class="nota" data-leyenda>En el mapa${pasosDeNoche().length ? ", la línea de puntos es por dónde cruza el cielo la estación (rumbo y altura)" : ""}${ll ? `${pasosDeNoche().length ? "; " : ", "}las rayas marcan de dónde parecen salir las estrellas fugaces a la hora del mapa` : ""}.</p></div>`;
   return `<div data-f="calculo" class="tile cm-co" style="--i:${i}"><div class="k">A esa hora, en lo alto</div>${V.length ? `<ul class="cm-cl">${V.map(([n, [alt, az]]) => `<li><b>${esc(n)}</b><span>${alt > 75 ? "sobre la cabeza" : `hacia el ${rumboTexto(az)}`}</span></li>`).join("")}</ul>` : ""}
     <p class="nota prescindible">En el mapa, el norte queda arriba y el este a la izquierda: es el cielo mirando hacia arriba, con el horizonte en el borde.</p></div>`;
 }
