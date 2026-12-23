@@ -215,7 +215,8 @@
   "945973",
   "946537",
   "948271",
-  "950107"
+  "950107",
+  "950394"
  ],
  "estafasVistas": [
   "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
@@ -235,33 +236,16 @@
   "vale": "2026-11-23"
  },
  "fallos": {
-  "ayudas": {
-   "desde": "2026-12-22"
+  "anual": {
+   "desde": "2026-12-23"
   },
   "cine": {
    "desde": "2026-12-22"
-  },
-  "estafas": {
-   "desde": "2026-12-16"
-  },
-  "fuente gasolina": {
-   "desde": "2026-12-02"
-  },
-  "fuente iss": {
-   "desde": "2026-12-21"
-  },
-  "fuente luna": {
-   "desde": "2026-12-17"
-  },
-  "fuente radiacion": {
-   "desde": "2026-12-16"
-  },
-  "fuente rfep": {
-   "desde": "2026-11-27"
   }
  },
  "fechasEjido": {
   "https://cultura.elejido.es/?ai1ec_event=candileja-musicales-para-todos-dumbo-el-musical-domingo-27-de-diciembre-auditorio-18-h": "2026-12-27",
+  "https://cultura.elejido.es/?ai1ec_event=dani-rovira-hay-alguien-ahi-sabado-10-y-domingo-11-de-abril-auditorio-1900-h": "2027-04-10",
   "https://cultura.elejido.es/?ai1ec_event=dreaming-bubbles-the-bubble-show-miercoles-30-de-diciembre-auditorio-18-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=israel-fernandez-de-oro-y-marfil-sabado-23-de-enero-auditorio-2030-h": "2027-01-23",
   "https://cultura.elejido.es/?ai1ec_event=medina-azahara-el-musical-viernes-12-de-marzo-auditorio-2030-h": "2027-03-12",
@@ -591,6 +575,10 @@
    [
     "2026-12-22",
     33
+   ],
+   [
+    "2026-12-23",
+    33
    ]
   ],
   "GRX": [
@@ -661,6 +649,10 @@
    [
     "2026-12-22",
     52
+   ],
+   [
+    "2026-12-23",
+    47
    ]
   ],
   "LEI": [
@@ -731,6 +723,10 @@
    [
     "2026-12-22",
     59
+   ],
+   [
+    "2026-12-23",
+    62
    ]
   ],
   "RMU": [
@@ -801,6 +797,10 @@
    [
     "2026-12-22",
     51
+   ],
+   [
+    "2026-12-23",
+    52
    ]
   ]
  }
