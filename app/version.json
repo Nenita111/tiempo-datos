@@ -1,8 +1,8 @@
 {
-  "versionCode": 90,
-  "versionName": "4.59",
-  "sha256": "33de32806a87ba14289c753bf162efbdcea0865a832cd7e6799a5564cc7d64c7",
-  "bytes": 1712871,
-  "notas": "Tres pantallas nuevas: Adra al detalle (pirámide de edades, barriadas, renta por barrios y elecciones), El bolsillo (cesta de la compra, hipotecas, salarios y pensiones) y Tu oposición (cuenta atrás y pregunta del día, desde el móvil de casa); y el semáforo de tus entrenos de remo",
+  "versionCode": 91,
+  "versionName": "4.60",
+  "sha256": "f0ad10645b7ec270115b4d8381f997c34e96fba882a0e0f2aec08e4e55361492",
+  "bytes": 1724963,
+  "notas": "Patrimonio de Adra (un bien catalogado cada día), Almería exporta y recibe (exportaciones y viajeros de hotel), el IBEX 35 con las divisas y el ahorro real con los depósitos",
   "apk": "app/Tiempo.apk"
 }
