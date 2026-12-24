@@ -219,6 +219,8 @@
   "950394"
  ],
  "estafasVistas": [
+  "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
+  "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
   "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
   "https://www.incibe.es/ciudadania/avisos/los-ciberdelincuentes-estan-utilizando-cuentas-de-whatsapp-en-iphone-sin",
   "https://www.incibe.es/ciudadania/avisos/correos-y-sms-suplantan-la-dgt-para-robar-tus-datos-con-falsas-multas",
@@ -226,9 +228,7 @@
   "https://www.incibe.es/ciudadania/avisos/suplantan-hoteles-traves-de-whatsapp-y-otros-medios-para-solicitar-la",
   "https://www.incibe.es/ciudadania/avisos/suplantan-la-policia-nacional-la-guardia-civil-y-incibe-traves-de-notificaciones",
   "https://www.incibe.es/ciudadania/avisos/la-agencia-tributaria-no-ha-emitido-ninguna-comunicacion-dirigida-usted",
-  "https://www.incibe.es/ciudadania/avisos/suplantan-al-lidl-traves-de-tiendas-online-fraudulentas",
-  "https://www.incibe.es/ciudadania/avisos/desconfia-de-supuestas-notificaciones-de-la-guardia-civil-y-europol-sobre-la",
-  "https://www.incibe.es/ciudadania/avisos/chantajes-de-sextorsion-traves-de-correos-electronicos"
+  "https://www.incibe.es/ciudadania/avisos/suplantan-al-lidl-traves-de-tiendas-online-fraudulentas"
  ],
  "extrasV": {
   "antes": 1,
@@ -241,6 +241,18 @@
   },
   "cine": {
    "desde": "2026-12-22"
+  },
+  "dragon": {
+   "desde": "2026-12-24"
+  },
+  "fuente mareas": {
+   "desde": "2026-12-24"
+  },
+  "fuente oleaje": {
+   "desde": "2026-12-24"
+  },
+  "fuente paro": {
+   "desde": "2026-12-24"
   }
  },
  "fechasEjido": {
@@ -254,7 +266,6 @@
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-banda-sinfonica-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1200-h": "2026-12-26",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-d-t-trumpet-jazz-swing-clasicos-y-villancicos-martes-29-de-diciembre-1900-h": "2026-12-29",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-rondalla-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1700-h": "2026-12-26",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-2026-el-coro-cristo-de-la-luz-de-dalias-canta-a-la-navidad-miercoles-23-de-diciembre-20-h-pza-parroco-jose-jimenez": "2026-12-23",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-cabalgata-de-reyes-2027": "2027-01-05",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03"
@@ -579,6 +590,10 @@
    [
     "2026-12-23",
     33
+   ],
+   [
+    "2026-12-24",
+    33
    ]
   ],
   "GRX": [
@@ -653,6 +668,10 @@
    [
     "2026-12-23",
     47
+   ],
+   [
+    "2026-12-24",
+    50
    ]
   ],
   "LEI": [
@@ -727,6 +746,10 @@
    [
     "2026-12-23",
     62
+   ],
+   [
+    "2026-12-24",
+    59
    ]
   ],
   "RMU": [
@@ -800,6 +823,10 @@
    ],
    [
     "2026-12-23",
+    52
+   ],
+   [
+    "2026-12-24",
     52
    ]
   ]
