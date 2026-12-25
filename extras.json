@@ -312,7 +312,7 @@
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
  "sorteosBuscado": "2026-12-25",
- "actualizado": "2026-12-25T21:06+01:00",
+ "actualizado": "2026-12-25T21:49+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -6903,6 +6903,136 @@
    "nota": "2026-12-24",
    "sorteo": "2026-12-26",
    "enlace": "https://www.selae.es/f/loterias/documentos/La%20Primitiva/Notas%20de%20prensa/NOTA_DE_PRENSA_LA_PRIMITIVA_JUEVES_24_12_26.pdf"
+  }
+ },
+ "sanidadAmbiental": {
+  "momo": {
+   "provincia": "Almería",
+   "hasta": "2026-12-24",
+   "desde": "2026-11-25",
+   "observadas": 511,
+   "esperadas": 498,
+   "anio": 2026,
+   "calor": 79.8,
+   "frio": 26.7,
+   "antes": {
+    "anio": 2025,
+    "calor": 37.5,
+    "frio": 3.5
+   },
+   "meses": [
+    [
+     "2026-01",
+     0.0,
+     17.0
+    ],
+    [
+     "2026-02",
+     0.0,
+     5.0
+    ],
+    [
+     "2026-03",
+     0.0,
+     3.5
+    ],
+    [
+     "2026-04",
+     0.0,
+     1.2
+    ],
+    [
+     "2026-05",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-06",
+     38.9,
+     0.0
+    ],
+    [
+     "2026-07",
+     17.8,
+     0.0
+    ],
+    [
+     "2026-08",
+     16.4,
+     0.0
+    ],
+    [
+     "2026-09",
+     6.7,
+     0.0
+    ],
+    [
+     "2026-10",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-11",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12",
+     0.0,
+     0.0
+    ]
+   ],
+   "url": "https://momo.isciii.es/panel_momo/",
+   "bajado": "2026-12-25"
+  },
+  "aire": {
+   "hasta": "2026-10-31",
+   "estaciones": [
+    {
+     "n": "El Ejido",
+     "pm10": {
+      "media": 23.0,
+      "dias": 12,
+      "validos": 100.0
+     },
+     "pm25": {
+      "media": 9.7,
+      "validos": 49.34
+     },
+     "no2": {
+      "media": 11.0,
+      "validos": 98.23
+     },
+     "o3": {
+      "dias": 5,
+      "max": 130.0,
+      "validos": 94.41
+     }
+    },
+    {
+     "n": "Motril",
+     "pm10": {
+      "media": 20.0,
+      "dias": 4,
+      "validos": 85.2
+     },
+     "pm25": {
+      "media": 8.4,
+      "validos": 40.46
+     },
+     "no2": {
+      "media": 6.0,
+      "validos": 94.67
+     },
+     "o3": {
+      "dias": 8,
+      "max": 133.0,
+      "validos": 92.11
+     }
+    }
+   ],
+   "url": "https://www.juntadeandalucia.es/medioambiente/atmosfera/informes_siva/meses26/IMA2610.pdf",
+   "web": "https://juntadeandalucia.es/temas/medio-ambiente/urbano/calidad-emisiones.html"
   }
  }
 }
