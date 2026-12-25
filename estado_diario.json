@@ -242,8 +242,14 @@
   "cine": {
    "desde": "2026-12-22"
   },
-  "dragon": {
-   "desde": "2026-12-24"
+  "fuente boya": {
+   "desde": "2026-12-25"
+  },
+  "fuente efemerides": {
+   "desde": "2026-12-25"
+  },
+  "fuente gasolina": {
+   "desde": "2026-12-25"
   },
   "fuente mareas": {
    "desde": "2026-12-24"
@@ -251,8 +257,11 @@
   "fuente oleaje": {
    "desde": "2026-12-24"
   },
-  "fuente paro": {
-   "desde": "2026-12-24"
+  "fuente sae": {
+   "desde": "2026-12-25"
+  },
+  "playas": {
+   "desde": "2026-12-25"
   }
  },
  "fechasEjido": {
@@ -261,7 +270,6 @@
   "https://cultura.elejido.es/?ai1ec_event=dreaming-bubbles-the-bubble-show-miercoles-30-de-diciembre-auditorio-18-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=israel-fernandez-de-oro-y-marfil-sabado-23-de-enero-auditorio-2030-h": "2027-01-23",
   "https://cultura.elejido.es/?ai1ec_event=medina-azahara-el-musical-viernes-12-de-marzo-auditorio-2030-h": "2027-03-12",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-carlos-lopez-jazz-de-luna-plaza-del-mercado-de-abastos-jueves-24-de-diciembre-11-h": "2026-12-24",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-concierto-navidad-de-la-osm-plaza-parroco-jose-jimenez-miercoles-30-de-diciembre-20-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-banda-sinfonica-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1200-h": "2026-12-26",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-d-t-trumpet-jazz-swing-clasicos-y-villancicos-martes-29-de-diciembre-1900-h": "2026-12-29",
@@ -594,6 +602,10 @@
    [
     "2026-12-24",
     33
+   ],
+   [
+    "2026-12-25",
+    33
    ]
   ],
   "GRX": [
@@ -672,6 +684,10 @@
    [
     "2026-12-24",
     50
+   ],
+   [
+    "2026-12-25",
+    52
    ]
   ],
   "LEI": [
@@ -750,6 +766,10 @@
    [
     "2026-12-24",
     59
+   ],
+   [
+    "2026-12-25",
+    59
    ]
   ],
   "RMU": [
@@ -827,6 +847,10 @@
    ],
    [
     "2026-12-24",
+    52
+   ],
+   [
+    "2026-12-25",
     52
    ]
   ]
