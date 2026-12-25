@@ -679,6 +679,12 @@ html[data-estrecha] .dv-l li{grid-template-columns:minmax(0,1fr) auto;gap:10px 1
 .cf-m{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
 .cf-m li{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:14px;background:var(--tile2);font-size:21px;line-height:1.15;color:var(--tx2);font-weight:600;text-align:center;hyphens:manual;white-space:nowrap}.cf-m li b{font-size:34px;color:var(--tx);font-weight:800}
 html[data-estrecha] .cf-m{grid-template-columns:repeat(3,minmax(0,1fr))}html[data-estrecha] .cf-l li{flex-wrap:wrap;gap:2px 14px}
+/* 4.62: «Sanidad ambiental» */
+.am-t{width:100%;border-collapse:collapse;margin-top:2px}.am-t th{font-size:20px;font-weight:700;color:var(--mu);text-align:right;padding:0 0 6px 12px;line-height:1.15;vertical-align:bottom}.am-t th:first-child,.am-t td:first-child{text-align:left;padding-left:0}
+.am-t td{font-size:25px;font-weight:700;color:var(--tx2);text-align:right;padding:4px 0 4px 12px;border-top:1px solid var(--linea);white-space:nowrap}.am-t td b{color:var(--tx);font-weight:800;font-size:28px}.am-t td.pasa b{color:var(--mal)}.am-t td small{font-size:20px;color:var(--mu);font-weight:600}
+.am-c{fill:var(--mal)}.am-f{fill:#3d8fd6}.am-r{display:inline-block;width:16px;height:16px;border-radius:5px;margin-right:7px;vertical-align:-1px}
+.am-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.am-g>div{background:var(--tile2);border-radius:14px;padding:5px 14px}.am-g span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;font-size:20px;line-height:1.2;color:var(--tx2);font-weight:700}.am-g em{font-style:normal;color:var(--mu);font-weight:600;white-space:nowrap}.am-g b{display:block;font-size:28px;line-height:1.2;color:var(--tx);font-weight:800}.am-g b small{font-size:20px;color:var(--mu);font-weight:600}.am-g .pasa b{color:var(--mal)}
+html[data-estrecha] .am-g{grid-template-columns:repeat(2,minmax(0,1fr))}html[data-estrecha] .am-t td{font-size:21px;padding-left:6px}html[data-estrecha] .am-t th{padding-left:6px}
 /* 4.60: «Patrimonio de Adra», «Almería exporta y recibe» y el IBEX 35 */
 .pa-n{font-size:50px;line-height:1.06;font-weight:800;color:var(--tx);margin:2px 0 12px;text-align:left;hyphens:manual}
 .pa-c{display:flex;flex-wrap:wrap;gap:8px 10px;margin-bottom:10px}.pa-c span{font-size:22px;font-weight:800;padding:3px 14px;border-radius:99px;background:var(--tile2);color:var(--tx2);white-space:nowrap}.pa-c span.pr{background:var(--acc);color:#fff}
@@ -933,7 +939,7 @@ body{--h:212;--h2:262}
 body.p-ahora{--h:205;--h2:250}body.p-semana{--h:198;--h2:168}body.p-agua{--h:200;--h2:228}body.p-mar{--h:190;--h2:166}
 body.p-cielo{--h:246;--h2:286}body.p-espacio{--h:266;--h2:308}body.p-planeta{--h:150;--h2:192}body.p-casa{--h:36;--h2:12}body.p-consumo,body.p-suministros{--h:44;--h2:22}body.p-alertas{--h:4;--h2:338}
 body.p-productos{--h:328;--h2:282}body.p-hoy{--h:44;--h2:196}body.p-dragon{--h:356;--h2:196}body.p-noche{--h:230;--h2:260}body.p-resumen{--h:38;--h2:200}body.p-noche #wrap{filter:brightness(.62)}body.p-carretera{--h:26;--h2:48}body.p-sismos{--h:12;--h2:36}body.p-mundo{--h:206;--h2:150}
-body.p-campo{--h:96;--h2:142}body.p-pescado{--h:196;--h2:232}body.p-noticias{--h:222;--h2:10}body.p-economia{--h:158;--h2:44}body.p-dinero{--h:146;--h2:196}body.p-cifras{--h:30;--h2:188}body.p-detalle{--h:276;--h2:36}body.p-patrimonio{--h:22;--h2:262}body.p-fuera{--h:186;--h2:28}body.p-bolsillo{--h:84;--h2:22}body.p-oposicion{--h:208;--h2:44}body.p-empleo{--h:262;--h2:212}
+body.p-campo{--h:96;--h2:142}body.p-pescado{--h:196;--h2:232}body.p-noticias{--h:222;--h2:10}body.p-economia{--h:158;--h2:44}body.p-dinero{--h:146;--h2:196}body.p-cifras{--h:30;--h2:188}body.p-detalle{--h:276;--h2:36}body.p-patrimonio{--h:22;--h2:262}body.p-ambiental{--h:168;--h2:204}body.p-fuera{--h:186;--h2:28}body.p-bolsillo{--h:84;--h2:22}body.p-oposicion{--h:208;--h2:44}body.p-empleo{--h:262;--h2:212}
 body.p-sas{--h:172;--h2:204}body.p-clima{--h:14;--h2:44}body.p-aire{--h:168;--h2:48}body.p-tormentas{--h:262;--h2:46}body.p-inundaciones{--h:214;--h2:190}body.p-calor{--h:18;--h2:350}body.p-maremotos{--h:200;--h2:230}body.p-acuiferos{--h:190;--h2:160}body.p-senderos{--h:110;--h2:30}body.p-planes{--h:38;--h2:330}body.p-ayudas{--h:226;--h2:150}body.p-cursos{--h:250;--h2:170}body.p-espectaculos{--h:318;--h2:268}body.p-naturaleza{--h:120;--h2:84}body.p-aviso{--h:24;--h2:2}
 body{--c1:hsl(var(--h),92%,67%);--c2:hsl(var(--h2),88%,66%);--c1s:hsla(var(--h),92%,62%,.38);--kc:hsl(var(--h),62%,76%);
   --tile2:hsla(var(--h),50%,74%,.075);--linea:hsla(var(--h),40%,80%,.10);
@@ -2138,7 +2144,7 @@ const FUENTES_PAGINA = {dia: ["prevision", "aire", "oleaje", "climaRia", "lluvia
   agua: ["lluvia", "saih", "sequia", "agua"], get mar() { return ["boya", "playas", "oleaje", "maritima", "mareas"].concat(enBano() ? ["aguaBano"] : []); }, cielo: ["sol", "solVideo", "iss", "luna", "aviones"],
   espacio: ["mtg", "espacio", "vista", "calar", "sonda"], planeta: ["planeta", "tierra", "polvo"], casa: ["luz", "gasolina", "renovable", "tele", "internet"], consumo: ["datadis", "co2"], suministros: ["datadis"],
   alertas: ["alimentarias", "medicamentos", "x"], productos: ["productos"], hoy: ["efemerides", "futbol", "farmacias"], dragon: ["regatas", "rfep", "sedes", "x"], carretera: ["camara", "ruta", "camaras", "trafico", "autobus", "vuelos", "aviones"], trenes: ["trenes"],
-  sismos: ["terremotos", "sismosMundo"], mundo: ["sismosMundo"], campo: ["campo"], pescado: ["lonja"], empleo: ["sae", "ofertasEmpleo"], sas: ["boja", "boe", "bolsaSas", "x"], economia: ["paro", "afiliados", "euribor", "ipc", "festivos"], dinero: ["dinero", "euribor"], cifras: ["cifras"], detalle: ["cifras"], patrimonio: ["patrimonio"], fuera: ["fuera"], bolsillo: ["bolsillo", "dinero"], oposicion: ["oposicion"],
+  sismos: ["terremotos", "sismosMundo"], mundo: ["sismosMundo"], campo: ["campo"], pescado: ["lonja"], empleo: ["sae", "ofertasEmpleo"], sas: ["boja", "boe", "bolsaSas", "x"], economia: ["paro", "afiliados", "euribor", "ipc", "festivos"], dinero: ["dinero", "euribor"], cifras: ["cifras"], detalle: ["cifras"], patrimonio: ["patrimonio"], ambiental: ["x", "agua"], fuera: ["fuera"], bolsillo: ["bolsillo", "dinero"], oposicion: ["oposicion"],
   noticias: ["noticias", "cortesAgua", "sangre"], planes: ["x"], espectaculos: ["x"], ayudas: ["x"], cursos: ["x"]};
 const NOMBRE_FUENTE = {notas: "notas de casa", islasCalor: "temperatura de la superficie (Landsat)", maremotos: "riesgo de maremoto", inundaciones: "zonas inundables", naturaleza: "biodiversidad (GBIF)", clima: "clima (AEMET)", climaRia: "lo normal en el pueblo (IFAPA)", dinero: "tipos del BCE y cambio del euro", cifras: "el pueblo en cifras (INE e IECA)", bolsillo: "precios, salarios, pensiones y tipos (INE, Seguridad Social y Banco de España)", fuera: "exportaciones y turismo (Andalucía TRADE e INE)", patrimonio: "patrimonio del pueblo (IAPH)", oposicion: "tu banco de preguntas", remo: "tus días de entreno", radsol: "radiación solar (AEMET)", polvo: "polvo del Sáhara", autobus: "autobús", prevision: "previsión", avisos: "avisos", radar: "radar", satelite: "satélite", comarca: "comarca",   incendio: "riesgo de incendio", boya: "boya", playas: "playas", oleaje: "oleaje", maritima: "parte marítimo", mareas: "mareas", aguaBano: "agua de baño", fuegos: "fuegos (NASA)",   espacio: "foto de satélite", vista: "imagen semanal del satélite", sol: "el Sol", planeta: "el planeta", calar: "Calar Alto", luz: "luz", aire: "aire", gasolina: "carburantes",
   renovable: "renovables", alimentarias: "alertas AESAN", efemerides: "efemérides", terremotos: "terremotos", futbol: "UD Almería",
@@ -2332,7 +2338,7 @@ const hayPlaneta = () => !!(E.planeta || (E.polvo && (E.polvo.mapas || []).lengt
 const paginasHay = () => (avisosFuertes().length ? ["aviso"] : []).concat(["ahora", "semana"], hayDia() ? ["dia"] : [], ["estrellas"], estelasHoy() ? ["estelas"] : [], hayDia30() ? ["dia30"] : [], hayClima() || hayCalor() ? ["clima"] : [], hayAire() ? ["aire"] : [], hayAgua() ? ["agua"] : [], hayInundaciones() || hayMaremotos() || hayAcuiferos() ? ["inundaciones"] : [], E.terremotos || E.sismosMundo ? ["sismos"] : [], ["mar"], ["cielo"],
   E.espacio || E.calar || sondaVolando() || vistaFotos().length ? ["espacio"] : [], hayPlaneta() ? ["planeta"] : [], hayNaturaleza() ? ["naturaleza"] : [], ["casa"], hayConsumo() ? ["consumo", "suministros"] : [], hayAlertas() ? ["alertas"] : [], hayProductos() ? ["productos"] : [],
   ["hoy"], hayDragon() ? ["dragon"] : [], hayCarretera() ? ["carretera"] : [], hayTrenes() ? ["trenes"] : [], E.campo || raifVigente().length ? ["campo"] : [], hayLonjaPueblo() ? ["pescado"] : [],
-  noticiasRecientes().length || sorteosActivos().length || cortesVigentes().length || agendaProxima().length ? ["noticias"] : [], hayEconomia() ? ["economia"] : [], hayDinero() ? ["dinero"] : [], hayBolsillo() ? ["bolsillo"] : [], hayFuera() ? ["fuera"] : [], hayCifras() ? ["cifras"] : [], hayDetalle() ? ["detalle"] : [], hayPatrimonio() ? ["patrimonio"] : [],
+  noticiasRecientes().length || sorteosActivos().length || cortesVigentes().length || agendaProxima().length ? ["noticias"] : [], hayAmbiental() ? ["ambiental"] : [], hayEconomia() ? ["economia"] : [], hayDinero() ? ["dinero"] : [], hayBolsillo() ? ["bolsillo"] : [], hayFuera() ? ["fuera"] : [], hayCifras() ? ["cifras"] : [], hayDetalle() ? ["detalle"] : [], hayPatrimonio() ? ["patrimonio"] : [],
   ofertasVigentes().length || saeVigentes().length ? ["empleo"] : [], haySas() || ofertasSas().length || E.bolsa ? ["sas"] : [], hayOposicion() ? ["oposicion"] : [], ayudasVivas().length ? ["ayudas"] : [], (c => c.pre.length + c.lin.length)(cursosVivos()) ? ["cursos"] : [], hayPlanes() || hayCine() ? ["planes"] : [], hayEspectaculos() ? ["espectaculos"] : []);
 /* 4.3 (lo pidió Isa el 30 oct 2026: «haz lo pendiente»): ajustes de las pantallas con el mando (≡ en la app): las que no salen, su orden y los
    segundos de cada una. Los guarda la app (Android.ajustes / guardarAjustes, SharedPreferences): los mismos en la app y en el salvapantallas.
@@ -2346,7 +2352,7 @@ const paginasHay = () => (avisosFuertes().length ? ["aviso"] : []).concat(["ahor
 // 4.36 (lo pidió Isa el 8 nov 2026: «reorganiza las pestañas de forma lógica»): el tiempo (ahora, semana, clima, aire y sol); el agua y la
 // tierra (agua, mar, inundaciones y acuíferos, terremotos); el cielo y el planeta (cielo, espacio, planeta, naturaleza); el día (hoy, planes,
 // noticias, alertas, casa); moverse (carretera, trenes); y el trabajo y el dinero (campo, lonja, economía, empleo, ayudas y cursos)
-const ORDEN_BASE = ["ahora", "dia", "semana", "clima", "aire", "agua", "mar", "inundaciones", "sismos", "cielo", "estrellas", "estelas", "espacio", "dia30", "planeta", "naturaleza", "hoy", "dragon", "planes", "espectaculos", "noticias",
+const ORDEN_BASE = ["ahora", "dia", "semana", "clima", "aire", "ambiental", "agua", "mar", "inundaciones", "sismos", "cielo", "estrellas", "estelas", "espacio", "dia30", "planeta", "naturaleza", "hoy", "dragon", "planes", "espectaculos", "noticias",
   "alertas", "productos", "casa", "consumo", "suministros", "carretera", "trenes", "campo", "pescado", "economia", "dinero", "bolsillo", "fuera", "cifras", "detalle", "patrimonio", "empleo", "sas", "oposicion", "ayudas", "cursos"];
 const ORDEN_V = 3;
 const SEG_MIN = 5, SEG_MAX = 120, SEG_DEF = 15, SEG_BASE = {dia30: 30};   // 4.56: «El día en 30 segundos», lo que dice su nombre
@@ -2394,7 +2400,7 @@ const segundosDe = p => { const s = +AJ.seg[p]; return s >= SEG_MIN && s <= SEG_
 const rota = p => (p && p !== "aviso" ? segundosDe(p) : SEG_DEF) * 1000;
 const TITULOS = {aviso: "Aviso", ahora: "Ahora", dia: "Tu día", estrellas: "Cielo de esta noche", estelas: "Aviones de hoy", dia30: "El día en 30 segundos", semana: "Semana", inundaciones: "Inundaciones y acuíferos", calor: "Calor", maremotos: "Maremotos", acuiferos: "Acuíferos", clima: "Clima", aire: "Aire y sol", naturaleza: "Naturaleza", agua: "Agua", mar: "Mar", cielo: "Cielo", espacio: "Espacio", planeta: "Planeta", casa: "Casa", consumo: "Mi luz", suministros: "Luz por suministro",
   alertas: "Alertas", productos: "Productos peligrosos", hoy: "Hoy", dragon: "Barco dragón", noche: "Noche", resumen: "Buenos días", carretera: "Carretera", trenes: "Trenes", sismos: "Terremotos", mundo: "Mundo", campo: "Campo", pescado: "Lonja", noticias: "Noticias",
-  economia: "Economía", empleo: "Empleo", sas: "SAS", planes: "Planes", espectaculos: "Conciertos y espectáculos", ayudas: "Ayudas", cursos: "Cursos gratis", dinero: "Tipos y divisas", bolsillo: "El bolsillo", oposicion: "Tu oposición", get fuera() { const m = (typeof E !== "undefined" && E && E.fuera || {}).provincia; return `${m || "La provincia"} exporta y recibe`; }, get patrimonio() { const m = (typeof E !== "undefined" && E && E.patrimonio || {}).municipio; return `Patrimonio de ${m || "el pueblo"}`; }, get detalle() { const m = (typeof E !== "undefined" && E && E.cifras || {}).municipio; return m ? `${m} al detalle` : "El pueblo al detalle"; }, get cifras() { const m = (typeof E !== "undefined" && E && E.cifras || {}).municipio; return m ? `${m} en cifras` : "El pueblo en cifras"; }};
+  economia: "Economía", empleo: "Empleo", sas: "SAS", planes: "Planes", espectaculos: "Conciertos y espectáculos", ayudas: "Ayudas", cursos: "Cursos gratis", dinero: "Tipos y divisas", bolsillo: "El bolsillo", ambiental: "Sanidad ambiental", oposicion: "Tu oposición", get fuera() { const m = (typeof E !== "undefined" && E && E.fuera || {}).provincia; return `${m || "La provincia"} exporta y recibe`; }, get patrimonio() { const m = (typeof E !== "undefined" && E && E.patrimonio || {}).municipio; return `Patrimonio de ${m || "el pueblo"}`; }, get detalle() { const m = (typeof E !== "undefined" && E && E.cifras || {}).municipio; return m ? `${m} al detalle` : "El pueblo al detalle"; }, get cifras() { const m = (typeof E !== "undefined" && E && E.cifras || {}).municipio; return m ? `${m} en cifras` : "El pueblo en cifras"; }};
 const FUENTES = {dia: "Fuentes: AEMET (previsión por horas y avisos) · Junta de Andalucía (calidad del aire; IFAPA, red RIA) · Puertos del Estado (oleaje)",
   estrellas: "Fuentes: Hipparcos (ESA), por d3-celestial · JPL de la NASA (planetas) · IMO y OAN (lluvias de estrellas) · CelesTrak (estaciones) · cálculo propio", estelas: "Fuentes: OpenSky Network o adsb.lol (posiciones) · adsbdb (rutas)",
   dia30: "Fuentes: EUMETSAT (satélite MTG) · Observatorio de Calar Alto", aviso: "Fuente: AEMET · avisos meteorológicos", ahora: "Fuente: AEMET", semana: "Fuente: AEMET",
@@ -2432,6 +2438,7 @@ const FUENTES = {dia: "Fuentes: AEMET (previsión por horas y avisos) · Junta d
   detalle: "Fuentes: INE (Censo anual de población y Atlas de renta de los hogares) · Instituto de Estadística y Cartografía de Andalucía (núcleos y elecciones)",
   bolsillo: "Fuentes: INE (IPC y Encuesta de estructura salarial) · Seguridad Social (pensiones) · Banco de España (tipos de interés)",
   fuera: "Fuentes: Andalucía TRADE (comercio exterior de Andalucía, COMEXTA) · INE (Encuesta de ocupación hotelera)",
+  ambiental: "Fuentes: ISCIII (MoMo) · Junta de Andalucía (calidad del aire, vectores y baño) · Ministerio de Sanidad (SINAC) · BOE",
   patrimonio: "Fuente: Instituto Andaluz del Patrimonio Histórico, «Patrimonio Inmueble de Andalucía» (datos abiertos de la Junta de Andalucía, CC BY)",
   oposicion: "Tu fecha de examen y tu banco de preguntas: se quedan en la tele",
   economia: "Fuentes: SEPE (paro registrado) · Seguridad Social (afiliados) · Banco de España (euríbor y Letras del Tesoro) · Junta de Andalucía (calendario laboral)",
@@ -6436,6 +6443,77 @@ function pBolsillo() {
   return `<div class="main" style="grid-template-columns:${C.map(l => l === c1 ? "minmax(0,1.12fr)" : "minmax(0,1fr)").join(" ")}">${C.map(l => `<div class="col" style="grid-template-rows:${l.length > 1 ? "auto 1fr" : "1fr"}">${l.join("")}</div>`).join("")}</div>`;
 }
 
+/* ---------- 4.62 (lo pidió Isa el 25 dic 2026: «Añade datos de sanidad ambiental»), «Sanidad ambiental»: muertes y temperatura en la provincia
+   (MoMo, ISCIII) y el aire del año en las estaciones cercanas (Junta), de extras.sanidadAmbiental (tiempo-datos, sanidad_ambiental.py); los
+   análisis del grifo que no salen en Casa (E.agua, SINAC), y el radón, los mosquitos y las playas. Solo datos y sus límites ---------- */
+const diasDesde = f => (Date.now() - Date.parse(f + "T12:00:00")) / 864e5;
+const momoVivo = () => { const m = ((E.extras || {}).sanidadAmbiental || {}).momo; return m && diasDesde(m.hasta) < 21 ? m : null; };
+const aireAnual = () => { const a = ((E.extras || {}).sanidadAmbiental || {}).aire; return a && diasDesde(a.hasta) < 130 && (a.estaciones || []).length ? a : null; };
+const hayAmbiental = () => !!(momoVivo() || aireAnual());
+function barrasTemp(M, W = 800, H = 112) {   // por meses, lo atribuido al calor (rojo) y al frío (azul), una encima de otra
+  const mx = Math.max(1, ...M.map(m => m[1] + m[2])), paso = W / 12, a = 40, y0 = H + 24;
+  return `<svg class="cf-g" data-temp width="${W}" height="${H + 52}" viewBox="0 0 ${W} ${H + 52}" role="img" aria-label="Muertes atribuidas al calor y al frío, por meses">${M.map(([m, c, f], k) => {
+    const x = k * paso + (paso - a) / 2, hc = c / mx * (H - 4), hf = f / mx * (H - 4), t = c + f;
+    return `${c ? `<rect class="am-c" x="${x.toFixed(1)}" y="${(y0 - hc).toFixed(1)}" width="${a}" height="${hc.toFixed(1)}" rx="4"/>` : ""}${f ? `<rect class="am-f" x="${x.toFixed(1)}" y="${(y0 - hc - hf).toFixed(1)}" width="${a}" height="${hf.toFixed(1)}" rx="4"/>` : ""}
+      ${t >= .5 ? `<text class="v" x="${(x + a / 2).toFixed(1)}" y="${(y0 - hc - hf - 6).toFixed(1)}" text-anchor="middle">${Math.round(t)}</text>` : ""}<text x="${(x + a / 2).toFixed(1)}" y="${y0 + 22}" text-anchor="middle">${MES3[+m.slice(5) - 1]}</text>`; }).join("")}
+    <line x1="0" x2="${W}" y1="${y0}" y2="${y0}"/></svg>`;
+}
+function tarjetaMomo(i) {
+  const m = momoVivo();
+  if (!m) return "";
+  return `<div data-f="x" class="tile eco cf" style="--i:${i}"><div class="k">Muertes y temperatura<em>${esc(m.provincia)}, ${m.anio} · ISCIII</em></div>
+    <div class="eco-1"><b class="num eco-n" data-am="calor">${Math.round(m.calor)}</b><p>atribuidas al calor<span>y ${Math.round(m.frio)} al frío · en ${m.antes.anio}, ${Math.round(m.antes.calor)} y ${Math.round(m.antes.frio)}</span></p></div>
+    ${barrasTemp(m.meses)}
+    <p class="cf-x"><i class="am-r" style="background:var(--mal)"></i>calor &nbsp; <i class="am-r" style="background:#3d8fd6"></i>frío</p>
+    <p class="cf-x" data-am="mes">Del ${diaFecha(m.desde)} al ${diaFecha(m.hasta)}, por todas las causas: ${miles(m.observadas)} muertes observadas y ${miles(m.esperadas)} esperadas.</p>
+    <p class="nota">Es el cálculo del modelo MoMo, no un recuento; los últimos días se corrigen después.</p>
+    ${qrPie(m.url, "<b>MoMo</b>, Instituto de Salud Carlos III", 56)}</div>`;
+}
+/* contaminante: clave, nombre, límite de hoy (Real Decreto 102/2011), el de 2030 (Directiva UE 2024/2881) y la guía de la OMS (2021), media anual en µg/m³ */
+const AIRE_LIM = [["pm10", "PM10", 40, 20, 15], ["pm25", "PM2,5", 25, 10, 5], ["no2", "NO₂", 40, 20, 10]];
+function tarjetaAireAnual(i) {
+  const A = aireAnual();
+  if (!A) return "";
+  const S = A.estaciones, n = v => coma(v, Number.isInteger(v) ? 0 : 1);
+  const cel = (e, k, oms) => { const x = e[k]; return x ? `<td${x.media > oms ? ' class="pasa"' : ""}><b class="num">${n(x.media)}</b>${x.validos < 75 ? "<small>*</small>" : ""}</td>` : "<td>–</td>"; };
+  const flojas = [...new Set(S.flatMap(e => AIRE_LIM.filter(([k]) => e[k] && e[k].validos < 75).map(([k, t]) => `${t} de ${e.n}, ${Math.round(e[k].validos)}&nbsp;%`)))];
+  const dias = (k, t) => S.some(e => e[k]) ? `<li><span>${t}</span><b>${S.filter(e => e[k]).map(e => `${esc(e.n)}, ${e[k].dias}`).join(" · ")}</b></li>` : "";
+  return `<div data-f="x" class="tile cf" style="--i:${i}"><div class="k">El aire en lo que va de año<em>hasta el ${diaFecha(A.hasta)} de ${A.hasta.slice(0, 4)} · Junta</em></div>
+    <table class="am-t"><tr><th>Media, µg/m³</th>${S.map(e => `<th>${esc(e.n)}</th>`).join("")}<th>Límite</th><th>En 2030</th><th>OMS</th></tr>
+      ${AIRE_LIM.map(([k, t, l, f, o]) => `<tr data-am="${k}"><td>${t}</td>${S.map(e => cel(e, k, o)).join("")}<td>${l}</td><td>${f}</td><td>${o}</td></tr>`).join("")}</table>
+    <ul class="cf-l" style="margin-top:8px">${dias("pm10", "Días con PM10 sobre 50<small> · máximo legal, 35</small>")}${dias("o3", "Días con ozono sobre 120<small> · objetivo, 25</small>")}</ul>
+    <p class="nota">En rojo, por encima de la guía de la OMS. Sin descontar el polvo del Sáhara.${flojas.length ? ` * Con pocos datos válidos: ${flojas.join("; ")}.` : ""}</p>
+    ${qrPie(A.url, "Informe mensual, <b>Junta de Andalucía</b>", 56)}</div>`;
+}
+/* los análisis del grifo que la tarjeta de Casa no enseña: código del SINAC, nombre, valor y tipo del Real Decreto 3/2023 (como AGUA_P) */
+const AGUA_MAS = [["047", "Conductividad", 2500, "ref"], ["031", "Uranio", 30, "max"], ["022", "Fluoruro", 1.5, "max"], ["029", "Plomo", 5, "max"], ["037", "Trihalometanos", 100, "max"],
+  ["027", "Nitritos", .5, "max"], ["002", "Enterococos", 0, "max"], ["038", "Coliformes", 0, "ref"], ["054", "Turbidez", 4, "ref"]];
+function tarjetaGrifoMas(i) {
+  const A = aguaDatos(), P = A && A.parametros || {}, L = AGUA_MAS.filter(([c]) => P[c] && !isNaN(parseFloat(String(P[c].v).replace(",", "."))));
+  if (!L.length) return "";
+  const num = v => coma(v, Number.isInteger(v) ? 0 : 1);
+  return `<div data-f="agua" class="tile cf" style="--i:${i}"><div class="k">Más análisis del agua del grifo<em>${esc(A.municipio || "")} · SINAC · límites, RD 3/2023</em></div>
+    <div class="am-g">${L.map(([c, n, lim, tipo]) => { const v = parseFloat(String(P[c].v).replace(",", ".")); return `<div${v > lim ? ' class="pasa"' : ""} data-am="${c}"><span>${n}<em>${tipo === "max" ? "máx." : "ref."} ${lim >= 1000 ? miles(lim) : num(lim)}</em></span><b class="num">${v >= 1000 ? miles(v) : num(v)}<small> ${esc(unidadAgua(P[c].u).replace(/ a 20 ?ºC/, ""))}</small></b></div>`; }).join("")}</div></div>`;
+}
+/* radón: municipios de la provincia de Almería en el apéndice B del DB HS 6 del Código Técnico (Real Decreto 732/2019, BOE-A-2019-18528): 20 en zona I y 23 en zona II; Adra no está */
+function tarjetaVigilancia(i) {
+  const X = E.extras || {}, V = X.vectores, PL = ((X.playas || {}).playas || []).filter(p => p.calificacion), F = [], pueblo = E.lugar && E.lugar.nombre || "";
+  if (/^Adra$/i.test(pueblo)) F.push(["radon", `Radón<small> · 43 municipios de la provincia sí están</small>`, "fuera de las zonas I y II"]);
+  if (V && V.nr && V.nr[pueblo]) { const otros = Object.entries(V.nr).filter(([n, r]) => r !== "Bajo" && n !== pueblo).map(([n, r]) => `${n}, ${r.toLowerCase()}`);
+    F.push(["nilo", `Virus del Nilo, riesgo de ${V.nrAnio}${otros.length ? `<small> · ${esc(otros.join("; "))}</small>` : ""}`, V.nr[pueblo].toLowerCase()]); }
+  if (PL.length) { const c = {}; for (const p of PL) c[p.calificacion] = (c[p.calificacion] || 0) + 1;
+    F.push(["bano", `Agua de baño<small> · ${PL.length} zonas, temporada ${X.playas.temporada}</small>`, Object.entries(c).map(([k, n]) => `${n} ${esc(k.toLowerCase())}${n > 1 ? "s" : ""}`).join(", ")]); }
+  if (!F.length) return "";
+  return `<div data-f="x" class="tile cf" style="--i:${i}"><div class="k">Radón, mosquitos y baño<em>${esc(pueblo)}</em></div>
+    <ul class="cf-l">${F.map(([k, t, b]) => `<li data-am="${k}"><span>${t}</span><b>${b}</b></li>`).join("")}</ul>
+    <p class="nota">Radón: apéndice B del DB HS 6 del Código Técnico (Real Decreto 732/2019).</p></div>`;
+}
+function pAmbiental() {
+  const col = L => { L = L.filter(Boolean); return L.length ? `<div class="col" style="grid-template-rows:${L.length > 1 ? "auto minmax(0,1fr)" : "1fr"}">${L.join("")}</div>` : ""; };
+  const C = [col([tarjetaMomo(1), tarjetaVigilancia(3)]), col([tarjetaAireAnual(2), tarjetaGrifoMas(4)])].filter(Boolean);
+  return `<div class="main" style="grid-template-columns:repeat(${C.length},minmax(0,1fr))">${C.join("")}</div>`;
+}
+
 /* ---------- 4.60 (lo pidió Isa el 24 dic 2026: «Haz; 7, 8, 9, 10»), «Patrimonio de Adra»: los bienes inmuebles del pueblo en el conjunto de datos
    abiertos del Instituto Andaluz del Patrimonio Histórico (CC BY): cada día uno, con sus primeras frases, y la lista de todos ---------- */
 const hayPatrimonio = () => ((E.patrimonio || {}).bienes || []).length > 0;
@@ -7516,7 +7594,7 @@ setInterval(() => { try { decirVersion(); } catch (e) {} }, 60e3);
 
 const PAGINAS = {dia: pDia, estrellas: pEstrellas, estelas: pEstelas, dia30: pDia30, aviso: pAviso, ahora: pAhora, semana: pSemana, inundaciones: pInundaciones, maremotos: pMaremotos, acuiferos: pAcuiferos, clima: pClima, aire: pAire, naturaleza: pNaturaleza, agua: pAgua, mar: pMar, cielo: pCielo, espacio: pEspacio, planeta: pPlaneta, casa: pCasa, consumo: pConsumo, suministros: pSuministros,
   alertas: pAlertas, productos: pProductos, hoy: pHoy, dragon: pDragon, noche: pNoche, resumen: pResumen, carretera: pCarretera, trenes: pTrenes, sismos: pSismos, mundo: pMundo, campo: pCampo, pescado: pPescado, noticias: pNoticias,
-  economia: pEconomia, dinero: pDinero, bolsillo: pBolsillo, fuera: pFuera, cifras: pCifras, detalle: pDetalle, patrimonio: pPatrimonio, empleo: pTrabajo, sas: pSasPagina, oposicion: pOposicion, planes: pPlanes, espectaculos: pEspectaculos, ayudas: pAyudas, cursos: pCursos};
+  economia: pEconomia, dinero: pDinero, bolsillo: pBolsillo, fuera: pFuera, cifras: pCifras, detalle: pDetalle, patrimonio: pPatrimonio, ambiental: pAmbiental, empleo: pTrabajo, sas: pSasPagina, oposicion: pOposicion, planes: pPlanes, espectaculos: pEspectaculos, ayudas: pAyudas, cursos: pCursos};
 /* ---------- 4.37 (lo pidió Isa el 8 nov 2026: «rediseña las pantallas para que su fondo sea adecuado respecto a la temática o situación»):
    detrás de cada pantalla, un dibujo propio y tenue de su tema (en el color de la pantalla) y, encima, la situación: el cielo con el tiempo
    de ahora de AEMET (sol o luna, nubes, lluvia, tormenta, niebla, calima, viento; en Ahora ya lo pinta su animación), un aviso (AEMET,
@@ -7764,6 +7842,11 @@ function capaTema(p) {
       + [0, 1, 2, 3, 4, 5].map(i => `<ellipse class="${i % 2 ? "m3" : "m4"}" cx="1250" cy="${920 - i * 30}" rx="96" ry="26"/>`).join("") + [0, 1, 2].map(i => `<ellipse class="${i % 2 ? "m4" : "m3"}" cx="1480" cy="${920 - i * 30}" rx="96" ry="26"/>`).join("")
       + flota(1250, 620, g(`<path stroke-width="16" d="M44,-62 a64,64 0 1 0 0,124 M-48,-14 h74 M-48,14 h66"/>`, 1.3, 1250, 620), 8, -14, 0)
       + flota(1570, 600, g(`<path stroke-width="14" d="M32,-40 c-12,-24 -62,-22 -62,8 c0,34 62,22 62,56 c0,30 -54,30 -66,4 M0,-80 v160"/>`, 1.1, 1570, 600), 9, -10, 0, 1.5),
+    // sanidad ambiental: el depósito de agua en su torre, la estación que mide el aire con su veleta, el grifo que gotea y el sol
+    ambiental: () => halo(1480, 330, 300) + monte(840, 150, 53, "m1") + suelo(960, "m3") + disco(1480, 330, 96, "m1")
+      + `<path class="m2" d="M250,520 h340 l-40,-90 h-260 z M250,520 h340 v150 h-340 z"/><path class="m4" d="M290,670 h34 v290 h-34 z M516,670 h34 v290 h-34 z"/><path d="M324,960 L516,670 M516,960 L324,670 M250,595 h340"/>`
+      + rect("m2", 1080, 700, 300, 260, 10) + rect("m4", 1216, 440, 22, 260, 4) + `<path d="M1110,760 h240 M1110,810 h240 M1110,860 h240"/>` + flota(1227, 430, `<path class="m4" d="M1150,424 h120 l34,-24 v60 l-34,-24 h-120 z"/>`, 10, 0, 5, 0)
+      + `<path class="m4" d="M760,760 h120 a40,40 0 0 1 40,40 v40 h-44 v-30 h-116 z"/>` + flota(898, 880, disco(898, 880, 14, "m1"), 4, 0, 34, .4),
     // patrimonio: la torre vigía en su cerro, el lienzo de muralla con sus almenas, la chimenea de la fundición y la bandera, que ondea
     patrimonio: () => halo(420, 400, 320) + monte(830, 190, 41, "m1") + suelo(960, "m3")
       + `<path class="m2" d="M150,960 C330,700 520,690 700,960 Z"/>` + torre(430, 760, 1.5) + flota(430, 330, g(`<path class="m4" d="M0,0 h86 l-22,22 l22,22 h-86 z"/><path d="M0,-6 v70"/>`, 1, 430, 330), 3.8, 6, 3, 0)

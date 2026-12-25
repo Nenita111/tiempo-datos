@@ -320,6 +320,10 @@ desde el 2 dic; la app usa entonces el geoportal oficial del Ministerio (geoport
 página, un producto cada vez) y guarda los precios de cada día 9 días para comparar con los de hace una semana. `revisar_fuentes.py`
 mira los dos. La Federación Española de Piragüismo (rfep.es) y CelesTrak cortan la conexión a la nube: «NO COMPROBABLE» (la tele, sí).
 
+**Sanidad ambiental (25 dic 2026, lo pidió Isa).** `sanidad_ambiental.py` (paso «sanidadAmbiental» de `diario.py`): de MoMo (ISCIII), las muertes de
+la provincia y las que atribuye al calor y al frío (un fichero de 730 MB que se lee sin guardarlo, una vez a la semana, unos 45 s); y del informe
+mensual de calidad del aire de la Junta, lo del año en El Ejido y Motril (solo el informe que aún no esté). Guarda en extras.json («sanidadAmbiental»).
+
 **Virus del Nilo occidental (15 dic 2026, lo pidió Isa).** `vectores.py` (paso «vectores» de `diario.py`): del programa de vigilancia y
 control de vectores de la Junta (página virus-nilo-occidental.html de la Consejería; robots.txt no la cierra), el nivel de riesgo de la
 comarca (tabla anual «NR AAAA», PDF), el último comunicado (áreas en alerta, casos humanos) y el último informe semanal de mosquitos (lo que

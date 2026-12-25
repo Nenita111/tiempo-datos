@@ -1,8 +1,8 @@
 {
-  "versionCode": 92,
-  "versionName": "4.61",
-  "sha256": "6bcff30b4f3f2f02a5065c15fc698664a8ec33656f18256d05146c1b98c3e3c6",
-  "bytes": 1725571,
-  "notas": "Aviso cuando el bote de El Gordo, La Primitiva o BonoLoto compensa",
+  "versionCode": 93,
+  "versionName": "4.62",
+  "sha256": "c7b3b58d4a6229b390a1a4328d89efb6d0bc38605dc5b270294e2b3cbab2d147",
+  "bytes": 1728903,
+  "notas": "Sanidad ambiental: muertes por calor y frío, el aire del año, más análisis del grifo, radón, mosquitos y baño",
   "apk": "app/Tiempo.apk"
 }

@@ -48,6 +48,8 @@ PASOS = [   # nombre, script, tiempo máximo (s); todos reciben extras.json
     ("espectaculos", "espectaculos.py", 300),
     # 15 dic 2026: el virus del Nilo occidental (niveles de riesgo de la comarca, áreas en alerta e informes de la Junta)
     ("vectores", "vectores.py", 180),
+    # 25 dic 2026: sanidad ambiental (MoMo del ISCIII, una vez a la semana: 730 MB leídos al vuelo; y el informe mensual del aire de la Junta)
+    ("sanidadAmbiental", "sanidad_ambiental.py", 600),
     # 15 nov 2026: el próximo puente (calendario laboral de la Junta); sus vuelos los busca la tarea una vez a la semana («toca».puente)
     ("puente", "puente.py", 120),
     # 4.56: la revisión de diciembre (del 1 dic al 10 ene): lo que la tele necesita del año que entra (la Luna, los festivos, los eclipses)
