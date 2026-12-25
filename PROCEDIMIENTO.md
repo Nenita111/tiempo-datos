@@ -342,3 +342,13 @@ de la página publicada, `SVS_LUNA`), los festivos (el calendario laboral de la 
 `ECLIPSES` de la página tenga alguno por venir)— y lo dice al móvil con los avisos de la tarea diaria: «todo listo» una vez, cuando están
 los tres; lo que falta, desde el 15 de diciembre (y otra vez el 28 y en enero si sigue faltando). Lo recuerda `estado_diario.json`
 («anual»); no toca extras.json. Fuera de esas fechas no pide nada.
+
+## Botes de lotería que compensan (25 dic 2026; chip y voz en la tele desde la 4.61)
+
+Solo los juegos de «toca».botes (`gordo`, `primitiva`, `bonoloto`). Por cada uno, una búsqueda con WebSearch limitada a loteriasyapuestas.es
+y selae.es: «nota de prensa <juego> <día y fecha de su último sorteo> bote próximo sorteo único acertante». La web de Loterías no se abre
+nunca (ni WebFetch, ni curl, ni navegador: su robots.txt lo cierra) y no se usan webs que copian sus datos. Se apunta la nota más reciente:
+- `python3 -I herramientas/botes.py extras.json --juego gordo --nota AAAA-MM-DD --bote 26700000 --enlace "<URL del PDF, tal cual>"`: --nota es el
+  día de la nota y --bote, lo que «podría ganar un único acertante» en el sorteo siguiente, en euros y sin puntos.
+- Si no sale ninguna nota de ese juego: `--juego gordo --buscado`. Una nota vieja no hace daño: el script no la enseña si ese sorteo ya pasó.
+`--umbrales` dice desde qué bote compensa cada juego. Nada se estima: sin la nota del último sorteo, no hay aviso.

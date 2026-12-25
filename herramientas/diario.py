@@ -24,7 +24,7 @@ deja lo que había). La revisión de fuentes deja su informe en revision.json (n
 """
 import datetime as dt, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # comun.py, al lado (con -I no se mira la carpeta del script)
-import comun, puente
+import botes, comun, puente
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASOS = [   # nombre, script, tiempo máximo (s); todos reciben extras.json
@@ -70,13 +70,15 @@ def correr(args, tiempo):
     return r.returncode, (lineas[-1] if lineas else "")
 
 
-def toca(x, hoy=None):
+def toca(x, hoy=None, memoria=None):
     """Lo que la tarea tiene que buscar hoy: los vuelos (4 búsquedas de Kiwi), si aún no se han buscado hoy; las búsquedas web, los
     lunes y los jueves; y, una vez a la semana, los vuelos del próximo puente («puente»: las fechas de ida y de vuelta para Kiwi)."""
     hoy = hoy or comun.hoy()
     t = {"vuelos": (x.get("vuelosBuscado") or "") < hoy.isoformat(), "web": hoy.weekday() in (0, 3)}
     p = puente.toca(x, hoy)
     if p: t["puente"] = p
+    b = botes.toca(memoria, hoy) if memoria is not None else []      # 25 dic 2026: las notas de prensa de SELAE que hay que buscar hoy
+    if b: t["botes"] = b
     return t
 
 
@@ -165,7 +167,7 @@ def main():
     res = {"bien": len(bien), "pasos": pasos, "sortea2": [{"enlace": c["enlace"], "pueblos": c["pueblos"], "texto": c["texto"][:400]} for c in s2["candidatos"]],
            "agenda_titulares": titulares.get("agenda", []), "sangre_titulares": titulares.get("colectas", []),
            "agenda": len(x.get("agenda") or []), "sangre": len((x.get("sangre") or {}).get("colectas") or []),
-           "sorteos": len(x.get("sorteos") or []), "cortes": len(x.get("cortes") or []), "toca": toca(x),
+           "sorteos": len(x.get("sorteos") or []), "cortes": len(x.get("cortes") or []), "toca": toca(x, memoria=comun.recuerdo(extras, {}, "botes") or {}),
            "subir": ["extras.json", comun.ESTADO]}          # lo que hay que subir si ha cambiado: los datos y lo que recuerdan los scripts
     if res["toca"]["vuelos"] or "puente" in res["toca"]:
         res["kiwi"] = KIWI

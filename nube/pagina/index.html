@@ -192,7 +192,7 @@ header{height:126px;flex:none;display:flex;justify-content:space-between;align-i
 .ok{background:rgba(111,216,180,.15);color:var(--ok)}
 .av1{background:#f5c518;color:#1b1600}.av2{background:#ff8c1a;color:#1d0c00}.av3{background:#e53935;color:#fff}
 .lluvia{background:#1e6fd9;color:#fff}.fuego{background:#ef8504;color:#1d0c00}.polvo{background:#c9a26b;color:#1d1200}
-.chip.llama{background:#d63a1c;color:#fff}.chip.temporal{background:#0b4f8a;color:#fff}.olas3 .tmp-t{color:var(--mal);font-style:normal}.olas3 .tmp strong{color:var(--mal)}.chip.uv{background:#8e44ad;color:#fff}.chip.polen{background:#c7a400;color:#1d1600}.chip.aire{color:#fff}.chip.nueva-v{background:var(--tile2);color:var(--tx)}
+.chip.llama{background:#d63a1c;color:#fff}.chip.temporal{background:#0b4f8a;color:#fff}.olas3 .tmp-t{color:var(--mal);font-style:normal}.olas3 .tmp strong{color:var(--mal)}.chip.uv{background:#8e44ad;color:#fff}.chip.polen{background:#c7a400;color:#1d1600}.chip.bote{background:#1d6b3c;color:#fff}.chip.aire{color:#fff}.chip.nueva-v{background:var(--tile2);color:var(--tx)}
 .con-ab .pm .cel{min-height:72px;padding:4px 14px}.con-ab .ab{margin-top:8px}
 .ab{font-size:20px;color:var(--tx2);font-weight:600;margin-top:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ab b{color:var(--ok)}.ab b.mal{color:var(--mal)}
 .main{flex:1;min-height:0;display:grid;gap:22px}
@@ -2512,6 +2512,7 @@ function chips() {
   const caidas = fuentesCaidas(actual);
   if (caidas.length) c.push(`<span class="chip viejo">${textoCaidas(caidas)}</span>`);
   for (const x of [chipGeomag(), chipISS(), chipFestivo(), chipRegata(), chipBolsa(), chipCielo(), chipSequia()]) if (x) c.push(x);
+  const bt = chipBote(); if (bt) c.splice(1, 0, bt);   // 4.61: detrás del primero (los avisos de AEMET); pocas veces al año
   // 4.47: el maremoto, delante de todo si hay alerta o aviso; si es «sin riesgo», detrás de los avisos de AEMET
   const ts = chipTsunami(); if (ts) { if (/av[13]/.test(ts)) c.unshift(ts); else c.splice(1, 0, ts); }
   // 4.56: el de la versión nueva sale siempre (con tres avisos por delante se quedaba fuera)
@@ -5526,6 +5527,22 @@ function colectasSangre() {
     .sort((a, b) => a.fecha.localeCompare(b.fecha) || (b.oficial ? 1 : 0) - (a.oficial ? 1 : 0))
     .filter(c => !vistas.has(c.fecha) && vistas.add(c.fecha));
 }
+/* 4.61 (25 dic 2026, lo pidió Isa: «añade alerta a TV para cuando se cumplan las condiciones»): el bote de una lotería del Estado que compensa
+   (extras.botes, de tiempo-datos/herramientas/botes.py: el de la nota de prensa oficial, frente a su umbral), hasta las 20:00 del día del sorteo */
+const JUEGO_BOTE = {gordo: "El Gordo de la Primitiva", primitiva: "La Primitiva", bonoloto: "BonoLoto"}, CLAVE_BOTES = "tiempo.botesDichos";
+function botesQueCompensan() {
+  const B = (E && E.extras || {}).botes || {}, ahora = Date.now();
+  return Object.keys(JUEGO_BOTE).filter(j => B[j] && B[j].compensa && B[j].bote >= B[j].umbral && ahora < new Date(B[j].sorteo + "T20:00").getTime()).map(j => ({j, ...B[j]}));
+}
+const millonesBote = n => String(Math.floor(n / 1e5) / 10).replace(".", ",");
+function chipBote() {
+  const b = botesQueCompensan()[0];
+  return b ? `<span class="chip bote">Bote que compensa: ${JUEGO_BOTE[b.j]}, ${millonesBote(b.bote)} M€, ${diaFecha(b.sorteo)}</span>` : "";
+}
+function decirBotes() {
+  const h = new Date().getHours(); if (h < 8 || h >= 23) return;
+  decirNuevos(CLAVE_BOTES, 30, botesQueCompensan(), b => b.j + "|" + b.sorteo, N => N.map(b => `El bote de ${JUEGO_BOTE[b.j]} compensa sobre el papel: ${millonesBote(b.bote)} millones de euros, en el sorteo del ${DIAS[new Date(b.sorteo + "T12:00").getDay()]}.`).join(" ") + " Aun así, lo normal es no ganar.");
+}
 function chipSangre() {
   const c = colectasSangre()[0];
   if (!c || diasHasta(c.fecha) > 1) return "";
@@ -8394,7 +8411,7 @@ window.app = {
     // un aviso naranja o rojo nuevo salta a la vista enseguida (si no se está usando el mando)
     const nuevos = avisosFuertes().map(a => a.nivel + "|" + a.fenomeno + "|" + a.desde).filter(k => !avisosVistos.has(k));
     nuevos.forEach(k => avisosVistos.add(k));
-    decirAvisos(); decirTsunami(); try { decirSas(); decirBolsa(); } catch (e) {}
+    decirAvisos(); decirTsunami(); try { decirSas(); decirBolsa(); decirBotes(); } catch (e) {}
     try { guardarPvpc(); } catch (e) {}
     if (nuevos.length && rotando()) { actual = "aviso"; paginaDesde = Date.now(); pintar(); return; }
     /* con la pantalla rotando sola, lo que llega se pinta al cambiar de pantalla (como mucho 15 s después) y no con cada dato:
