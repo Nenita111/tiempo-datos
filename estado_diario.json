@@ -218,6 +218,20 @@
   "950107",
   "950394"
  ],
+ "botes": {
+  "bonoloto": {
+   "bote": 1100000,
+   "buscado": "2026-12-25"
+  },
+  "gordo": {
+   "bote": 25000000,
+   "buscado": "2026-12-25"
+  },
+  "primitiva": {
+   "bote": 24000000,
+   "buscado": "2026-12-25"
+  }
+ },
  "estafasVistas": [
   "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
   "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
