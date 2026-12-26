@@ -22,7 +22,7 @@ agenda y colectas, los lunes y los jueves (los candidatos de sortea2 y de los ti
 puente (puente.py), una vez a la semana, con las fechas de ida y de vuelta ya escritas para Kiwi. Sale con código 0 aunque falle un paso (lo dice el resumen; un paso que falla
 deja lo que había). La revisión de fuentes deja su informe en revision.json (no se sube: está en .gitignore).
 """
-import datetime as dt, json, os, re, subprocess, sys
+import datetime as dt, json, os, re, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # comun.py, al lado (con -I no se mira la carpeta del script)
 import botes, comun, puente
 
@@ -133,13 +133,18 @@ def main():
     if cache:                                    # cada script apunta ahí las preguntas que no estaban en la caché
         faltan = os.environ["JEV_FALTAN"] = cache + ".faltan"
         open(faltan, "w").close()
+    lentos = {}                                  # pasos de 60 s o más (para ajustar sus tiempos máximos)
     for nombre, script, tiempo in PASOS:
         s, *opc = script.split()
+        t0 = time.time()
         cod, ultima = correr([os.path.join(RAIZ, "herramientas", s), extras, *opc], tiempo)
         if nombre == "titulares" and cod == 0:
             try: titulares = json.loads(ultima); ultima = json.dumps({k: v for k, v in titulares.items() if k not in ("agenda", "colectas")}, ensure_ascii=False)
             except ValueError: pass
         ultima = ultima[:240]; codigos[nombre] = cod
+        seg = round(time.time() - t0)
+        print(f"[diario] {nombre}: {seg} s", file=sys.stderr, flush=True)
+        if seg >= 60: lentos[nombre] = seg
         if cod == 0 and not AVISA.search(ultima): bien.append(nombre); continue      # 3.9: lo que fue bien no se cuenta (menos tokens)
         pasos[nombre] = ("ok" if cod == 0 else f"código {cod}" if cod is not None else "fallo") + (f": {ultima}" if ultima else "")
     # sorteos de la zona en sortea2.com, ya filtrados (con Jev, si lo hay): Claude solo mira estos
@@ -166,7 +171,7 @@ def main():
         except subprocess.TimeoutExpired:
             pasos[nombre] = "no acabó en 600 s"; codigos[nombre] = None
     x = comun.leer(extras)
-    res = {"bien": len(bien), "pasos": pasos, "sortea2": [{"enlace": c["enlace"], "pueblos": c["pueblos"], "texto": c["texto"][:400]} for c in s2["candidatos"]],
+    res = {"bien": len(bien), "pasos": pasos, **({"lentos": lentos} if lentos else {}), "sortea2": [{"enlace": c["enlace"], "pueblos": c["pueblos"], "texto": c["texto"][:400]} for c in s2["candidatos"]],
            "agenda_titulares": titulares.get("agenda", []), "sangre_titulares": titulares.get("colectas", []),
            "agenda": len(x.get("agenda") or []), "sangre": len((x.get("sangre") or {}).get("colectas") or []),
            "sorteos": len(x.get("sorteos") or []), "cortes": len(x.get("cortes") or []), "toca": toca(x, memoria=comun.recuerdo(extras, {}, "botes") or {}),
