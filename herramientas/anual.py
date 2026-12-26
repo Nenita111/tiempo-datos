@@ -8,7 +8,8 @@ Al móvil de Isa (comun.apuntar_aviso): «todo listo» una vez, cuando están lo
 cosa (y otra el 28 si sigue faltando). Lo recuerda estado_diario.json («anual»). No toca extras.json.
 
     python3 herramientas/anual.py extras.json"""
-import argparse, datetime as dt, re
+import argparse, datetime as dt, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comun, sas
 
 AVISAR, REPETIR, HASTA_ENERO = 15, 28, 10      # lo que falta se avisa desde el 15 dic y otra vez el 28; se mira hasta el 10 de enero

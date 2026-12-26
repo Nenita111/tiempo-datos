@@ -1,4 +1,11 @@
 {
+ "anual": {
+  "anio": 2027,
+  "listo": true
+ },
+ "avisos": [
+  "✅ Revisión de fin de año: la tele ya tiene lo de 2027. La foto de la Luna de 2027: la NASA ya tiene su página; la app lleva la de reserva. Los festivos de 2027: la Junta ya ha publicado su calendario laboral (14 festivos). Los eclipses: el próximo de la tabla de la app, el 2 de agosto de 2027."
+ ],
  "ayudasCerradas": [
   "867637",
   "867861",
@@ -225,7 +232,7 @@
   },
   "gordo": {
    "bote": 25000000,
-   "buscado": "2026-12-25"
+   "buscado": "2026-12-26"
   },
   "primitiva": {
    "bote": 24000000,
@@ -256,26 +263,32 @@
   "cine": {
    "desde": "2026-12-22"
   },
+  "fuente bolsaSas": {
+   "desde": "2026-12-26"
+  },
   "fuente boya": {
    "desde": "2026-12-25"
   },
   "fuente efemerides": {
    "desde": "2026-12-25"
   },
-  "fuente gasolina": {
-   "desde": "2026-12-25"
+  "fuente farmacias": {
+   "desde": "2026-12-26"
   },
   "fuente mareas": {
-   "desde": "2026-12-24"
-  },
-  "fuente oleaje": {
    "desde": "2026-12-24"
   },
   "fuente sae": {
    "desde": "2026-12-25"
   },
+  "fuente sangre": {
+   "desde": "2026-12-26"
+  },
   "playas": {
    "desde": "2026-12-25"
+  },
+  "respiratorias": {
+   "desde": "2026-12-26"
   }
  },
  "fechasEjido": {
@@ -620,6 +633,10 @@
    [
     "2026-12-25",
     33
+   ],
+   [
+    "2026-12-26",
+    30
    ]
   ],
   "GRX": [
@@ -702,6 +719,10 @@
    [
     "2026-12-25",
     52
+   ],
+   [
+    "2026-12-26",
+    51
    ]
   ],
   "LEI": [
@@ -784,6 +805,10 @@
    [
     "2026-12-25",
     59
+   ],
+   [
+    "2026-12-26",
+    64
    ]
   ],
   "RMU": [
@@ -865,6 +890,10 @@
    ],
    [
     "2026-12-25",
+    52
+   ],
+   [
+    "2026-12-26",
     52
    ]
   ]
