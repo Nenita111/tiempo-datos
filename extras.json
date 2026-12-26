@@ -312,7 +312,7 @@
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
  "sorteosBuscado": "2026-12-25",
- "actualizado": "2026-12-25T21:49+01:00",
+ "actualizado": "2026-12-26T06:16+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -789,19 +789,15 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-25",
-  "nombre": "Olla de trigo",
+  "fecha": "2026-12-26",
+  "nombre": "Ensalada de aguacate y mandarina",
   "tiempo": {
-   "temperature": "cool",
+   "temperature": "mild",
    "rain": "dry",
    "wind": "light wind",
-   "sky": "Poco nuboso"
+   "sky": "Despejado"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-19",
-    "nombre": "Lentejas con verduras"
-   },
    {
     "fecha": "2026-12-20",
     "nombre": "Caldo de pimentón"
@@ -825,11 +821,15 @@
    {
     "fecha": "2026-12-25",
     "nombre": "Olla de trigo"
+   },
+   {
+    "fecha": "2026-12-26",
+    "nombre": "Ensalada de aguacate y mandarina"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "etiquetas": {
    "https://www.juntadeandalucia.es/boja/2026/245/20": {
     "tipo": "convocatoria",
@@ -922,6 +922,10 @@
  },
  "etiquetas": {
   "alim": {
+   "https://www.aesan.gob.es/alertas/2026_97_amp": {
+    "alergeno": "ninguno",
+    "producto": "preparados"
+   },
    "https://www.aesan.gob.es/alertas/2026_97": {
     "alergeno": "ninguno",
     "producto": "preparados"
@@ -937,10 +941,6 @@
    "https://www.aesan.gob.es/alertas/2026_95": {
     "alergeno": "ninguno",
     "producto": "preparados"
-   },
-   "https://www.aesan.gob.es/alertas/2026_91": {
-    "alergeno": "ninguno",
-    "producto": "carne"
    },
    "https://www.aesan.gob.es/alertas/2026_89": {
     "alergeno": "mostaza",
@@ -1006,46 +1006,6 @@
    }
   },
   "ofertas": {
-   "702901": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Jefatura Técnica",
-    "entidad": "Agencia de Emergencias de Andalucía",
-    "hasta": "2027-01-11",
-    "nivel": "grado",
-    "experiencia": 0.03,
-    "colectivo": "general"
-   },
-   "702700": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnica/o en Técnicas de Examen por Imagen",
-    "entidad": "Instituto Andaluz del Patrimonio Histórico",
-    "hasta": "2027-01-13",
-    "nivel": "grado",
-    "experiencia": 0.94,
-    "colectivo": "general"
-   },
-   "702898": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico/a de Gestión",
-    "entidad": "Agencia de Emergencias de Andalucía",
-    "hasta": "2027-01-11",
-    "nivel": "grado",
-    "experiencia": 0.03,
-    "colectivo": "general"
-   },
-   "702679": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnica/o Media/o en Gestión de Presupuestos",
-    "entidad": "Instituto Andaluz del Patrimonio Histórico",
-    "hasta": "2027-01-13",
-    "nivel": "grado",
-    "experiencia": 0.93,
-    "colectivo": "general"
-   },
    "702895": {
     "zona": false,
     "zv": 4,
@@ -1126,6 +1086,46 @@
     "experiencia": 0.94,
     "colectivo": "general"
    },
+   "702901": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Jefatura Técnica",
+    "entidad": "Agencia de Emergencias de Andalucía",
+    "hasta": "2027-01-11",
+    "nivel": "grado",
+    "experiencia": 0.03,
+    "colectivo": "general"
+   },
+   "702700": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnica/o en Técnicas de Examen por Imagen",
+    "entidad": "Instituto Andaluz del Patrimonio Histórico",
+    "hasta": "2027-01-13",
+    "nivel": "grado",
+    "experiencia": 0.94,
+    "colectivo": "general"
+   },
+   "702898": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a de Gestión",
+    "entidad": "Agencia de Emergencias de Andalucía",
+    "hasta": "2027-01-11",
+    "nivel": "grado",
+    "experiencia": 0.03,
+    "colectivo": "general"
+   },
+   "702679": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnica/o Media/o en Gestión de Presupuestos",
+    "entidad": "Instituto Andaluz del Patrimonio Histórico",
+    "hasta": "2027-01-13",
+    "nivel": "grado",
+    "experiencia": 0.93,
+    "colectivo": "general"
+   },
    "702385": {
     "zona": false,
     "zv": 4,
@@ -1164,36 +1164,6 @@
     "hasta": "2027-01-07",
     "nivel": "grado",
     "experiencia": 0.36,
-    "colectivo": "general"
-   },
-   "700966": {
-    "zona": true,
-    "zv": 4,
-    "puesto": "Técnico Superior de Edificios de la Dirección Provincial de Almería en AVRA",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2027-01-07",
-    "nivel": "master",
-    "experiencia": 0.08,
-    "colectivo": "general"
-   },
-   "701017": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico Medio de Renovación Urbana de la Dirección Provincial de Sevilla en AVRA",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2027-01-07",
-    "nivel": "grado",
-    "experiencia": 0.06,
-    "colectivo": "general"
-   },
-   "701014": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico Medio de Renovación Urbana de la Dirección Provincial de Córdoba en AVRA",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2027-01-07",
-    "nivel": "grado",
-    "experiencia": 0.06,
     "colectivo": "general"
    },
    "701011": {
@@ -1236,6 +1206,36 @@
     "experiencia": 0.08,
     "colectivo": "general"
    },
+   "700966": {
+    "zona": true,
+    "zv": 4,
+    "puesto": "Técnico Superior de Edificios de la Dirección Provincial de Almería en AVRA",
+    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
+    "hasta": "2027-01-07",
+    "nivel": "master",
+    "experiencia": 0.08,
+    "colectivo": "general"
+   },
+   "701017": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico Medio de Renovación Urbana de la Dirección Provincial de Sevilla en AVRA",
+    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.06,
+    "colectivo": "general"
+   },
+   "701014": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico Medio de Renovación Urbana de la Dirección Provincial de Córdoba en AVRA",
+    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.06,
+    "colectivo": "general"
+   },
    "701878": {
     "zona": false,
     "zv": 4,
@@ -1244,16 +1244,6 @@
     "hasta": "2026-12-31",
     "nivel": "eso",
     "experiencia": 0.44,
-    "colectivo": "general"
-   },
-   "701137": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Director/a de la Plataforma de Medicina Computacional - 2492",
-    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2027-01-31",
-    "nivel": "grado",
-    "experiencia": 0.98,
     "colectivo": "general"
    },
    "701197": {
@@ -1266,14 +1256,14 @@
     "experiencia": 0.95,
     "colectivo": "general"
    },
-   "700561": {
+   "701137": {
     "zona": false,
     "zv": 4,
-    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
+    "puesto": "Director/a de la Plataforma de Medicina Computacional - 2492",
     "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2027-01-07",
+    "hasta": "2027-01-31",
     "nivel": "grado",
-    "experiencia": 0.95,
+    "experiencia": 0.98,
     "colectivo": "general"
    },
    "700474": {
@@ -1294,6 +1284,16 @@
     "hasta": "2026-12-28",
     "nivel": "grado",
     "experiencia": 0.06,
+    "colectivo": "general"
+   },
+   "700561": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.95,
     "colectivo": "general"
    },
    "698713": {
@@ -1362,10 +1362,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-25"
+  "fecha": "2026-12-26"
  },
  "fap": {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "novedades": [],
   "juzgados": {
    "ac20b9b6a629": {
@@ -5713,7 +5713,7 @@
     ]
    }
   ],
-  "dias": 379,
+  "dias": 378,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
