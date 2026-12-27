@@ -3,9 +3,6 @@
   "anio": 2027,
   "listo": true
  },
- "avisos": [
-  "✅ Revisión de fin de año: la tele ya tiene lo de 2027. La foto de la Luna de 2027: la NASA ya tiene su página; la app lleva la de reserva. Los festivos de 2027: la Junta ya ha publicado su calendario laboral (14 festivos). Los eclipses: el próximo de la tabla de la app, el 2 de agosto de 2027."
- ],
  "ayudasCerradas": [
   "867637",
   "867861",
@@ -232,7 +229,7 @@
   },
   "gordo": {
    "bote": 25000000,
-   "buscado": "2026-12-26"
+   "buscado": "2026-12-27"
   },
   "primitiva": {
    "bote": 24000000,
@@ -257,38 +254,20 @@
   "vale": "2026-11-23"
  },
  "fallos": {
-  "anual": {
-   "desde": "2026-12-23"
-  },
   "cine": {
    "desde": "2026-12-22"
   },
-  "fuente bolsaSas": {
-   "desde": "2026-12-26"
-  },
   "fuente boya": {
-   "desde": "2026-12-25"
-  },
-  "fuente efemerides": {
    "desde": "2026-12-25"
   },
   "fuente farmacias": {
    "desde": "2026-12-26"
   },
-  "fuente mareas": {
-   "desde": "2026-12-24"
+  "fuente paro": {
+   "desde": "2026-12-27"
   },
   "fuente sae": {
    "desde": "2026-12-25"
-  },
-  "fuente sangre": {
-   "desde": "2026-12-26"
-  },
-  "playas": {
-   "desde": "2026-12-25"
-  },
-  "respiratorias": {
-   "desde": "2026-12-26"
   }
  },
  "fechasEjido": {
@@ -298,9 +277,7 @@
   "https://cultura.elejido.es/?ai1ec_event=israel-fernandez-de-oro-y-marfil-sabado-23-de-enero-auditorio-2030-h": "2027-01-23",
   "https://cultura.elejido.es/?ai1ec_event=medina-azahara-el-musical-viernes-12-de-marzo-auditorio-2030-h": "2027-03-12",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-concierto-navidad-de-la-osm-plaza-parroco-jose-jimenez-miercoles-30-de-diciembre-20-h": "2026-12-30",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-banda-sinfonica-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1200-h": "2026-12-26",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-d-t-trumpet-jazz-swing-clasicos-y-villancicos-martes-29-de-diciembre-1900-h": "2026-12-29",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-rondalla-de-el-ejido-concierto-de-navidad-sabado-26-de-diciembre-1700-h": "2026-12-26",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-cabalgata-de-reyes-2027": "2027-01-05",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03"
@@ -637,6 +614,10 @@
    [
     "2026-12-26",
     30
+   ],
+   [
+    "2026-12-27",
+    30
    ]
   ],
   "GRX": [
@@ -722,6 +703,10 @@
    ],
    [
     "2026-12-26",
+    51
+   ],
+   [
+    "2026-12-27",
     51
    ]
   ],
@@ -809,6 +794,10 @@
    [
     "2026-12-26",
     64
+   ],
+   [
+    "2026-12-27",
+    64
    ]
   ],
   "RMU": [
@@ -895,6 +884,10 @@
    [
     "2026-12-26",
     52
+   ],
+   [
+    "2026-12-27",
+    56
    ]
   ]
  }
