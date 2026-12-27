@@ -580,6 +580,7 @@ i.eds{display:inline-block;font-style:normal;font-size:20px;font-weight:800;colo
 .pto{position:absolute;transform:translate(-11px,-50%);display:flex;align-items:center;gap:7px;pointer-events:none;z-index:3}.pto.izq{flex-direction:row-reverse;transform:translate(calc(-100% + 11px),-50%)}
 .pto i{flex:none;width:22px;height:22px;border-radius:50%;border:4px solid #fff;box-shadow:0 0 0 2px rgba(0,0,0,.7)}.pto.pueblo i{background:#f08a24}.pto.nav i{background:#ff2d55}
 .pto span{font-size:20px;font-weight:800;color:#fff;white-space:nowrap;background:rgba(9,14,24,.72);padding:2px 9px;border-radius:8px}
+html[data-estrecha] .calor-m .pto span{white-space:normal;max-width:152px;line-height:1.1;text-align:left;transform:translateY(-22%)}
 .mar-z{fill:rgba(160,225,255,.8);stroke:#ff2d2d;stroke-width:1.3}.orto-z{position:absolute;right:12px;top:12px;background:#0c1826;width:44%;border:3px solid #ffd23f;border-radius:12px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.5)}.orto .inund-r{position:absolute}.mar-pe{position:absolute;width:16px;height:16px;border-radius:50%;background:#2ecc71;border:3px solid #fff;transform:translate(-50%,-50%);box-shadow:0 0 0 1px #000}
 .leyenda-m i.mz{background:rgba(190,232,255,.9);border:2px solid #ff2d2d;border-radius:3px}.leyenda-m i.pe{background:#2ecc71;border:2px solid #fff;box-shadow:0 0 0 1px #000}.leyenda-m i.am{background:rgba(229,57,53,.45);border:2px solid #e53935;border-radius:3px}
 .mare-niv{list-style:none;display:grid;gap:6px}.mare-niv li{display:flex;gap:12px;align-items:baseline;font-size:20px;color:var(--tx2)}.mare-niv b{flex:0 0 130px;padding:3px 10px;border-radius:8px;font-size:20px;text-align:center;color:#111}
@@ -5274,7 +5275,7 @@ function puntoMapa(lon, lat, c, texto, cls) {
   return `<div class="pto ${cls}${x > 72 ? " izq" : ""}" style="left:${x.toFixed(2)}%;top:${pcY(lat, c)}%"><i></i>${texto ? `<span>${esc(texto)}</span>` : ""}</div>`;
 }
 const puntoPueblo = c => E.lugar ? puntoMapa(E.lugar.lon, E.lugar.lat, c, E.lugar.nombre, "pueblo") : "";
-const puntoZoom = c => E.lugar && E.lugar.ine === PUNTO_ZOOM.ine ? puntoMapa(PUNTO_ZOOM.lon, PUNTO_ZOOM.lat, c, "", "nav") : "";
+const puntoZoom = (c, texto = "") => E.lugar && E.lugar.ine === PUNTO_ZOOM.ine ? puntoMapa(PUNTO_ZOOM.lon, PUNTO_ZOOM.lat, c, texto, "nav") : "";
 const pcX = (lon, c) => ((lon - c[0]) / (c[2] - c[0]) * 100).toFixed(2), pcY = (lat, c) => ((c[3] - lat) / (c[3] - c[1]) * 100).toFixed(2);
 /* el marco del mapa: la ortofoto (si está; si no, el fondo oscuro con la forma de la caja [c]) y lo de encima, en % de la caja de la ortofoto */
 function mapaOrto(c, dentro, alto) {
@@ -5301,6 +5302,7 @@ function tarjetaCalor(i) {
   const capas = cb => P.map((p, k) => `<div class="cal-l" id="calor${k}"${k ? ' style="opacity:0"' : ""}><img src="${esc(p.url)}" alt="" style="${enCaja(C.caja, cb)}">
       ${p.caliente ? `<div class="cal-mx" style="left:${pcX(p.caliente.lon, cb)}%;top:${pcY(p.caliente.lat, cb)}%"><i></i><span>${coma(p.caliente.t, 1)}°</span></div>` : ""}</div>`).join("")
     + svgOrto((C.contornos || []).map(a => `<path d="${trazado([a], cb)}" class="cal-c" vector-effect="non-scaling-stroke"/>`).join(""))
+    + puntoZoom(cb, "Paseo de los Navegantes")   // 27 dic 2026 (lo pidió Isa)
     + `<div class="tag" id="calorTag">${NOMBRE_PASADA[P[0].tipo]} · ${cuandoLandsat(P[0])}</div>`;
   const escala = `<div class="cal-esc"><span id="calMin">${P[0].min}°</span><i style="background:linear-gradient(90deg,${TURBO})"></i><span id="calMax">${P[0].max}°</span>
     <em>temperatura de la superficie · <i class="cc"></i>lo construido · <i class="cx"></i>lo más caliente</em></div>`;
