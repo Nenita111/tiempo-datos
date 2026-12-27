@@ -1,8 +1,8 @@
 {
-  "versionCode": 94,
-  "versionName": "4.63",
-  "sha256": "a519b04c8208e9d1e7b1a1f7f8bb1a3f9d463f623bbcce6c94e317a3318c19bf",
-  "bytes": 1728963,
-  "notas": "En las islas de calor, el punto del Paseo de los Navegantes",
+  "versionCode": 95,
+  "versionName": "4.64",
+  "sha256": "a984c5cb42f6831ef06715c2d7d03d0dc154566b8ce52277752d4024023e564b",
+  "bytes": 1742443,
+  "notas": "Fuentes de reserva: si AEMET, el IGN, el Banco de España o una boya fallan, la segunda fuente oficial, y la tarjeta lo dice",
   "apk": "app/Tiempo.apk"
 }

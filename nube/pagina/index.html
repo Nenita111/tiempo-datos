@@ -2312,6 +2312,8 @@ function momentoFuente(claves) {
   }
   return null;
 }
+/* 4.64: la segunda fuente de la que ha llegado algo de una tarjeta (si la habitual ha fallado); null, lo normal */
+const reservaDe = claves => String(claves).split(" ").map(k => ((E.fuentes || {})[k] || {}).reserva).find(Boolean) || null;
 function ponerActualizado(raiz) {
   for (const t of raiz.querySelectorAll(".tile[data-f]")) {
     if (t.dataset.f === "fija") { t.insertAdjacentHTML("beforeend", `<span class="act">Lista de cada mes · receta de cada día</span>`); continue; }
@@ -2320,8 +2322,8 @@ function ponerActualizado(raiz) {
     if (t.dataset.f === "calculo") { t.insertAdjacentHTML("beforeend", `<span class="act">Cálculo propio para ${esc(E.lugar.nombre)}</span>`); continue; }   // 4.56: el cielo de esta noche no se baja
     const ms = momentoFuente(t.dataset.f);
     if (!ms) continue;
-    const d = new Date(ms);
-    t.insertAdjacentHTML("beforeend", `<span class="act">Act. ${dosd(d.getDate())}/${dosd(d.getMonth() + 1)} ${d.getHours()}:${dosd(d.getMinutes())}</span>`);
+    const d = new Date(ms), rv = reservaDe(t.dataset.f);
+    t.insertAdjacentHTML("beforeend", `<span class="act"${rv ? " data-reserva" : ""}>${rv ? `De reserva: ${esc(rv)} · ` : ""}Act. ${dosd(d.getDate())}/${dosd(d.getMonth() + 1)} ${d.getHours()}:${dosd(d.getMinutes())}</span>`);
   }
 }
 
@@ -2914,7 +2916,7 @@ function tarjetaNautica() {
 /* calidad oficial del agua de baño de las playas más cercanas (Ministerio de Sanidad → Agencia Europea de Medio Ambiente) */
 function lineaAguaBano(AB) {
   if (!enBano()) return "";
-  const cerca = AB.filter(a => a.km <= 6 && a.calidad);
+  const cerca = AB.filter(a => (a.km == null || a.km <= 6) && a.calidad);
   if (!cerca.length) return "";
   const grupos = {};
   cerca.forEach(a => (grupos[a.calidad] = grupos[a.calidad] || []).push(a.nombre));

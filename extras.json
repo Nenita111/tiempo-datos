@@ -313,7 +313,7 @@
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
  "sorteosBuscado": "2026-12-25",
- "actualizado": "2026-12-27T06:32+01:00",
+ "actualizado": "2026-12-27T12:37+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -6190,44 +6190,81 @@
  "cine": {
   "cine": "Ocine Copo",
   "sitio": "El Ejido",
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-27",
   "peliculas": [
    {
-    "titulo": "Vengadores: Doomsday",
+    "titulo": "Jumanji: Mundo abierto",
     "horas": [
-     "15:50",
-     "17:00",
-     "18:00"
+     "12:10",
+     "16:15",
+     "17:30",
+     "18:45",
+     "20:00",
+     "21:15",
+     "22:30"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Dune: Parte tres",
     "horas": [
+     "11:45",
      "16:00",
-     "17:00"
+     "17:45",
+     "19:15",
+     "20:45"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
+    "horas": [
+     "11:45",
+     "22:15"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Vengadores: Doomsday",
+    "horas": [
+     "12:00",
+     "15:45",
+     "17:15",
+     "18:30",
+     "19:00",
+     "20:15",
+     "21:30",
+     "22:15"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Hechizo: Bienvenidos a Hexe",
     "horas": [
-     "16:00",
-     "18:15"
+     "12:10",
+     "16:15"
     ],
     "version": "Versión doblada"
    },
    {
-    "titulo": "Desposados",
+    "titulo": "Ahora los suegros son ellos",
     "horas": [
-     "16:00"
+     "12:10"
     ],
     "version": "Versión doblada"
    },
    {
     "titulo": "Charlie, el Superperro",
     "horas": [
-     "17:00"
+     "12:15",
+     "16:00"
+    ],
+    "version": "Versión doblada"
+   },
+   {
+    "titulo": "Desposados",
+    "horas": [
+     "15:45"
     ],
     "version": "Versión doblada"
    }
