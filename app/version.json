@@ -1,8 +1,8 @@
 {
-  "versionCode": 93,
-  "versionName": "4.62",
-  "sha256": "c7b3b58d4a6229b390a1a4328d89efb6d0bc38605dc5b270294e2b3cbab2d147",
-  "bytes": 1728903,
-  "notas": "Sanidad ambiental: muertes por calor y frío, el aire del año, más análisis del grifo, radón, mosquitos y baño",
+  "versionCode": 94,
+  "versionName": "4.63",
+  "sha256": "a519b04c8208e9d1e7b1a1f7f8bb1a3f9d463f623bbcce6c94e317a3318c19bf",
+  "bytes": 1728963,
+  "notas": "En las islas de calor, el punto del Paseo de los Navegantes",
   "apk": "app/Tiempo.apk"
 }
