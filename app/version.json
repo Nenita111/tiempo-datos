@@ -1,8 +1,8 @@
 {
-  "versionCode": 95,
-  "versionName": "4.64",
-  "sha256": "a984c5cb42f6831ef06715c2d7d03d0dc154566b8ce52277752d4024023e564b",
-  "bytes": 1742443,
-  "notas": "Fuentes de reserva: si AEMET, el IGN, el Banco de España o una boya fallan, la segunda fuente oficial, y la tarjeta lo dice",
+  "versionCode": 96,
+  "versionName": "4.65",
+  "sha256": "89cc41e288ee168b975387abf53d050d5aa3000e1373b3bf3d969a1dde918971",
+  "bytes": 1775657,
+  "notas": "La lluvia solo se anuncia si va a llegar al pueblo; los fuegos, con localidad y coordenadas; sin ofertas de Vélez-Blanco ni cursos de otras provincias.",
   "apk": "app/Tiempo.apk"
 }

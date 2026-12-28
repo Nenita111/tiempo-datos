@@ -2,7 +2,7 @@
 cerca de Adra»). Del buscador de cursos de la Consejería de Empleo, Empresa y Trabajo Autónomo de la Junta de Andalucía (formación
 profesional para el empleo; su aviso legal deja reutilizarlo citando «Información obtenida del portal web Formación para el Empleo de la
 Junta de Andalucía»; su robots.txt no cierra esa ruta). Dos búsquedas: los presenciales de la provincia de Almería y los de teleformación
-(para toda Andalucía). Se quedan los gratuitos que aún se pueden pedir (la fecha de fin de solicitud no ha pasado; el «estado» del
+(28 dic 2026: solo los que son de Almería o no dicen provincia). Se quedan los gratuitos que aún se pueden pedir (la fecha de fin de solicitud no ha pasado; el «estado» del
 buscador a veces está mal) o que se convocan para más adelante. El SEPE (sepe.es) cierra el paso a Claude en su robots.txt: no se usa.
 
   python3 -I herramientas/cursos.py extras.json
@@ -101,7 +101,9 @@ def buscar(filtro, pedir=comun.pedir, dormir=time.sleep):
 def leer(presenciales, linea, hoy, munis=None):
     munis = munis if munis is not None else municipios()
     pre = [c for c in (curso(d, hoy, munis) for d in presenciales) if c]
-    lin = [c for c in (curso(d, hoy, munis) for d in linea) if c]
+    # 28 dic 2026 (lo pidió Isa: «no me interesan los cursos de provincias distintas a Almería»): los en línea que son de otra provincia, fuera;
+    # los que no dicen provincia (a distancia del todo) se quedan
+    lin = [c for c in (curso(d, hoy, munis) for d in linea if comun.sin_tildes((d.get("province") or "").split(" - ")[0]).strip() in ("", "almeria")) if c]
     clave = lambda c: (c.get("fin") or c.get("inicio") or "9999", c.get("km", 999), c["nombre"])
     return sorted(pre, key=clave), sorted(lin, key=clave)
 

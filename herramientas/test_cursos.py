@@ -44,6 +44,14 @@ class Cursos(unittest.TestCase):
                          ("IFCD97", "Programación para soluciones de IOT y smart city aplicables en entornos 5G"))
         self.assertEqual(cursos.nombre("SSCE20 - SEGÚN EL ?MARCO DIGITAL?")[1], "Según el marco digital")
 
+    def test_en_linea_de_otra_provincia(self):
+        """28 dic 2026: en línea, solo los de Almería o sin provincia (PRUEBA, con la forma de los reales)."""
+        d = lambda i, p: {"id": i, "title-1": "IFCD99 - CURSO DE PRUEBA", "field-finance": "Gratuito", "range-presentation": "", "date-range": "", "field-state": "", "province": p}
+        orig = cursos.curso; cursos.curso = lambda x, *_: {"id": x["id"], "nombre": "PRUEBA"}
+        try: _, lin = cursos.leer([], [d("1", ""), d("2", "Granada - Granada"), d("3", "Almería - Almería"), d("4", "Cádiz - Jerez de la Frontera"), d("5", None)], HOY, {})
+        finally: cursos.curso = orig
+        self.assertEqual([c["id"] for c in lin], ["1", "3", "5"])
+
 
 if __name__ == "__main__":
     unittest.main()

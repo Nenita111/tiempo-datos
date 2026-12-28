@@ -680,6 +680,7 @@ html[data-estrecha] .dv-l li{grid-template-columns:minmax(0,1fr) auto;gap:10px 1
 .cf-m{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
 .cf-m li{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:14px;background:var(--tile2);font-size:21px;line-height:1.15;color:var(--tx2);font-weight:600;text-align:center;hyphens:manual;white-space:nowrap}.cf-m li b{font-size:34px;color:var(--tx);font-weight:800}
 html[data-estrecha] .cf-m{grid-template-columns:repeat(3,minmax(0,1fr))}html[data-estrecha] .cf-l li{flex-wrap:wrap;gap:2px 14px}
+.im-donde{font-size:20px;line-height:1.25;color:var(--tx2);font-weight:600;margin-top:4px;text-align:left;hyphens:manual}.im-donde b{color:var(--mal)}
 /* 4.62: «Sanidad ambiental» */
 .am-t{width:100%;border-collapse:collapse;margin-top:2px}.am-t th{font-size:20px;font-weight:700;color:var(--mu);text-align:right;padding:0 0 6px 12px;line-height:1.15;vertical-align:bottom}.am-t th:first-child,.am-t td:first-child{text-align:left;padding-left:0}
 .am-t td{font-size:25px;font-weight:700;color:var(--tx2);text-align:right;padding:4px 0 4px 12px;border-top:1px solid var(--linea);white-space:nowrap}.am-t td b{color:var(--tx);font-weight:800;font-size:28px}.am-t td.pasa b{color:var(--mal)}.am-t td small{font-size:20px;color:var(--mu);font-weight:600}
@@ -2455,11 +2456,17 @@ function lluviaCerca() {
   if (c.lloviendo) return {corto: "Lloviendo ahora", largo: `Está lloviendo en ${E.lugar.nombre}`};
   if (c.acercandose && c.minutos != null && c.minutos <= 120) {
     const m = Math.max(5, Math.round(c.minutos / 5) * 5);
-    return {corto: `Lluvia en ~${m} min`, largo: `Se acerca lluvia: está a ${Math.round(c.km)} km y llegaría en unos ${m} min`};
+    return {corto: `Lluvia en ~${m} min`, largo: `Se acerca lluvia a ${E.lugar.nombre}${c.desde != null ? ` desde el ${rumboTexto(c.desde)}` : ""}: está a ${Math.round(c.kmLluvia ?? c.km)} km y llegaría en unos ${m} min`};
   }
   return null;
 }
 /* fuegos vistos por satélite (NASA FIRMS) a menos de 40 km en las últimas 24 h: solo se enseñan si los hay */
+/* 4.65 (lo pidió Isa: «si hay fuego indica coordenadas y localidad»): las del centro de la celda del satélite (de 375 m; MODIS, 1 km) */
+const coordenadas = f => `${coma(Math.abs(f.lat), 4)}°&nbsp;${f.lat < 0 ? "S" : "N"}, ${coma(Math.abs(f.lon), 4)}°&nbsp;${f.lon < 0 ? "O" : "E"}`;
+function dondeFuego(f) {
+  const d = f.donde, h = new Date(f.visto);
+  return `<b>${d ? `${esc(d.municipio)}${d.nucleo && d.nucleo !== d.municipio ? ` (${d.nucleoKm < 1 ? "junto a" : `a ${Math.round(d.nucleoKm)} km de`} ${esc(d.nucleo)})` : ""}` : `A ${Math.round(f.km)} km al ${rumboTexto(f.rumbo)}`}</b> · ${coordenadas(f)} · ${diaFecha(isoDe(h))}, ${h.getHours()}:${dosd(h.getMinutes())}`;
+}
 const fuegosCerca = () => ((E.fuegos || {}).fuegos || []).filter(f => Date.now() - f.visto < 24 * 3600e3);
 /* índice UV máximo de hoy (AEMET) y las horas centrales del sol: mediodía solar ± 2 h, redondeado al cuarto de hora */
 const UV_NIVEL = [[11, "extremo"], [8, "muy alto"], [6, "alto"], [3, "moderado"], [0, "bajo"]];
@@ -2499,7 +2506,7 @@ function chips() {
   if (av.length) { const d0 = av[0].desde ? new Date(av[0].desde) : null, fut = d0 && !isNaN(d0) && d0 > new Date() && diaRelativo(d0) !== "hoy" ? ` ${diaRelativo(d0)}` : "";
     c.push(`<span class="chip av${av[0].nivel}">⚠ Aviso ${esc(av[0].color.toLowerCase())}${fut}: ${esc(av[0].fenomeno)}</span>`); }
   const fu = fuegosCerca()[0];
-  if (fu) c.push(`<span class="chip llama">Fuego a ${Math.max(1, Math.round(fu.km))} km al ${rumboTexto(fu.rumbo)} (satélite NASA)</span>`);
+  if (fu) c.push(`<span class="chip llama">Fuego${fu.donde ? ` en ${esc(fu.donde.municipio)}` : ""}, a ${Math.max(1, Math.round(fu.km))} km al ${rumboTexto(fu.rumbo)} (${coordenadas(fu)})</span>`);
   const ry = chipRayos(); if (ry) c.push(ry);
   const ll = lluviaCerca(); if (ll) c.push(`<span class="chip lluvia">${ll.corto}</span>`);
   const tm = temporalMar(); if (tm) c.push(`<span class="chip temporal">Temporal en el mar ${tm.cuando}: ${tm.texto}</span>`);
@@ -2736,7 +2743,7 @@ function tarjetaIncendio(i) {
       <image id="incendioMapa" href="${incendioFotos[0].url}" x="0" y="0" width="${W.toFixed(2)}" height="${H}" preserveAspectRatio="none"/>${tarjetaIncendio.lineas.svg}${fuegos}
       <circle cx="${sx.toFixed(2)}" cy="${sy.toFixed(2)}" r="1.5" class="im-yo"/><text x="${(sx + 2.4).toFixed(2)}" y="${(sy + 4.6).toFixed(2)}" class="im-t">${esc(E.lugar.nombre)}</text></g></svg>
       <div class="tag" id="incendioHora">${esc(incendioFotos[0].hora)}</div></div>
-    <p class="leyenda-m">${niveles.map(n => `<i style="background:${FUEGO[n][1]}"></i>${FUEGO[n][0]}`).join(" ")}${fuegos ? ` <i class="f"></i>fuego visto (NASA)` : ""}</p></div>`;
+    <p class="leyenda-m">${niveles.map(n => `<i style="background:${FUEGO[n][1]}"></i>${FUEGO[n][0]}`).join(" ")}${fuegos ? ` <i class="f"></i>fuego visto (NASA)` : ""}</p>${fuegosCerca().slice(0, 2).map(f => `<p class="im-donde" data-fuego>${dondeFuego(f)}</p>`).join("")}${fuegosCerca().length > 2 ? `<p class="im-donde">y ${fuegosCerca().length - 2} más a menos de ${E.fuegos.radioKm || 40} km</p>` : ""}</div>`;
 }
 function animarIncendio() {
   const img = document.getElementById("incendioMapa"), F = incendioFotos;
@@ -6897,7 +6904,7 @@ function cursosVivos() {
   const norma = t => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
   const agrupar = L => { const m = new Map(); for (const c of L) { const k = norma(c.nombre) + "|" + (c.horas || ""); if (!m.has(k)) m.set(k, []); m.get(k).push(c); }
     return [...m.values()].map(ed => ({nombre: ed[0].nombre, horas: ed[0].horas, ed: ed.slice().sort((a, b) => String(a.fin || a.inicio || "").localeCompare(String(b.fin || b.inicio || "")))})); };
-  const pre = (C.presenciales || []).filter(c => v(c) && aqui(c)), lin = (C.linea || []).filter(v);
+  const pre = (C.presenciales || []).filter(c => v(c) && aqui(c)), lin = (C.linea || []).filter(c => v(c) && (!c.municipio || c.km != null));   // 4.65: los de otra provincia, no
   return {pre: agrupar(pre), lin: agrupar(lin), total: C.lineaTotal || 0, nPre: pre.length, nLin: lin.length};
 }
 function itemAyuda(a) {
@@ -6924,7 +6931,7 @@ function itemCurso(g) {
 function pCursos() {
   const C = cursosVivos(), tP = enTurno("cursosP", C.pre, 30), tL = enTurno("cursosL", C.lin, 30);
   const pre = C.pre.length ? `<div data-f="x" class="tile emp cu" style="--i:1"><div class="k">Cursos gratis · presenciales<em>${C.nPre} en Adra y Berja</em></div><ul ${tP.attr}>${tP.items.map(itemCurso).join("")}</ul></div>` : "";
-  const lin = C.lin.length ? `<div data-f="x" class="tile emp cu" style="--i:2"><div class="k">Cursos gratis · en línea<em>${C.total || C.nLin} para toda Andalucía</em></div><ul ${tL.attr}>${tL.items.map(itemCurso).join("")}</ul></div>` : "";
+  const lin = C.lin.length ? `<div data-f="x" class="tile emp cu" style="--i:2"><div class="k">Cursos gratis · en línea<em>${C.total || C.nLin} de Almería o a distancia</em></div><ul ${tL.attr}>${tL.items.map(itemCurso).join("")}</ul></div>` : "";
   const cs = [pre, lin].filter(Boolean);
   return `<div class="main" style="grid-template-columns:repeat(${cs.length || 1},minmax(0,1fr))">${cs.map(c => `<div class="col" style="grid-template-rows:1fr">${c}</div>`).join("") || vacia("Sin cursos gratis ahora.")}</div>`;
 }
@@ -6934,7 +6941,7 @@ function pAyudas(partes) {
   const ay = A.length ? `<div data-f="x" class="tile emp ay" style="--i:1"><div class="k">${secNueva("ayudas")}Ayudas y subvenciones abiertas<em>${A.length} · ${partes ? "Adra, Diputación y Junta" : "Ayuntamiento de Adra, Diputación de Almería y Junta de Andalucía · para personas, autónomos y pymes"}</em></div>
     <ul ${tA.attr}>${tA.items.map(itemAyuda).join("")}</ul></div>` : "";
   const pre = C.pre.length ? `<div data-f="x" class="tile emp cu" style="--i:2"><div class="k">Cursos gratis · presenciales<em>${C.nPre} en Adra y Berja</em></div><ul ${tP.attr}>${tP.items.map(itemCurso).join("")}</ul></div>` : "";
-  const lin = C.lin.length ? `<div data-f="x" class="tile emp cu" style="--i:3"><div class="k">Cursos gratis · en línea<em>${C.total || C.nLin} para toda Andalucía</em></div><ul ${tL.attr}>${tL.items.map(itemCurso).join("")}</ul></div>` : "";
+  const lin = C.lin.length ? `<div data-f="x" class="tile emp cu" style="--i:3"><div class="k">Cursos gratis · en línea<em>${C.total || C.nLin} de Almería o a distancia</em></div><ul ${tL.attr}>${tL.items.map(itemCurso).join("")}</ul></div>` : "";
   const der = [pre, lin].filter(Boolean);
   if (partes) return [ay, ...der].filter(Boolean);
   // 21 nov 2026 (lo pidió Isa: «muestra mejor la información…»): las ayudas, a toda la pantalla y a dos columnas; los cursos, en su pestaña

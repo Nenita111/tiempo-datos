@@ -22,7 +22,7 @@ COSTA = {"MOTRIL", "CALAHONDA", "CARCHUNA", "TORRENUEVA", "TORRENUEVA COSTA", "G
 ALMANZORA = {"04069": "OLULA DEL RIO", "04083": "SERON", "04092": "TIJOLA", "04021": "BAYARQUE", "04018": "ARMUNA DE ALMANZORA", "04062": "MACAEL",
              "04044": "FINES", "04087": "SUFLI", "04084": "SIERRO", "04076": "PURCHENA", "04061": "LUCAR", "04085": "SOMONTIN", "04056": "LAROYA",
              "04096": "URRACAL", "04008": "ALCONTAR", "04072": "PARTALOA", "04031": "CANTORIA", "04019": "BACARES", "04058": "LIJAR"}
-FUERA = LEVANTE | set(ALMANZORA.values())
+FUERA = LEVANTE | set(ALMANZORA.values()) | {"VELEZ BLANCO"}      # 28 dic 2026 (lo pidió Isa): tampoco Vélez-Blanco
 # lo del SAS que es solo de esos pueblos o del Alto Almanzora (con mayúscula: «fines» es también una palabra), como soloFueraSas de la tele
 ALMANZORA_SAS = re.compile(r"\b(?:Ser[oó]n|T[ií]jola|Olula del R[ií]o|Bayarque|Armuña de Almanzora|Macael|Fines|Sufl[ií]|Sierro|Purchena|L[uú]car|"
                            r"Somont[ií]n|Laroya|Urr[aá]cal|Alc[oó]ntar|Partaloa|Cantoria|Bacares|L[ií]jar|Alto Almanzora)(?![A-Za-zÁÉÍÓÚáéíóúÑñ])")
