@@ -382,6 +382,7 @@ def ofertas(estado, sae, x, ahora, vivas=None, bolsa=()):
     for b in bolsa:
         if b["fecha"][:10] < (ahora - dt.timedelta(days=14)).date().isoformat(): continue
         out.append({"tipo": "empleo", "clave": "bolsa:" + b["enlace"], "enlace": b["enlace"], "texto": f"🏥 Bolsa Única del SAS ({fecha_dia(b['fecha'][:10])}): {b['titulo']}."})
+    out = [o for o in out if "tabernas" not in o.get("texto", "").lower()]   # Isa, 28 dic 2026: nada de ofertas de Tabernas
     res = []
     if vivas is not None: vivas.update(o["clave"] for o in out)
     for pre in ("empleo:sae:", "empleo:junta:", "empleo:sas:", "fap:", "bolsa:"):    # cada lista, la primera vez que llega, solo se apunta
