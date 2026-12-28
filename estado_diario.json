@@ -225,15 +225,15 @@
  "botes": {
   "bonoloto": {
    "bote": 1100000,
-   "buscado": "2026-12-25"
+   "buscado": "2026-12-28"
   },
   "gordo": {
    "bote": 25000000,
-   "buscado": "2026-12-27"
+   "buscado": "2026-12-28"
   },
   "primitiva": {
    "bote": 24000000,
-   "buscado": "2026-12-25"
+   "buscado": "2026-12-28"
   }
  },
  "estafasVistas": [
@@ -254,24 +254,11 @@
   "vale": "2026-11-23"
  },
  "fallos": {
-  "cine": {
-   "desde": "2026-12-22"
-  },
-  "fuente boya": {
-   "desde": "2026-12-25"
-  },
-  "fuente farmacias": {
-   "desde": "2026-12-26"
-  },
-  "fuente paro": {
-   "desde": "2026-12-27"
-  },
-  "fuente sae": {
-   "desde": "2026-12-25"
+  "dragon": {
+   "desde": "2026-12-28"
   }
  },
  "fechasEjido": {
-  "https://cultura.elejido.es/?ai1ec_event=candileja-musicales-para-todos-dumbo-el-musical-domingo-27-de-diciembre-auditorio-18-h": "2026-12-27",
   "https://cultura.elejido.es/?ai1ec_event=dani-rovira-hay-alguien-ahi-sabado-10-y-domingo-11-de-abril-auditorio-1900-h": "2027-04-10",
   "https://cultura.elejido.es/?ai1ec_event=dreaming-bubbles-the-bubble-show-miercoles-30-de-diciembre-auditorio-18-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=israel-fernandez-de-oro-y-marfil-sabado-23-de-enero-auditorio-2030-h": "2027-01-23",
@@ -527,7 +514,7 @@
     "titulo": "Camino de Santiago (Francés)"
    }
   ],
-  "visto": "2026-12-21"
+  "visto": "2026-12-28"
  },
  "vuelosMin": {
   "AGP": [
@@ -617,6 +604,10 @@
    ],
    [
     "2026-12-27",
+    30
+   ],
+   [
+    "2026-12-28",
     30
    ]
   ],
@@ -708,6 +699,10 @@
    [
     "2026-12-27",
     51
+   ],
+   [
+    "2026-12-28",
+    51
    ]
   ],
   "LEI": [
@@ -798,6 +793,10 @@
    [
     "2026-12-27",
     64
+   ],
+   [
+    "2026-12-28",
+    64
    ]
   ],
   "RMU": [
@@ -887,6 +886,10 @@
    ],
    [
     "2026-12-27",
+    56
+   ],
+   [
+    "2026-12-28",
     56
    ]
   ]
