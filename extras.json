@@ -312,13 +312,8 @@
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
-<<<<<<< Updated upstream
  "sorteosBuscado": "2026-12-28",
- "actualizado": "2026-12-28T06:33+01:00",
-=======
- "sorteosBuscado": "2026-12-25",
- "actualizado": "2026-12-28T11:46+01:00",
->>>>>>> Stashed changes
+ "actualizado": "2026-12-28T12:12+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -4958,17 +4953,6 @@
     "horario": "día completo"
    },
    {
-    "id": "2378",
-    "codigo": "MF1088",
-    "nombre": "Técnicas y procedimientos de limpieza con utilización de maquinaria",
-    "fin": "2026-12-28",
-    "inicio": "2027-01-25",
-    "horas": 60,
-    "para": "desempleadas",
-    "modalidad": "en línea",
-    "horario": "mañana"
-   },
-   {
     "id": "2882",
     "codigo": "MF1001",
     "nombre": "Gestión de la fuerza de ventas y equipos de comerciales",
@@ -5332,20 +5316,6 @@
     "horario": "tarde"
    },
    {
-<<<<<<< Updated upstream
-    "id": "457712",
-    "codigo": "SSCE03",
-    "nombre": "Inglés B1",
-    "fin": "2027-01-18",
-    "inicio": "2027-03-02",
-    "horas": 240,
-    "para": "ocupadas",
-    "modalidad": "en línea",
-    "municipio": "Málaga"
-   }
-  ],
-  "lineaTotal": 72,
-=======
     "id": "2876",
     "codigo": "MF0970",
     "nombre": "Operaciones básicas de comunicación",
@@ -5361,7 +5331,7 @@
     "codigo": "MF1329",
     "nombre": "Atención básica al cliente",
     "fin": "2027-01-19",
-    "inicio": "2027-02-12",
+    "inicio": "2027-02-15",
     "horas": 50,
     "para": "desempleadas",
     "modalidad": "en línea",
@@ -5399,10 +5369,20 @@
     "para": "ocupadas",
     "modalidad": "en línea",
     "horario": "tarde"
+   },
+   {
+    "id": "2886",
+    "codigo": "MF0975",
+    "nombre": "Técnicas de recepción y comunicación",
+    "fin": "2027-01-20",
+    "inicio": "2027-02-12",
+    "horas": 90,
+    "para": "ocupadas",
+    "modalidad": "en línea",
+    "horario": "tarde"
    }
   ],
-  "lineaTotal": 59,
->>>>>>> Stashed changes
+  "lineaTotal": 62,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
   "dia": "2026-12-28"
