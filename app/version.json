@@ -1,8 +1,8 @@
 {
-  "versionCode": 96,
-  "versionName": "4.65",
-  "sha256": "89cc41e288ee168b975387abf53d050d5aa3000e1373b3bf3d969a1dde918971",
-  "bytes": 1775657,
-  "notas": "La lluvia solo se anuncia si va a llegar al pueblo; los fuegos, con localidad y coordenadas; sin ofertas de Vélez-Blanco ni cursos de otras provincias.",
+  "versionCode": 97,
+  "versionName": "4.66",
+  "sha256": "91163c12a4afaea2f6096c00df63b6ec54ec032fd06a7ffcc9876d175a48c34b",
+  "bytes": 1780089,
+  "notas": "Pantalla nueva «Titulares»: nacional, internacional, economía, tecnología, Andalucía, ciencia, cultura y deportes.",
   "apk": "app/Tiempo.apk"
 }
