@@ -1,8 +1,8 @@
 {
-  "versionCode": 97,
-  "versionName": "4.66",
-  "sha256": "91163c12a4afaea2f6096c00df63b6ec54ec032fd06a7ffcc9876d175a48c34b",
-  "bytes": 1780089,
-  "notas": "Pantalla nueva «Titulares»: nacional, internacional, economía, tecnología, Andalucía, ciencia, cultura y deportes.",
+  "versionCode": 98,
+  "versionName": "4.67",
+  "sha256": "f525b2d5cda1d19053dd10931fe85ad4526ff727f133e8fcbe25b68308ba1015",
+  "bytes": 1784649,
+  "notas": "Desde esta versión la tele se pone al día sola, sin pedir que la instales otra vez.",
   "apk": "app/Tiempo.apk"
 }
