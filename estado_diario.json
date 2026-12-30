@@ -229,7 +229,7 @@
   },
   "gordo": {
    "bote": 25000000,
-   "buscado": "2026-12-29"
+   "buscado": "2026-12-30"
   },
   "primitiva": {
    "bote": 24000000,
@@ -257,14 +257,8 @@
   "cine": {
    "desde": "2026-12-29"
   },
-  "fuente gasolina": {
-   "desde": "2026-12-29"
-  },
-  "fuente sae": {
-   "desde": "2026-12-29"
-  },
-  "playas": {
-   "desde": "2026-12-29"
+  "fuente solVideo": {
+   "desde": "2026-12-30"
   }
  },
  "fechasEjido": {
@@ -273,7 +267,6 @@
   "https://cultura.elejido.es/?ai1ec_event=israel-fernandez-de-oro-y-marfil-sabado-23-de-enero-auditorio-2030-h": "2027-01-23",
   "https://cultura.elejido.es/?ai1ec_event=medina-azahara-el-musical-viernes-12-de-marzo-auditorio-2030-h": "2027-03-12",
   "https://cultura.elejido.es/?ai1ec_event=navidad-2026-concierto-navidad-de-la-osm-plaza-parroco-jose-jimenez-miercoles-30-de-diciembre-20-h": "2026-12-30",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-las-melodias-del-belen-municipal-d-t-trumpet-jazz-swing-clasicos-y-villancicos-martes-29-de-diciembre-1900-h": "2026-12-29",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-cabalgata-de-reyes-2027": "2027-01-05",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03"
@@ -622,6 +615,10 @@
    [
     "2026-12-29",
     32
+   ],
+   [
+    "2026-12-30",
+    32
    ]
   ],
   "GRX": [
@@ -720,6 +717,10 @@
    [
     "2026-12-29",
     52
+   ],
+   [
+    "2026-12-30",
+    46
    ]
   ],
   "LEI": [
@@ -818,6 +819,10 @@
    [
     "2026-12-29",
     64
+   ],
+   [
+    "2026-12-30",
+    52
    ]
   ],
   "RMU": [
@@ -916,6 +921,10 @@
    [
     "2026-12-29",
     52
+   ],
+   [
+    "2026-12-30",
+    58
    ]
   ]
  }
