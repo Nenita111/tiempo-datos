@@ -5721,6 +5721,19 @@ const FORMAS = {
     ${m ? [0, 1, 2, 3, 4, 5, 6].map(i => `<circle cx="${12 + i * 7}" cy="${15 + (i % 2) * 2}" r="1.3" fill="${m}"/>`).join("") : ""}${ojo(6, 14.5)}`),
   tiburon: (c, v, p) => svgDibujo(`<path d="M2 16 C6 11 20 10 32 11 C42 12 50 14 54 15 L54 17 C48 19 38 20 28 20 C16 20 6 19 2 16Z" fill="${c}" ${LINEA}/><path d="M53 15 L63 7 L60 16 L62 21 L53 17Z" fill="${c}" ${LINEA}/>
     <path d="M22 11 L27 4 L33 11Z M41 13 L44 9 L47 14Z M16 19 L22 25 L24 20Z" fill="${c}" ${LINEA}/><path d="M6 17 C16 19 30 19 46 17" stroke="${v}" stroke-width="2" fill="none" opacity=".7"/>${p ? [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `<circle cx="${10 + i * 4.2}" cy="${13 + (i % 3) * 1.8}" r=".9" fill="${p}"/>`).join("") : ""}${ojo(7, 14.5)}`),
+  // 4.68 (lo pidió Isa el 30 dic 2026: «busca imagen para Quelve y otros peces que salgan en el futuro y no exista imagen»): el quelve (Centrophorus
+  // granulosus, según el catálogo de la Junta) y los demás escualos: ojo grande y verde, una espina delante de cada dorsal y sin aleta anal
+  escualo: (c, v, o = "#7fc46a") => svgDibujo(`<path d="M23 11.5 L25 6.5 L33 11.8Z M41.5 13.4 L43 9.4 L48.5 14.4Z M15 19 L20 25.5 L23.5 19.8Z M38 18.8 L41 22.5 L44 18Z" fill="${c}" ${LINEA}/><path d="M22.6 11.4 L23.6 6 M41 13.3 L41.8 9" stroke="#f4f1e6" stroke-width="1" stroke-linecap="round"/>
+    <path d="M53 15 L63 6.5 L59.5 15.5 L61 21.5 L53 17.3Z" fill="${c}" ${LINEA}/><path d="M2 15.5 C6 10.5 19 10 32 11.4 C42 12.4 50 14.2 54 15 L54 17.3 C48 18.8 38 20 28 20.2 C16 20.4 6 19.6 2 15.5Z" fill="${c}" ${LINEA}/>
+    <path d="M6 18 C16 20 30 19.8 47 17.6" stroke="${v}" stroke-width="2.2" fill="none" opacity=".8"/>${[14.5, 16, 17.5].map(a => `<path d="M${a} 13.4 q-.8 2 0 4" stroke="rgba(0,0,0,.4)" stroke-width=".7" fill="none"/>`).join("")}
+    <ellipse cx="8.4" cy="13.9" rx="2.5" ry="1.7" fill="${o}" stroke="#1c241a" stroke-width=".5"/><circle cx="8.4" cy="13.9" r=".85" fill="#111"/>${luz(27, 13, 11, 1.1, .22)}`),
+  caracola: (c, v) => svgDibujo(`<path d="M4 20 C10 17 16 13 22 9 C30 3 46 4 52 12 C57 19 52 28 42 28 C34 28 30 24 24 22 C16 21 9 22 4 20Z" fill="${c}" ${LINEA}/><path d="M38 14 C46 12 51 17 48 23 C45 27 38 26 35 22 C33 18 34 15 38 14Z" fill="${v}" ${LINEA}/>
+    <path d="M12 16.5 q3 2 2.5 5 M18 12.5 q4 4 3 9 M25 7.5 q6 6 3 15.5 M34 5 q2 4 0 8" stroke="rgba(70,40,20,.4)" stroke-width="1.2" fill="none"/>${luz(30, 9, 8, 1.6)}`),
+  navaja: c => svgDibujo(`<path d="M4 11 C20 7 44 7 60 11 L60 21 C44 17 20 17 4 21Z" fill="${c}" ${LINEA}/><path d="M6 18 C22 14.5 42 14.5 58 18 M20 9.5 L22 17 M36 8.5 L38 16.5 M50 9.5 L51 17.5" stroke="rgba(70,50,20,.35)" fill="none"/>${luz(30, 10.5, 18, 1)}`),
+  erizo: c => svgDibujo(`${Array.from({length: 22}, (_, i) => { const a = i / 22 * 2 * Math.PI; return `<path d="M${r1(32 + 8 * Math.cos(a))} ${r1(16 + 7 * Math.sin(a))} L${r1(32 + 17 * Math.cos(a))} ${r1(16 + 14.5 * Math.sin(a))}" stroke="${c}" stroke-width="1.6" stroke-linecap="round"/>`; }).join("")}<ellipse cx="32" cy="16" rx="11" ry="9" fill="${c}" ${LINEA}/>${luz(29, 12, 5, 2)}`),
+  percebe: c => svgDibujo([[12, 4], [27, 1], [42, 4]].map(([x, y]) => `<path d="M${x} ${y + 12} L${x + 1} 30 L${x + 9} 30 L${x + 10} ${y + 12}Z" fill="${c}" ${LINEA}/><path d="M${x - 1} ${y + 12} L${x + 2} ${y + 3} L${x + 5} ${y} L${x + 9} ${y + 4} L${x + 11} ${y + 12}Z" fill="#dfe3e2" ${LINEA}/><path d="M${x + 5} ${y + 1} V${y + 12}" stroke="rgba(0,0,0,.35)"/>`).join("")),
+  alga: c => svgDibujo(`<path d="M32 31 C30 24 33 20 31 14 M31 22 C24 20 20 15 18 8 M32 20 C39 18 43 13 46 7 M31 14 C29 9 31 6 32 2" stroke="${c}" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M32 30 C30 24 33 20 31 14 M31 22 C25 20 21 15 19 9 M32 20 C38 18 42 13 45 8" stroke="rgba(255,255,255,.3)" stroke-width="1" fill="none"/>`),
+  holoturia: c => svgDibujo(`<path d="M6 18 C5 10 14 8 24 9 C36 10 48 7 56 11 C62 15 59 23 50 24 C38 26 26 23 16 25 C9 25 6 23 6 18Z" fill="${c}" ${LINEA}/>${[12, 20, 28, 36, 44, 52].map((a, i) => `<circle cx="${a}" cy="${14 + (i % 2) * 5}" r="1.3" fill="rgba(255,230,190,.6)"/>`).join("")}`),
   rape: c => svgDibujo(`<path d="M3 18 C3 8 14 5 24 8 C32 10 38 13 48 15 L48 18 C38 20 30 23 22 25 C12 27 3 25 3 18Z" fill="${c}" ${LINEA}/><path d="M48 16 L60 10 L58 16 L60 23Z" fill="${c}" ${LINEA}/><path d="M4 20 C10 22 18 22 24 19" stroke="#2a1a10" stroke-width="1.4" fill="none"/>
     ${[6, 9, 12, 15, 18].map(a => `<path d="M${a} 20.5 l.8 1.6" stroke="#fff" stroke-width=".8"/>`).join("")}<path d="M10 7 C10 2 6 1 4 3" stroke="${c}" stroke-width="1.2" fill="none"/>${ojo(14, 11)}`),
   ballesta: c => svgDibujo(`<path d="M6 17 C8 10 18 5 30 6 C40 7 46 12 50 16 C46 21 40 26 30 27 C18 27 8 23 6 17Z" fill="${c}" ${LINEA}/><path d="M22 6 L24 0 L27 6Z M49 16 L60 10 L58 16 L60 22Z" fill="${c}" ${LINEA}/>${[0, 1, 2].map(i => `<path d="M${18 + i * 8} 9 l4 14" stroke="rgba(40,60,90,.35)" stroke-width="1.6"/>`).join("")}${ojo(14, 13)}`),
@@ -5781,11 +5794,46 @@ const PECES = [
   ["soldado", {h: 9, l: "#c9281f", v: "#f2876b", ojo: 3.1, aleta: "#d8453a", rayas: ["", "#f6c2b2"], dos: 1}],
   ["pez pollo", {h: 5.5, l: "#6f7f86", v: "#eef1f2", rayas: ["#3f4c54", "#3f4c54", "#4a575e"], dos: 1}],
   ["pejerrey|sonso|chucla|caramel|pez rata", {h: 4.5, l: "#6a7a8a", v: "#eef0f2"}], ["chaparrudo|gobio", {h: 5, l: "#5a4a38", v: "#b8a888", dos: 1, puntos: "#2a2018"}], ["reloj", {h: 10, l: "#e0603a", v: "#f2a080"}],
+  // 4.68: lo que faltaba del catálogo de especies de las lonjas andaluzas (IDAPES, especie/combo: 598, con su nombre científico), por su familia:
+  // así lo que se venda por primera vez en Adra ya tiene dibujo
+  ["quelve|gelve|kelvi", ["escualo", "#8b7d6e", "#d9d0c2"]], ["quelvacho|herve|sapata|cerdo marino|tiburon b", ["escualo", "#5b5450", "#8e857c"]],
+  ["mielga|ferron|galludo|escualos", ["escualo", "#8a939a", "#e2e6e8"]], ["quimera", ["tiburon", "#a89a86", "#e6dcc8", "#6b5a44"]],
+  ["gatilla", ["tiburon", "#c8a476", "#efe0c8", "#5a3a20"]], ["jaqueton|tiburon|cornuda|pez martillo|canabota|pez zorro|zorros|cailon|marrajo|solrayo", ["tiburon", "#6d7f90", "#e4e9ec"]],
+  ["chucho|pastinaca|mantellina|manta|aguilas de mar|peje obispo|tremolina", ["raya", "#7d6a52"]], ["rayidos|picon|xxx|peces guitarra", ["raya", "#a99066"]],
+  ["necora|juyon|barrilete|jaiba|jabia", ["cangrejo", "#7a3f35"]], ["sastre", ["cigala", "#d9603a"]], ["alistado|decapodos|crustaceos", ["gamba", "#e58a74"]], ["percebe", ["percebe", "#4a3a34"]],
+  ["pulpito", ["pulpo", "#a95a40"]], ["poton|enoploluria", ["calamar", "#d9a090"]], ["globito", ["sepia", "#c09a78"]],
+  ["muergo|longueiron|navaja", ["navaja", "#b9a068"]], ["vieira|zamburina|volandeira", ["almeja", "#d08a68"]], ["ostion", ["almeja", "#a8a498"]],
+  ["corruco|clica|madrealmeja|bolo|moluscos", ["almeja", "#d8c4a0"]], ["canailla|busano|bocina|bigaro|casco|cona|caracola", ["caracola", "#cdb48a", "#f0d8c0"]],
+  ["erizo", ["erizo", "#3d2f4a"]], ["cohombro|espardena", ["holoturia", "#8a5a42"]], ["ortiguilla", ["alga", "#8fae6a"]], ["bunuelo|bu.{1,4}uelo", ["holoturia", "#a8764e"]],
+  ["lechuga|codium|algas verdes|microalga", ["alga", "#4e9a3e"]], ["gracilaria|dulse|dumontia|algas rojas|alga pesta|falsa gorgona|articulata|capilacea|dilsea|falso musgo|gigartina|laurencia|ovatum", ["alga", "#a83a4a"]],
+  ["algas?\\b|ascofilo|fucus|canaliculada|roble marino|bifurcaria|sargazo|laminaria|cauloco|espagueti", ["alga", "#7a6a2e"]],
+  ["anguila|lamprea", ["anguila", "#5a5a3e", "#c8c49a"]], ["babosas", ["anguila", "#8a7a4e", "#c8b888", "#5a4a2a"]], ["escolar|cardenal atlantico", ["anguila", "#6a6f78", "#c4ccd2"]],
+  ["platija|solla|fletan|remol|golleta|suela|lengua", ["plano", "#8f7452", ""]], ["sapos", ["rape", "#8a6a40"]], ["ratas", {h: 7, l: "#8a7452", v: "#e4d8bc", puntos: "#f0e6cc", dorsalLarga: 1}],
+  ["peces ballesta", ["ballesta", "#8a8a7a"]], ["pez globo", {h: 10.5, l: "#6a7a6e", v: "#f2f3ec", puntos: "#3a4a3e"}],
+  ["agujon|algarin", {h: 3.4, l: "#2d5a78", v: "#dfe8ec", pico: 10, picoFino: 1}], ["pez vela", {h: 7, l: "#24406a", v: "#c9d2d8", pico: 12, luna: 1, dorsalLarga: 1}],
+  ["golondrina de mar", {h: 5, l: "#2f5a86", v: "#e3ebf1", pectoral: 18}], ["golondrina", {h: 6.5, l: "#9a6a4e", v: "#ecd8c4", pectoral: 18, aleta: "#3a7ab0"}],
+  ["sabalo|alosa|espadin", {h: 6.5, l: "#3a6a84", v: "#eef2f4", mancha: [18, -.3, 1.3]}], ["abichon|piones|peon|bocon|pez linterna", {h: 4.5, l: "#6a7a8a", v: "#eef0f2", rayas: ["", "#c8d4dc"]}],
+  ["trucha arco|trucha|salmon", {h: 7, l: "#5a7268", v: "#eef0ea", puntos: "#2a332e"}], ["pez rojo", {h: 8, l: "#e0652a", v: "#f6b06a"}], ["carpa|barbo", {h: 8, l: "#8a7a42", v: "#e8dcae", barbillas: 1}],
+  ["esturion", {h: 5.5, l: "#5a625e", v: "#dcdccf", escudos: 1, barbillas: 1, pico: 4}],
+  ["bacalao|faneca|abadejo|eglefino", {h: 7, l: "#8a8058", v: "#eeeadb", barbillas: 1, dos: 1, rayas: ["", "#d8d2b0"]}], ["maruca|mora\\b|pez conejo|granadero", {h: 5.5, l: "#7a7468", v: "#dcd6c8", barbillas: 1, dos: 1}],
+  ["gitana", {h: 11.5, l: "#5a7aa8", v: "#f0a898", puntos: "#f4f4f4", aleta: "#d63a2e"}], ["luvaro", {h: 9, l: "#c86a72", v: "#f0c4c4", frente: 1}], ["alfonsinos|chavo|pez rubi", {h: 8.5, l: "#d8402e", v: "#f4a890", ojo: 3}],
+  ["morragute|mugil|galua", {h: 6, l: "#5e6e7a", v: "#e6eaec", rayas: ["", "#8a98a2", "#8a98a2", "#8a98a2"], dos: 1}],
+  ["medregal|chova", {h: 7, l: "#5d7d8c", v: "#eef0e2", dos: 1}], ["patudo", {h: 9, l: "#1d3352", v: "#dfe6ea", luna: 1, aletillas: "#d8b23a", pectoral: 13, ojo: 2.5}], ["carita", {h: 6, l: "#3a5a72", v: "#e8edf0", luna: 1, aletillas: "#8a96a8", puntos: "#a88a4a"}],
+  ["rufo|viudo|dormilona|tomas|pez cardenal", {h: 8, l: "#4e4a52", v: "#8e8a90"}], ["pampano", {h: 10, l: "#8a9aa6", v: "#eef1f2"}], ["cirujano", {h: 10, l: "#5a4a3e", v: "#8a7462", dorsalLarga: 1}],
+  ["perro chico", {h: 7, l: "#8a7a5a", v: "#d0c4a0", puntos: "#3a2e1e", dorsalLarga: 1}], ["dragoncillo", {h: 5, l: "#d8603a", v: "#f4d0a8", puntos: "#f0c43a", dorsalLarga: 1}],
+  ["julia", {h: 5, l: "#3a6a5a", v: "#eef0e6", rayas: ["", "#e8803a", "#e8803a"], dorsalLarga: 1}], ["vieja", {h: 8, l: "#c8402e", v: "#e88a6a", mancha: [16, -.4, 3, "#8a8a86"], dorsalLarga: 1}],
+  ["blanquillo", {h: 6.5, l: "#c8a898", v: "#f2e8e2", dorsalLarga: 1}], ["verrugato", {h: 7.5, l: "#9a8a5a", v: "#ece4c8", rayas: ["#6a5a3a", "#6a5a3a", "#6a5a3a"], barbillas: 1, dos: 1}],
+  ["merillo", {h: 7, l: "#a67e58", v: "#f0e2c8", franjas: 5, fc: "rgba(60,30,20,.5)"}], ["cachucho|zapata|chacarona|garapello|pez pluma", {h: 8.5, l: "#de7868", v: "#f6ddd5", puntos: "#7aa6d6"}],
+  ["picuda", {h: 4.5, l: "#586872", v: "#e6eaec", pico: 3, dos: 1}], ["vibora", {h: 5.5, l: "#a69868", v: "#e8e0c8", puntos: "#4a3a22", aleta: "#1e1e1e"}],
+  ["gallineta", {h: 8, l: "#d8503a", v: "#f4b8a0", ojo: 2.6, dorsalLarga: 1}], ["arete|perlon|cabra\\b|cabete", {h: 7, l: "#c8664a", v: "#f0c8b0", pectoral: 14, aleta: "#3a7ab0"}],
+  ["trompetero", {h: 6, l: "#d87a5a", v: "#f4d8c8", pico: 9}],
 ];
+// 4.68: lo que no esté ni en el catálogo: un pez sin rasgos, en gris (mejor que un hueco)
+const PEZ_CUALQUIERA = {h: 7, l: "#8796a3", v: "#dde3e8"};
 const PECES_RE = PECES.map(([k, d]) => [new RegExp("\\b(?:" + k + ")"), k, d]);
 function dibujoPescado(nombre) {
   const n = sinTildes(nombre), e = PECES_RE.find(([re]) => re.test(n));
-  if (!e) return "";
+  if (!e) return n.trim() ? pez("cualquiera", PEZ_CUALQUIERA) : "";
   let [, k, d] = e;
   if (typeof d === "function") d = d(n);
   return Array.isArray(d) ? FORMAS[d[0]](d[1], d[2], d[3]) : pez(k.split("|")[0], d);
