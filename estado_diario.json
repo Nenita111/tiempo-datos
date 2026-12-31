@@ -225,15 +225,15 @@
  "botes": {
   "bonoloto": {
    "bote": 1100000,
-   "buscado": "2026-12-28"
+   "buscado": "2026-12-31"
   },
   "gordo": {
    "bote": 25000000,
-   "buscado": "2026-12-30"
+   "buscado": "2026-12-31"
   },
   "primitiva": {
    "bote": 24000000,
-   "buscado": "2026-12-28"
+   "buscado": "2026-12-31"
   }
  },
  "estafasVistas": [
@@ -257,16 +257,14 @@
   "cine": {
    "desde": "2026-12-29"
   },
-  "fuente solVideo": {
-   "desde": "2026-12-30"
+  "fuente paro": {
+   "desde": "2026-12-31"
   }
  },
  "fechasEjido": {
   "https://cultura.elejido.es/?ai1ec_event=dani-rovira-hay-alguien-ahi-sabado-10-y-domingo-11-de-abril-auditorio-1900-h": "2027-04-10",
-  "https://cultura.elejido.es/?ai1ec_event=dreaming-bubbles-the-bubble-show-miercoles-30-de-diciembre-auditorio-18-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=israel-fernandez-de-oro-y-marfil-sabado-23-de-enero-auditorio-2030-h": "2027-01-23",
   "https://cultura.elejido.es/?ai1ec_event=medina-azahara-el-musical-viernes-12-de-marzo-auditorio-2030-h": "2027-03-12",
-  "https://cultura.elejido.es/?ai1ec_event=navidad-2026-concierto-navidad-de-la-osm-plaza-parroco-jose-jimenez-miercoles-30-de-diciembre-20-h": "2026-12-30",
   "https://cultura.elejido.es/?ai1ec_event=navidad-el-ejido-cabalgata-de-reyes-2027": "2027-01-05",
   "https://cultura.elejido.es/?ai1ec_event=norbac-erfus-el-gran-taller-sabado-2-de-enero-centro-de-interpretacion-de-la-cultura-mediterranea-1130-h": "2027-01-02",
   "https://cultura.elejido.es/?ai1ec_event=oscel-concierto-de-ano-nuevo-domingo-3-de-enero-auditorio-1830-h": "2027-01-03"
@@ -619,6 +617,10 @@
    [
     "2026-12-30",
     32
+   ],
+   [
+    "2026-12-31",
+    32
    ]
   ],
   "GRX": [
@@ -721,6 +723,10 @@
    [
     "2026-12-30",
     46
+   ],
+   [
+    "2026-12-31",
+    50
    ]
   ],
   "LEI": [
@@ -823,6 +829,10 @@
    [
     "2026-12-30",
     52
+   ],
+   [
+    "2026-12-31",
+    52
    ]
   ],
   "RMU": [
@@ -924,6 +934,10 @@
    ],
    [
     "2026-12-30",
+    58
+   ],
+   [
+    "2026-12-31",
     58
    ]
   ]
