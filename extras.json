@@ -68,39 +68,39 @@
    "vuelos": [
     {
      "destino": "Bucarest",
-     "ida": "2027-01-27",
-     "vuelta": "2027-02-01",
-     "precio": 52,
+     "ida": "2027-01-15",
+     "vuelta": "2027-01-20",
+     "precio": 64,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/cycn7d9473"
+     "enlace": "https://kiwi.com/u/k65yz2cxgb"
     },
     {
      "destino": "Madrid",
-     "ida": "2027-02-01",
-     "vuelta": "2027-02-04",
-     "precio": 54,
+     "ida": "2027-02-03",
+     "vuelta": "2027-02-08",
+     "precio": 66,
      "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/nuz4fd7w8s"
+     "enlace": "https://kiwi.com/u/vg7pfgqnuc"
     },
     {
      "destino": "Barcelona",
-     "ida": "2027-01-27",
-     "vuelta": "2027-01-29",
-     "precio": 93,
+     "ida": "2027-01-22",
+     "vuelta": "2027-01-27",
+     "precio": 90,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/xjk5h4tz9d"
+     "enlace": "https://kiwi.com/u/9duvzj5cjd"
     },
     {
      "destino": "Sevilla",
-     "ida": "2027-01-25",
-     "vuelta": "2027-01-28",
-     "precio": 117,
+     "ida": "2027-02-04",
+     "vuelta": "2027-02-07",
+     "precio": 116,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/36zhg9rwsk"
+     "enlace": "https://kiwi.com/u/t83ufnh6zc"
     },
     {
      "destino": "Londres",
@@ -110,7 +110,7 @@
      "compania": "easyJet",
      "escalas": "directo",
      "nota": "Gatwick",
-     "enlace": "https://kiwi.com/u/3sgvnuw7fk"
+     "enlace": "https://kiwi.com/u/cyvj77fgt6"
     },
     {
      "destino": "Melilla",
@@ -119,7 +119,7 @@
      "precio": 142,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/725569cqn4"
+     "enlace": "https://kiwi.com/u/2utwv8x5sz"
     }
    ]
   },
@@ -129,58 +129,58 @@
    "vuelos": [
     {
      "destino": "Santander",
-     "ida": "2027-01-25",
-     "vuelta": "2027-01-29",
-     "precio": 50,
+     "ida": "2027-01-22",
+     "vuelta": "2027-01-25",
+     "precio": 52,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/675p524dcb"
+     "enlace": "https://kiwi.com/u/2puqxtm2dc"
     },
     {
-     "destino": "Londres",
-     "ida": "2027-01-19",
-     "vuelta": "2027-01-23",
-     "precio": 52,
-     "compania": "Wizz Air",
+     "destino": "Asturias",
+     "ida": "2027-02-05",
+     "vuelta": "2027-02-08",
+     "precio": 56,
+     "compania": "Volotea",
      "escalas": "directo",
-     "nota": "Luton",
-     "enlace": "https://kiwi.com/u/m5rtx3xxms"
+     "enlace": "https://kiwi.com/u/t8vtppjv28"
     },
     {
      "destino": "Madrid",
-     "ida": "2027-01-26",
-     "vuelta": "2027-01-28",
+     "ida": "2027-01-25",
+     "vuelta": "2027-01-27",
      "precio": 57,
      "compania": "Iberia",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/trm279dvpp"
+     "enlace": "https://kiwi.com/u/74zxpzwz7k"
     },
     {
      "destino": "Palma de Mallorca",
      "ida": "2027-01-30",
      "vuelta": "2027-02-03",
-     "precio": 57,
+     "precio": 58,
      "compania": "Air Europa / Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/qhfqtunwk7"
+     "enlace": "https://kiwi.com/u/s38v4uq4vu"
     },
     {
-     "destino": "Asturias",
-     "ida": "2027-01-25",
-     "vuelta": "2027-01-29",
-     "precio": 60,
-     "compania": "Volotea",
+     "destino": "Londres",
+     "ida": "2027-01-30",
+     "vuelta": "2027-02-02",
+     "precio": 59,
+     "compania": "Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/m54hbmnf6j"
+     "nota": "Luton",
+     "enlace": "https://kiwi.com/u/9dwccn3t2x"
     },
     {
      "destino": "Barcelona",
-     "ida": "2027-02-01",
-     "vuelta": "2027-02-04",
-     "precio": 65,
+     "ida": "2027-01-15",
+     "vuelta": "2027-01-20",
+     "precio": 64,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/vpw6yjt745"
+     "enlace": "https://kiwi.com/u/bbkyvwvcr9"
     }
    ]
   },
@@ -195,7 +195,7 @@
      "precio": 32,
      "compania": "Vueling",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/yypvqn2pjp"
+     "enlace": "https://kiwi.com/u/2nc6d4vyrx"
     },
     {
      "destino": "Ibiza",
@@ -204,7 +204,7 @@
      "precio": 33,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/8zdhzcvssp"
+     "enlace": "https://kiwi.com/u/tznvvp3hhj"
     },
     {
      "destino": "Palma de Mallorca",
@@ -213,34 +213,35 @@
      "precio": 33,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/k4ppzm475x"
+     "enlace": "https://kiwi.com/u/9bvc5pustd"
     },
     {
      "destino": "Valencia",
-     "ida": "2027-01-21",
-     "vuelta": "2027-01-24",
+     "ida": "2027-01-31",
+     "vuelta": "2027-02-04",
      "precio": 40,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/jkz4hr7wg3"
+     "enlace": "https://kiwi.com/u/gw7cm6xhmj"
     },
     {
      "destino": "Santiago de Compostela",
      "ida": "2027-01-23",
      "vuelta": "2027-01-28",
-     "precio": 40,
+     "precio": 43,
      "compania": "Vueling / Wizz Air",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/u3n6qfp5bw"
+     "enlace": "https://kiwi.com/u/jsy5vnztyt"
     },
     {
-     "destino": "Asturias",
-     "ida": "2027-01-26",
-     "vuelta": "2027-01-30",
-     "precio": 45,
-     "compania": "Volotea",
+     "destino": "Milán",
+     "ida": "2027-02-04",
+     "vuelta": "2027-02-09",
+     "precio": 46,
+     "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/dgmxhfxtku"
+     "nota": "ida a Malpensa, vuelta desde Bérgamo",
+     "enlace": "https://kiwi.com/u/4g5ngmhdxk"
     }
    ]
   },
@@ -255,44 +256,44 @@
      "precio": 58,
      "compania": "Volotea",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/3kswn6c7sw"
+     "enlace": "https://kiwi.com/u/rr842522tu"
     },
     {
      "destino": "Birmingham",
      "ida": "2027-01-29",
      "vuelta": "2027-02-01",
-     "precio": 63,
+     "precio": 66,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/fjwqd8ndsc"
+     "enlace": "https://kiwi.com/u/qxfrm8j75u"
     },
     {
      "destino": "Mánchester",
-     "ida": "2027-01-21",
-     "vuelta": "2027-01-26",
-     "precio": 77,
+     "ida": "2027-02-02",
+     "vuelta": "2027-02-05",
+     "precio": 78,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/3su8g2nhtc"
+     "enlace": "https://kiwi.com/u/xxknz7gxxk"
     },
     {
      "destino": "Dublín",
      "ida": "2027-01-30",
      "vuelta": "2027-02-04",
-     "precio": 81,
+     "precio": 79,
      "compania": "Ryanair",
      "escalas": "directo",
-     "enlace": "https://kiwi.com/u/n5u88mu94y"
+     "enlace": "https://kiwi.com/u/dyvv8ggx6z"
     },
     {
      "destino": "Londres",
-     "ida": "2027-02-01",
-     "vuelta": "2027-02-06",
-     "precio": 105,
+     "ida": "2027-01-25",
+     "vuelta": "2027-01-29",
+     "precio": 104,
      "compania": "Ryanair",
      "escalas": "directo",
      "nota": "Stansted",
-     "enlace": "https://kiwi.com/u/swgm2j7kwm"
+     "enlace": "https://kiwi.com/u/qychpq5fs9"
     },
     {
      "destino": "Tenerife",
@@ -302,18 +303,18 @@
      "compania": "Binter",
      "escalas": "directo",
      "nota": "Tenerife Norte",
-     "enlace": "https://kiwi.com/u/wurcjqrjbw"
+     "enlace": "https://kiwi.com/u/gywmv667fd"
     }
    ]
   }
  ],
- "vuelosBuscado": "2026-12-31",
- "vuelosBusqueda": "ida y vuelta del 03/01 al 04/02, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
+ "vuelosBuscado": "2027-01-01",
+ "vuelosBusqueda": "ida y vuelta del 04/01 al 05/02, 2 a 5 noches, vuelos directos, salida al menos 3 días después de la búsqueda (Kiwi.com)",
  "antelacionMinimaDias": 3,
  "sorteos": [],
  "sorteosZona": "de Motril a Almería",
  "sorteosBuscado": "2026-12-30",
- "actualizado": "2026-12-31T06:29+01:00",
+ "actualizado": "2027-01-01T06:29+01:00",
  "cortes": [],
  "cielo": {
   "eventos": [
@@ -453,6 +454,129 @@
     "titulo": "Empieza el invierno",
     "detalle": "",
     "enlace": "https://astronomia.ign.es/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2027.pdf"
+   },
+   {
+    "fecha": "2028-01-03",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Cuadrántidas",
+    "detalle": "Hasta 80 meteoros por hora en condiciones ideales · visibles del 28 dic al 12 ene · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-01-26",
+    "tipo": "eclipse",
+    "titulo": "Eclipse anular de Sol",
+    "detalle": "Visible en España, la franja de anularidad cruzará la Península de suroeste a noreste, entrará por el oeste de Andalucía, cruzará el sur de Extremadura, Andalucía, el sureste de Castilla-La Mancha y Madrid, Murcia, Comunidad Valenciana, sur de Aragón y sur de Cataluña, finalizando en el extremo occidental de las Islas Baleares",
+    "enlace": "https://eclipses.ign.es/"
+   },
+   {
+    "fecha": "2028-03-20",
+    "hora": "03:17",
+    "tipo": "estacion",
+    "titulo": "Empieza la primavera",
+    "detalle": "",
+    "enlace": "https://astronomia.ign.es/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2028.pdf"
+   },
+   {
+    "fecha": "2028-03-26",
+    "tipo": "hora",
+    "titulo": "Cambio de hora",
+    "detalle": "A las 2 de la madrugada serán las 3: una hora menos de sueño",
+    "enlace": "https://astronomia.ign.es/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2028.pdf"
+   },
+   {
+    "fecha": "2028-04-22",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Líridas",
+    "detalle": "Hasta 18 meteoros por hora en condiciones ideales · visibles del 14 abr al 30 abr · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-05-06",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Eta Acuáridas",
+    "detalle": "Hasta 50 meteoros por hora en condiciones ideales · visibles del 19 abr al 28 may · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-06-20",
+    "hora": "22:02",
+    "tipo": "estacion",
+    "titulo": "Empieza el verano",
+    "detalle": "",
+    "enlace": "https://astronomia.ign.es/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2028.pdf"
+   },
+   {
+    "fecha": "2028-07-31",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Delta Acuáridas",
+    "detalle": "Hasta 25 meteoros por hora en condiciones ideales · visibles del 12 jul al 23 ago · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-08-13",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Perseidas",
+    "detalle": "Hasta 100 meteoros por hora en condiciones ideales · visibles del 17 jul al 24 ago · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-09-22",
+    "hora": "13:45",
+    "tipo": "estacion",
+    "titulo": "Empieza el otoño",
+    "detalle": "",
+    "enlace": "https://astronomia.ign.es/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2028.pdf"
+   },
+   {
+    "fecha": "2028-10-09",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Dracónidas",
+    "detalle": "Hasta 5 meteoros por hora en condiciones ideales · visibles del 6 oct al 10 oct · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-10-21",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Oriónidas",
+    "detalle": "Hasta 20 meteoros por hora en condiciones ideales · visibles del 2 oct al 7 nov · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-10-29",
+    "tipo": "hora",
+    "titulo": "Cambio de hora",
+    "detalle": "A las 3 de la madrugada serán las 2: una hora más",
+    "enlace": "https://astronomia.ign.es/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2028.pdf"
+   },
+   {
+    "fecha": "2028-11-17",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Leónidas",
+    "detalle": "Hasta 15 meteoros por hora en condiciones ideales · visibles del 6 nov al 30 nov · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-12-14",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Gemínidas",
+    "detalle": "Hasta 150 meteoros por hora en condiciones ideales · visibles del 4 dic al 20 dic · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
+   },
+   {
+    "fecha": "2028-12-21",
+    "hora": "09:19",
+    "tipo": "estacion",
+    "titulo": "Empieza el invierno",
+    "detalle": "",
+    "enlace": "https://astronomia.ign.es/o/main-theme/images/webAstro/paginas/documentos/Agendas_Astronomicas/Agenda_astronomica_2028.pdf"
+   },
+   {
+    "fecha": "2028-12-22",
+    "tipo": "meteoros",
+    "titulo": "Máximo de las Úrsidas",
+    "detalle": "Hasta 10 meteoros por hora en condiciones ideales · visibles del 17 dic al 26 dic · fecha aproximada (OAN)",
+    "enlace": "https://astronomia.ign.es/web/guest/lluvias-de-meteoros"
    }
   ],
   "fuente": "Instituto Geográfico Nacional · Observatorio Astronómico Nacional"
@@ -782,8 +906,8 @@
  },
  "noEsCorte": [],
  "receta": {
-  "fecha": "2026-12-31",
-  "nombre": "Sopa de ajo",
+  "fecha": "2027-01-01",
+  "nombre": "Caldo de pimentón",
   "tiempo": {
    "temperature": "cool",
    "rain": "dry",
@@ -791,10 +915,6 @@
    "sky": "Poco nuboso"
   },
   "recientes": [
-   {
-    "fecha": "2026-12-25",
-    "nombre": "Olla de trigo"
-   },
    {
     "fecha": "2026-12-26",
     "nombre": "Ensalada de aguacate y mandarina"
@@ -818,11 +938,15 @@
    {
     "fecha": "2026-12-31",
     "nombre": "Sopa de ajo"
+   },
+   {
+    "fecha": "2027-01-01",
+    "nombre": "Caldo de pimentón"
    }
   ]
  },
  "sas": {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "etiquetas": {
    "https://www.juntadeandalucia.es/boja/2026/251/30": {
     "tipo": "convocatoria",
@@ -998,6 +1122,26 @@
     "experiencia": 0.92,
     "colectivo": "general"
    },
+   "702904": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico/a de Gestión",
+    "entidad": "Agencia de Emergencias de Andalucía",
+    "hasta": "2027-01-11",
+    "nivel": "grado",
+    "experiencia": 0.03,
+    "colectivo": "general"
+   },
+   "702706": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnica/o en Gestión de la Información",
+    "entidad": "Instituto Andaluz del Patrimonio Histórico",
+    "hasta": "2027-01-13",
+    "nivel": "grado",
+    "experiencia": 0.94,
+    "colectivo": "general"
+   },
    "702901": {
     "zona": false,
     "zv": 4,
@@ -1098,26 +1242,6 @@
     "experiencia": 0.96,
     "colectivo": "general"
    },
-   "702904": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico/a de Gestión",
-    "entidad": "Agencia de Emergencias de Andalucía",
-    "hasta": "2027-01-11",
-    "nivel": "grado",
-    "experiencia": 0.03,
-    "colectivo": "general"
-   },
-   "702706": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnica/o en Gestión de la Información",
-    "entidad": "Instituto Andaluz del Patrimonio Histórico",
-    "hasta": "2027-01-13",
-    "nivel": "grado",
-    "experiencia": 0.94,
-    "colectivo": "general"
-   },
    "702385": {
     "zona": false,
     "zv": 4,
@@ -1146,6 +1270,16 @@
     "hasta": "2027-01-07",
     "nivel": "grado",
     "experiencia": 0.36,
+    "colectivo": "general"
+   },
+   "701011": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Técnico Medio de Edificios de la Dirección Provincial de Sevilla de AVRA",
+    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.09,
     "colectivo": "general"
    },
    "701881": {
@@ -1208,26 +1342,6 @@
     "experiencia": 0.06,
     "colectivo": "general"
    },
-   "701011": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Técnico Medio de Edificios de la Dirección Provincial de Sevilla de AVRA",
-    "entidad": "Agencia de Vivienda y Rehabilitación de Andalucía",
-    "hasta": "2027-01-07",
-    "nivel": "grado",
-    "experiencia": 0.09,
-    "colectivo": "general"
-   },
-   "701878": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Auxiliar administrativo",
-    "entidad": "Consorcio de Transporte Metropolitano del Área de Córdoba",
-    "hasta": "2026-12-31",
-    "nivel": "eso",
-    "experiencia": 0.44,
-    "colectivo": "general"
-   },
    "701137": {
     "zona": false,
     "zv": 4,
@@ -1238,16 +1352,6 @@
     "experiencia": 0.98,
     "colectivo": "general"
    },
-   "700561": {
-    "zona": false,
-    "zv": 4,
-    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
-    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
-    "hasta": "2027-01-07",
-    "nivel": "grado",
-    "experiencia": 0.95,
-    "colectivo": "general"
-   },
    "700474": {
     "zona": false,
     "zv": 4,
@@ -1256,6 +1360,16 @@
     "hasta": "2027-01-07",
     "nivel": "grado",
     "experiencia": 0.96,
+    "colectivo": "general"
+   },
+   "700561": {
+    "zona": false,
+    "zv": 4,
+    "puesto": "Investigador/a Posdoctoral en Machine Learning - 2493",
+    "entidad": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+    "hasta": "2027-01-07",
+    "nivel": "grado",
+    "experiencia": 0.95,
     "colectivo": "general"
    }
   },
@@ -1298,10 +1412,10 @@
    }
   },
   "agenda": {},
-  "fecha": "2026-12-31"
+  "fecha": "2027-01-01"
  },
  "fap": {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "novedades": [],
   "juzgados": {
    "ac20b9b6a629": {
@@ -3656,20 +3770,6 @@
  "ayudas": {
   "lista": [
    {
-    "num": "911146",
-    "titulo": "Ayudas a la natalidad y adopción en municipios con población no superior a 1.000 habitantes de la provincia de Almeria",
-    "ambito": "Diputación de Almería",
-    "organo": "Diputación Provincial de Almería",
-    "estado": "abierta",
-    "desde": "2026-06-30",
-    "hasta": "2026-12-31",
-    "importe": 100000,
-    "para": [
-     "personas"
-    ],
-    "registrada": "2026-06-08"
-   },
-   {
     "num": "945301",
     "titulo": "Para el fomento de la moda andaluza",
     "ambito": "Junta de Andalucía",
@@ -3819,6 +3919,21 @@
     "registrada": "2026-03-30"
    },
    {
+    "num": "947393",
+    "titulo": "La presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+    "ambito": "Junta de Andalucía",
+    "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+    "estado": "abierta",
+    "desde": "2027-01-01",
+    "hasta": "2027-10-31",
+    "importe": 136000000,
+    "para": [
+     "autónomos y pymes"
+    ],
+    "boletin": "https://juntadeandalucia.es/boja/2026/242/2",
+    "registrada": "2026-12-09"
+   },
+   {
     "num": "941171",
     "titulo": "Subvenciones para la certificación de determinados productos o servicios según la marca Parque Natural. Linea 1 Orden 19 de septiembre de 2021, Minimis Agricola",
     "ambito": "Junta de Andalucía",
@@ -3876,6 +3991,36 @@
      "empresas"
     ],
     "registrada": "2026-12-30"
+   },
+   {
+    "num": "948056",
+    "titulo": "Ayudas económicas, en régimen de concurrencia no competitiva, Línea 1 Ayudas económicas a víctimas de violencia de género, recuperacion psicosocial 2027",
+    "ambito": "Junta de Andalucía",
+    "organo": "Instituto Andaluz de la Mujer",
+    "estado": "abierta",
+    "desde": "2027-01-01",
+    "hasta": "2027-12-31",
+    "importe": 250000,
+    "para": [
+     "personas"
+    ],
+    "boletin": "https://juntadeandalucia.es/boja/2026/245/3",
+    "registrada": "2026-12-11"
+   },
+   {
+    "num": "948057",
+    "titulo": "Ayudas económicas, en régimen de concurrencia no competitiva, Línea 2 yudas económicas a víctimas de violencia de género con insuficiencia de recursos",
+    "ambito": "Junta de Andalucía",
+    "organo": "Instituto Andaluz de la Mujer",
+    "estado": "abierta",
+    "desde": "2027-01-01",
+    "hasta": "2027-12-31",
+    "importe": 2000000,
+    "para": [
+     "personas"
+    ],
+    "boletin": "https://juntadeandalucia.es/boja/2026/245/3",
+    "registrada": "2026-12-11"
    },
    {
     "num": "898836",
@@ -4628,71 +4773,26 @@
      "autónomos y pymes"
     ],
     "registrada": "2026-12-21"
-   },
-   {
-    "num": "947393",
-    "titulo": "La presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
-    "ambito": "Junta de Andalucía",
-    "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
-    "estado": "proxima",
-    "desde": "2027-01-01",
-    "hasta": "2027-10-31",
-    "importe": 136000000,
-    "para": [
-     "autónomos y pymes"
-    ],
-    "boletin": "https://juntadeandalucia.es/boja/2026/242/2",
-    "registrada": "2026-12-09"
-   },
-   {
-    "num": "948056",
-    "titulo": "Ayudas económicas, en régimen de concurrencia no competitiva, Línea 1 Ayudas económicas a víctimas de violencia de género, recuperacion psicosocial 2027",
-    "ambito": "Junta de Andalucía",
-    "organo": "Instituto Andaluz de la Mujer",
-    "estado": "proxima",
-    "desde": "2027-01-01",
-    "hasta": "2027-12-31",
-    "importe": 250000,
-    "para": [
-     "personas"
-    ],
-    "boletin": "https://juntadeandalucia.es/boja/2026/245/3",
-    "registrada": "2026-12-11"
-   },
-   {
-    "num": "948057",
-    "titulo": "Ayudas económicas, en régimen de concurrencia no competitiva, Línea 2 yudas económicas a víctimas de violencia de género con insuficiencia de recursos",
-    "ambito": "Junta de Andalucía",
-    "organo": "Instituto Andaluz de la Mujer",
-    "estado": "proxima",
-    "desde": "2027-01-01",
-    "hasta": "2027-12-31",
-    "importe": 2000000,
-    "para": [
-     "personas"
-    ],
-    "boletin": "https://juntadeandalucia.es/boja/2026/245/3",
-    "registrada": "2026-12-11"
    }
   ],
   "fuente": "Base de Datos Nacional de Subvenciones (BDNS)",
   "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-  "dia": "2026-12-31"
+  "dia": "2027-01-01"
  },
  "cursos": {
   "presenciales": [
    {
-    "id": "540",
-    "codigo": "COML011PO",
-    "nombre": "Gestion y control de compras y stock en almacen",
-    "fin": "2026-12-31",
-    "inicio": "2027-01-28",
-    "horas": 30,
+    "id": "410",
+    "codigo": "ADGD14",
+    "nombre": "Venta online en la empresa: RRSS y herramientas de comunicación",
+    "fin": "2027-01-04",
+    "inicio": "2027-01-26",
+    "horas": 50,
     "para": "desempleadas",
     "modalidad": "presencial",
     "horario": "mañana",
-    "municipio": "Almería",
-    "km": 50
+    "municipio": "Roquetas de Mar",
+    "km": 36
    },
    {
     "id": "395",
@@ -5262,8 +5362,7 @@
     "horas": 70,
     "para": "ocupadas",
     "modalidad": "en línea",
-    "horario": "día completo",
-    "convocado": true
+    "horario": "día completo"
    },
    {
     "id": "2964",
@@ -5475,20 +5574,15 @@
     "horario": "mañana"
    }
   ],
-  "lineaTotal": 68,
+  "lineaTotal": 71,
   "enlace": "https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/formacion/web/buscador-de-cursos",
   "fuente": "Información obtenida del portal web Formación para el Empleo de la Junta de Andalucía",
-  "dia": "2026-12-31"
+  "dia": "2027-01-01"
  },
  "polen": {
   "estacion": "Almería",
-  "dia": "2026-12-08",
+  "dia": "2026-12-29",
   "tipos": [
-   {
-    "id": 2,
-    "nombre": "Alternaria (hongo)",
-    "valor": 1
-   },
    {
     "id": 3,
     "nombre": "Artemisa",
@@ -5497,30 +5591,25 @@
   ],
   "semana": [
    {
+    "id": 3,
+    "nombre": "Artemisa",
+    "valor": 10
+   },
+   {
+    "id": 18,
+    "nombre": "Amarantáceas (salsola)",
+    "valor": 3,
+    "nivel": "bajo"
+   },
+   {
     "id": 22,
     "nombre": "Urticáceas (parietaria)",
     "valor": 3,
     "nivel": "bajo"
    },
    {
-    "id": 2,
-    "nombre": "Alternaria (hongo)",
-    "valor": 1
-   },
-   {
-    "id": 3,
-    "nombre": "Artemisa",
-    "valor": 1
-   },
-   {
     "id": 7,
     "nombre": "Cupresáceas",
-    "valor": 1,
-    "nivel": "bajo"
-   },
-   {
-    "id": 18,
-    "nombre": "Amarantáceas (salsola)",
     "valor": 1,
     "nivel": "bajo"
    }
@@ -5555,7 +5644,7 @@
      2,
      1,
      1,
-     1
+     3
     ],
     "niveles": [
      "bajo",
@@ -5651,7 +5740,7 @@
      6,
      4,
      4,
-     1
+     2
     ],
     "niveles": null
    },
@@ -5705,9 +5794,28 @@
      "bajo",
      "bajo"
     ]
+   },
+   {
+    "id": 3,
+    "nombre": "Artemisa",
+    "max": [
+     8,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     2,
+     10
+    ],
+    "niveles": null
    }
   ],
-  "dias": 373,
+  "dias": 393,
   "fuente": "SEAIC, Red Española de Aerobiología (polenes.com), estación de Almería",
   "enlace": "https://www.polenes.com"
  },
@@ -6617,13 +6725,13 @@
  "sanidadAmbiental": {
   "momo": {
    "provincia": "Almería",
-   "hasta": "2026-12-24",
-   "desde": "2026-11-25",
-   "observadas": 511,
-   "esperadas": 498,
+   "hasta": "2026-12-30",
+   "desde": "2026-12-01",
+   "observadas": 544,
+   "esperadas": 505,
    "anio": 2026,
    "calor": 79.8,
-   "frio": 26.7,
+   "frio": 34.3,
    "antes": {
     "anio": 2025,
     "calor": 37.5,
@@ -6648,7 +6756,7 @@
     [
      "2026-04",
      0.0,
-     1.2
+     1.3
     ],
     [
      "2026-05",
@@ -6688,11 +6796,11 @@
     [
      "2026-12",
      0.0,
-     0.0
+     7.5
     ]
    ],
    "url": "https://momo.isciii.es/panel_momo/",
-   "bajado": "2026-12-25"
+   "bajado": "2027-01-01"
   },
   "aire": {
    "hasta": "2026-10-31",
